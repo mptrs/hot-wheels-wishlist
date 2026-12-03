@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0B2A6F">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <title>Hot Wheels Wishlist</title>
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icon.svg">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Barlow+Condensed:ital,wght@0,600;0,700;1,700;1,800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top">
+    <div class="top-inner">
+      <div class="title-row">
+        <div>
+          <span class="kicker">Wishlist</span>
+          <h1>2026 Hot Wheels</h1>
+        </div>
+        <div class="top-actions">
+          <button type="button" class="icon-btn ghost" id="settingsBtn" aria-label="Owner sign-in and settings">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2"></rect><path d="M8 11V8a4 4 0 0 1 8 0v3"></path></svg>
+          </button>
+          <button type="button" class="icon-btn add" id="addBtn" aria-label="Add a car by number" hidden>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"></path></svg>
+          </button>
+        </div>
+      </div>
+      <div class="progress">
+        <span><strong id="ownedCount">0</strong> / <span id="totalCount">0</span> found</span>
+        <div class="bar" aria-hidden="true"><div id="bar"></div></div>
+        <span class="muted" id="typeCount"></span>
+      </div>
+    </div>
+  </header>
+  <div class="checker" aria-hidden="true"></div>
+
+  <div class="toolbar">
+    <div class="toolbar-inner">
+      <label class="search">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="M20 20l-3.5-3.5"></path></svg>
+        <input type="search" id="search" placeholder="Number, model or series" aria-label="Search by number, model or series" autocomplete="off">
+      </label>
+      <div class="chips">
+        <div class="chip-group" role="group" aria-label="Status">
+          <button type="button" class="chip" data-status="all" aria-pressed="true">All</button>
+          <button type="button" class="chip" data-status="need" aria-pressed="false">Need</button>
+          <button type="button" class="chip" data-status="got" aria-pressed="false">Got</button>
+        </div>
+        <div class="chip-group" role="group" aria-label="Type">
+          <button type="button" class="chip tag" data-type="TH" aria-pressed="false">TH</button>
+          <button type="button" class="chip tag" data-type="STH" aria-pressed="false">STH</button>
+          <button type="button" class="chip tag" data-type="other" aria-pressed="false">Other</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <main>
+    <p class="notice" id="notice" hidden></p>
+    <ul class="list" id="list"></ul>
+    <p class="empty" id="empty" hidden>No cars match this search.</p>
+    <p class="credit">Car data and photos: <a href="https://hotwheels.fandom.com/wiki/List_of_2026_Hot_Wheels" target="_blank" rel="noopener">Hot Wheels Wiki</a> (CC BY-SA). <span id="catalogDate"></span></p>
+  </main>
+
+  <dialog id="sheet" class="sheet" aria-labelledby="sheetTitle">
+    <div class="checker" aria-hidden="true"></div>
+    <div class="sheet-head">
+      <h2 id="sheetTitle"></h2>
+      <button type="button" class="icon-btn plain" id="sheetClose" aria-label="Close">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"></path></svg>
+      </button>
+    </div>
+    <div class="sheet-body" id="sheetBody"></div>
+  </dialog>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="app.js" type="module"></script>
+</body>
+</html>

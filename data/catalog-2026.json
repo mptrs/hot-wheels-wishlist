@@ -1,0 +1,5105 @@
+{
+ "year": 2026,
+ "source": "https://hotwheels.fandom.com/wiki/List_of_2026_Hot_Wheels",
+ "fetchedAt": "2026-12-03T23:49:43.033Z",
+ "cars": [
+  {
+   "id": "JJJ02",
+   "num": "001",
+   "name": "Mazda MX-5 Miata",
+   "series": "HW Dream Garage",
+   "sn": "1/5",
+   "type": "",
+   "tags": [],
+   "wiki": "Mazda MX-5 Miata (2025)",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/2/26/CyberpunkMazda.jpg/revision/latest/scale-to-width-down/320?cb=20251015121255"
+  },
+  {
+   "id": "JJL03",
+   "num": "001",
+   "name": "Mazda MX-5 Miata (2nd Color)",
+   "series": "HW Dream Garage",
+   "sn": "1/5",
+   "type": "",
+   "tags": [],
+   "wiki": "Mazda MX-5 Miata (2025)",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/4/41/1990MazdaChimera.jpg/revision/latest/scale-to-width-down/320?cb=20260430100617"
+  },
+  {
+   "id": "JJH80",
+   "num": "002",
+   "name": "'16 Lamborghini Centenario Roadster",
+   "series": "Exoticars",
+   "sn": "1/10",
+   "type": "",
+   "tags": [],
+   "wiki": "'16 Lamborghini Centenario Roadster",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/f/fd/LamborghiniCentenario.jpg/revision/latest/scale-to-width-down/320?cb=20250921133410"
+  },
+  {
+   "id": "JJM49",
+   "num": "002",
+   "name": "'16 Lamborghini Centenario Roadster (2nd Color)",
+   "series": "Exoticars",
+   "sn": "1/10",
+   "type": "",
+   "tags": [
+    "Kroger exclusive"
+   ],
+   "wiki": "'16 Lamborghini Centenario Roadster",
+   "image": null
+  },
+  {
+   "id": "JJK74",
+   "num": "002",
+   "name": "'16 Lamborghini Centenario Roadster (3rd Color)",
+   "series": "Exoticars",
+   "sn": "1/10",
+   "type": "",
+   "tags": [],
+   "wiki": "'16 Lamborghini Centenario Roadster",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/a/a6/CentenarioRoadster.jpg/revision/latest/scale-to-width-down/320?cb=20260128102741"
+  },
+  {
+   "id": "JJJ62",
+   "num": "003",
+   "name": "Gordon Murray Automotive T.33",
+   "series": "Exoticars",
+   "sn": "2/10",
+   "type": "",
+   "tags": [],
+   "wiki": "Gordon Murray Automotive T.33",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/3/37/2025GMAT.33.jpg/revision/latest/scale-to-width-down/320?cb=20251015121316"
+  },
+  {
+   "id": "JJL44",
+   "num": "003",
+   "name": "Gordon Murray Automotive T.33 (2nd Color)",
+   "series": "Exoticars",
+   "sn": "2/10",
+   "type": "",
+   "tags": [],
+   "wiki": "Gordon Murray Automotive T.33",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/9/93/T33Coupe.jpg/revision/latest/scale-to-width-down/320?cb=20260121131139"
+  },
+  {
+   "id": "JJH83",
+   "num": "004",
+   "name": "Batmobile",
+   "series": "Batman",
+   "sn": "1/5",
+   "type": "",
+   "tags": [],
+   "wiki": "Batmobile (2021)",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/0/0f/GunmetalBatmobile.jpg/revision/latest/scale-to-width-down/320?cb=20251015121354"
+  },
+  {
+   "id": "JJK97",
+   "num": "004",
+   "name": "Batmobile (2nd Color)",
+   "series": "Batman",
+   "sn": "1/5",
+   "type": "",
+   "tags": [],
+   "wiki": "Batmobile (2021)",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/6/6e/BlueBatmobile.jpg/revision/latest/scale-to-width-down/320?cb=20260410124338"
+  },
+  {
+   "id": "JJH30",
+   "num": "005",
+   "name": "Pass 'n Go",
+   "series": "Drop Tops",
+   "sn": "1/5",
+   "type": "",
+   "tags": [
+    "New model"
+   ],
+   "wiki": "Pass 'n Go",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/1/19/Pass%27nGo.jpg/revision/latest/scale-to-width-down/320?cb=20250921133437"
+  },
+  {
+   "id": "JJK98",
+   "num": "005",
+   "name": "Pass 'n Go (2nd Color)",
+   "series": "Drop Tops",
+   "sn": "1/5",
+   "type": "",
+   "tags": [
+    "New model"
+   ],
+   "wiki": "Pass 'n Go",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/2/23/MonopolyCar.jpg/revision/latest/scale-to-width-down/320?cb=20260410124404"
+  },
+  {
+   "id": "JJH84",
+   "num": "006",
+   "name": "RD-06",
+   "series": "X-Raycers",
+   "sn": "1/5",
+   "type": "",
+   "tags": [],
+   "wiki": "RD-06",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/d/d4/XRD-06.jpg/revision/latest/scale-to-width-down/320?cb=20251015121411"
+  },
+  {
+   "id": "JJK66",
+   "num": "006",
+   "name": "RD-06 (2nd Color)",
+   "series": "X-Raycers",
+   "sn": "1/5",
+   "type": "",
+   "tags": [],
+   "wiki": "RD-06",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/a/a3/X2RD-06.jpg/revision/latest/scale-to-width-down/320?cb=20260121131212"
+  },
+  {
+   "id": "JJH85",
+   "num": "007",
+   "name": "Solar Reflex",
+   "series": "HW EV",
+   "sn": "1/10",
+   "type": "",
+   "tags": [],
+   "wiki": "Solar Reflex",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/8/86/SolarReflexEV.jpg/revision/latest/scale-to-width-down/320?cb=20251015121434"
+  },
+  {
+   "id": "JJK67",
+   "num": "007",
+   "name": "Solar Reflex (2nd Color)",
+   "series": "HW EV",
+   "sn": "1/10",
+   "type": "",
+   "tags": [],
+   "wiki": "Solar Reflex",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/9/95/ReflexEV.jpg/revision/latest/scale-to-width-down/320?cb=20260124213705"
+  },
+  {
+   "id": "JJH86",
+   "num": "008",
+   "name": "Ford Mustang Mach-E 1400",
+   "series": "HW EV",
+   "sn": "2/10",
+   "type": "",
+   "tags": [],
+   "wiki": "Ford Mustang Mach-E 1400",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/3/32/MustangMach-E1400.jpg/revision/latest/scale-to-width-down/320?cb=20251015121504"
+  },
+  {
+   "id": "JJM61",
+   "num": "008",
+   "name": "Ford Mustang Mach-E 1400 (2nd Color)",
+   "series": "Red Edition",
+   "sn": "1/12",
+   "type": "",
+   "tags": [
+    "Target exclusive"
+   ],
+   "wiki": "Ford Mustang Mach-E 1400",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/8/82/JJM61_RED_o1z.jpg/revision/latest/scale-to-width-down/320?cb=20260228000231"
+  },
+  {
+   "id": "JJK78",
+   "num": "008",
+   "name": "Ford Mustang Mach-E 1400 (3rd Color)",
+   "series": "HW EV",
+   "sn": "2/10",
+   "type": "",
+   "tags": [],
+   "wiki": "Ford Mustang Mach-E 1400",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/5/53/MachE1400.jpg/revision/latest/scale-to-width-down/320?cb=20260303120424"
+  },
+  {
+   "id": "JJM00",
+   "num": "009",
+   "name": "'87 Buick Regal GNX",
+   "series": "Nightspeed",
+   "sn": "1/10",
+   "type": "TH",
+   "tags": [],
+   "wiki": "'87 Buick Regal GNX",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/7/7e/BuickRegal.jpg/revision/latest/scale-to-width-down/320?cb=20251101092453"
+  },
+  {
+   "id": "JJH87",
+   "num": "010",
+   "name": "2020 Ford Mustang Shelby GT500",
+   "series": "Nightspeed",
+   "sn": "2/10",
+   "type": "",
+   "tags": [],
+   "wiki": "2020 Ford Mustang Shelby GT500",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/0/00/2020FordShelbyGT500.jpg/revision/latest/scale-to-width-down/320?cb=20251015121837"
+  },
+  {
+   "id": "JJM50",
+   "num": "010",
+   "name": "2020 Ford Mustang Shelby GT500 (2nd Color)",
+   "series": "Nightspeed",
+   "sn": "2/10",
+   "type": "",
+   "tags": [
+    "Kroger exclusive"
+   ],
+   "wiki": "2020 Ford Mustang Shelby GT500",
+   "image": null
+  },
+  {
+   "id": "JJK68",
+   "num": "010",
+   "name": "2020 Ford Mustang Shelby GT500 (3rd Color)",
+   "series": "Nightspeed",
+   "sn": "2/10",
+   "type": "",
+   "tags": [],
+   "wiki": "2020 Ford Mustang Shelby GT500",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/d/da/%2720ShelbyGT500.jpg/revision/latest/scale-to-width-down/320?cb=20260121131234"
+  },
+  {
+   "id": "JJH88",
+   "num": "011",
+   "name": "2018 Honda Civic Type R",
+   "series": "Nightspeed",
+   "sn": "3/10",
+   "type": "",
+   "tags": [],
+   "wiki": "2018 Honda Civic Type R",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/6/6a/2018FK8.jpg/revision/latest/scale-to-width-down/320?cb=20250921133500"
+  },
+  {
+   "id": "JJK87",
+   "num": "011",
+   "name": "2018 Honda Civic Type R (2nd Color)",
+   "series": "Nightspeed",
+   "sn": "3/10",
+   "type": "",
+   "tags": [],
+   "wiki": "2018 Honda Civic Type R",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/1/15/HondaFK8.jpg/revision/latest/scale-to-width-down/320?cb=20260121131309"
+  },
+  {
+   "id": "JJH89",
+   "num": "012",
+   "name": "Carbonator",
+   "series": "Experimotors",
+   "sn": "1/5",
+   "type": "",
+   "tags": [],
+   "wiki": "Carbonator",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/d/d6/HNY26Carbonator.jpg/revision/latest/scale-to-width-down/320?cb=20251015121652"
+  },
+  {
+   "id": "JJH90",
+   "num": "013",
+   "name": "Drift-Ender",
+   "series": "Truckin' Along",
+   "sn": "1/5",
+   "type": "",
+   "tags": [],
+   "wiki": "Drift-Ender",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/3/3d/DriftDefender.jpg/revision/latest/scale-to-width-down/320?cb=20251015121900"
+  },
+  {
+   "id": "JJM15",
+   "num": "013",
+   "name": "Drift-Ender",
+   "series": "Truckin' Along",
+   "sn": "1/5",
+   "type": "STH",
+   "tags": [],
+   "wiki": "Drift-Ender",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/e/e2/STH_Drift-Ender.jpg/revision/latest/scale-to-width-down/320?cb=20250831114526"
+  },
+  {
+   "id": "JJH91",
+   "num": "014",
+   "name": "'20 Jeep Gladiator",
+   "series": "Truckin' Along",
+   "sn": "2/5",
+   "type": "",
+   "tags": [],
+   "wiki": "'20 Jeep Gladiator",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/1/1b/2020Gladiator.jpg/revision/latest/scale-to-width-down/320?cb=20251015121919"
+  },
+  {
+   "id": "JJM62",
+   "num": "014",
+   "name": "'20 Jeep Gladiator (2nd Color)",
+   "series": "Red Edition",
+   "sn": "2/12",
+   "type": "",
+   "tags": [
+    "Target exclusive"
+   ],
+   "wiki": "'20 Jeep Gladiator",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/7/7e/JJM62_RED_o1.jpg/revision/latest/scale-to-width-down/320?cb=20260226210125"
+  },
+  {
+   "id": "JJH33",
+   "num": "015",
+   "name": "Porsche 911 Carrera T",
+   "series": "Factory Fresh",
+   "sn": "1/5",
+   "type": "",
+   "tags": [
+    "New model"
+   ],
+   "wiki": "Porsche 911 Carrera T",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/9/94/Porsche911CarreraT.jpg/revision/latest/scale-to-width-down/320?cb=20250921133515"
+  },
+  {
+   "id": "JJM31",
+   "num": "015",
+   "name": "Porsche 911 Carrera T (2nd Color - Zamac)",
+   "series": "Factory Fresh",
+   "sn": "1/5",
+   "type": "",
+   "tags": [
+    "New model",
+    "Walmart exclusive"
+   ],
+   "wiki": "Porsche 911 Carrera T",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/0/03/JJM31_ZAMAK_o4.jpg/revision/latest/scale-to-width-down/320?cb=20260116033224"
+  },
+  {
+   "id": "JJK80",
+   "num": "015",
+   "name": "Porsche 911 Carrera T (3rd Color)",
+   "series": "Factory Fresh",
+   "sn": "1/5",
+   "type": "",
+   "tags": [
+    "New model"
+   ],
+   "wiki": "Porsche 911 Carrera T",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/5/53/2024CarreraT.jpg/revision/latest/scale-to-width-down/320?cb=20260303120457"
+  },
+  {
+   "id": "JJH92",
+   "num": "016",
+   "name": "Maserati Shamal",
+   "series": "Factory Fresh",
+   "sn": "2/5",
+   "type": "",
+   "tags": [],
+   "wiki": "Maserati Shamal",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/f/fa/1992MaseratiShamal.jpg/revision/latest/scale-to-width-down/320?cb=20250921133529"
+  },
+  {
+   "id": "JJM57",
+   "num": "016",
+   "name": "Maserati Shamal (2nd Color)",
+   "series": "Red Edition",
+   "sn": "3/12",
+   "type": "",
+   "tags": [
+    "Target exclusive"
+   ],
+   "wiki": "Maserati Shamal",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/b/bd/JJM57_RED_o4.jpg/revision/latest/scale-to-width-down/320?cb=20260226201535"
+  },
+  {
+   "id": "JJL08",
+   "num": "016",
+   "name": "Maserati Shamal (3rd Color)",
+   "series": "Factory Fresh",
+   "sn": "2/5",
+   "type": "",
+   "tags": [],
+   "wiki": "Maserati Shamal",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/9/96/1992Shamal.jpg/revision/latest/scale-to-width-down/320?cb=20260430100755"
+  },
+  {
+   "id": "JJH32",
+   "num": "017",
+   "name": "Bounce'n Bass",
+   "series": "Layin' Low",
+   "sn": "1/5",
+   "type": "",
+   "tags": [
+    "New model"
+   ],
+   "wiki": "Bounce'n Bass",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/3/34/Bounce%27nBass.jpg/revision/latest/scale-to-width-down/320?cb=20250920121109"
+  },
+  {
+   "id": "JJK69",
+   "num": "017",
+   "name": "Bounce'n Bass (2nd Color)",
+   "series": "Layin' Low",
+   "sn": "1/5",
+   "type": "",
+   "tags": [
+    "New model"
+   ],
+   "wiki": "Bounce'n Bass",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/0/0b/Bouncin%27Bass.jpg/revision/latest/scale-to-width-down/320?cb=20260121131349"
+  },
+  {
+   "id": "JJH93",
+   "num": "018",
+   "name": "Deora II",
+   "series": "HW Fan Driven",
+   "sn": "1/5",
+   "type": "",
+   "tags": [],
+   "wiki": "Deora II",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/0/0e/Surfin%27Deora.jpg/revision/latest/scale-to-width-down/320?cb=20251018122510"
+  },
+  {
+   "id": "JJK70",
+   "num": "018",
+   "name": "Deora II (2nd Color)",
+   "series": "HW Fan Driven",
+   "sn": "1/5",
+   "type": "",
+   "tags": [],
+   "wiki": "Deora II",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/7/7d/PinkDeora.jpg/revision/latest/scale-to-width-down/320?cb=20260121131408"
+  },
+  {
+   "id": "JJH94",
+   "num": "019",
+   "name": "Rodger Dodger",
+   "series": "HW Fan Driven",
+   "sn": "2/5",
+   "type": "",
+   "tags": [],
+   "wiki": "Rodger Dodger",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/e/e9/FanDrivenDodger.jpg/revision/latest/scale-to-width-down/320?cb=20251018122536"
+  },
+  {
+   "id": "JJM51",
+   "num": "019",
+   "name": "Rodger Dodger (2nd Color)",
+   "series": "HW Fan Driven",
+   "sn": "2/5",
+   "type": "",
+   "tags": [
+    "Kroger exclusive"
+   ],
+   "wiki": "Rodger Dodger",
+   "image": null
+  },
+  {
+   "id": "JJK71",
+   "num": "019",
+   "name": "Rodger Dodger (3rd Color)",
+   "series": "HW Fan Driven",
+   "sn": "2/5",
+   "type": "",
+   "tags": [],
+   "wiki": "Rodger Dodger",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/6/65/BlackDodger.jpg/revision/latest/scale-to-width-down/320?cb=20260303120517"
+  },
+  {
+   "id": "JJH95",
+   "num": "020",
+   "name": "McLaren Formula 1 Team",
+   "series": "Formula 1",
+   "sn": "1/5",
+   "type": "",
+   "tags": [],
+   "wiki": "Formula 1 (2025)",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/d/dc/McLarenMastercardMCL39.jpg/revision/latest/scale-to-width-down/320?cb=20251015122047"
+  },
+  {
+   "id": "JJH96",
+   "num": "021",
+   "name": "Barbie Dream Camper",
+   "series": "Mattel",
+   "sn": "1/5",
+   "type": "",
+   "tags": [],
+   "wiki": "Barbie Dream Camper",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/e/ef/Dreamcamper.jpg/revision/latest/scale-to-width-down/320?cb=20251018122550"
+  },
+  {
+   "id": "JJK72",
+   "num": "021",
+   "name": "Barbie Dream Camper (2nd Color)",
+   "series": "Mattel",
+   "sn": "1/5",
+   "type": "",
+   "tags": [],
+   "wiki": "Barbie Dream Camper",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/0/0d/DreamCamper.jpg/revision/latest/scale-to-width-down/320?cb=20260121131424"
+  },
+  {
+   "id": "JJH31",
+   "num": "022",
+   "name": "Instant Boost",
+   "series": "HW Starting Grid",
+   "sn": "1/10",
+   "type": "",
+   "tags": [
+    "New model"
+   ],
+   "wiki": "Instant Boost",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/b/b3/InstantBoost.jpg/revision/latest/scale-to-width-down/320?cb=20250920121126"
+  },
+  {
+   "id": "JJK73",
+   "num": "022",
+   "name": "Instant Boost (2nd Color)",
+   "series": "HW Starting Grid",
+   "sn": "1/10",
+   "type": "",
+   "tags": [
+    "New model"
+   ],
+   "wiki": "Instant Boost",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/f/f6/BrewceAmericano.jpg/revision/latest/scale-to-width-down/320?cb=20260121131441"
+  },
+  {
+   "id": "JJH97",
+   "num": "023",
+   "name": "'69 Dodge Charger Daytona",
+   "series": "HW Starting Grid",
+   "sn": "2/10",
+   "type": "",
+   "tags": [],
+   "wiki": "'69 Dodge Charger Daytona",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/8/8c/1969DodgeDaytona.jpg/revision/latest/scale-to-width-down/320?cb=20251018122643"
+  },
+  {
+   "id": "JJM52",
+   "num": "023",
+   "name": "'69 Dodge Charger Daytona (2nd Color)",
+   "series": "HW Starting Grid",
+   "sn": "2/10",
+   "type": "",
+   "tags": [
+    "Kroger exclusive"
+   ],
+   "wiki": "'69 Dodge Charger Daytona",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/8/8f/69_Dodge_Charger_Dayt.jpg/revision/latest/scale-to-width-down/320?cb=20260504012104"
+  },
+  {
+   "id": "JJH82",
+   "num": "024",
+   "name": "Track Ripper",
+   "series": "HW Starting Grid",
+   "sn": "3/10",
+   "type": "",
+   "tags": [],
+   "wiki": "Track Ripper",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/0/0d/TrackRipper.jpg/revision/latest/scale-to-width-down/320?cb=20251015122131"
+  },
+  {
+   "id": "JJM33",
+   "num": "024",
+   "name": "Track Ripper (2nd Color - Zamac)",
+   "series": "HW Starting Grid",
+   "sn": "3/10",
+   "type": "",
+   "tags": [
+    "Walmart exclusive"
+   ],
+   "wiki": "Track Ripper",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/a/a4/JJM33_o4.jpg/revision/latest/scale-to-width-down/320?cb=20260116051620"
+  },
+  {
+   "id": "JJK95",
+   "num": "024",
+   "name": "Track Ripper (3rd Color)",
+   "series": "HW Starting Grid",
+   "sn": "3/10",
+   "type": "",
+   "tags": [],
+   "wiki": "Track Ripper",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/d/d8/Ripper.jpg/revision/latest/scale-to-width-down/320?cb=20260311125658"
+  },
+  {
+   "id": "JJH81",
+   "num": "025",
+   "name": "McMurtry Spéirling",
+   "series": "Exoticars",
+   "sn": "3/10",
+   "type": "",
+   "tags": [],
+   "wiki": "McMurtry Spéirling",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/f/f7/McMurtrySp%C3%A9irlingPure.jpg/revision/latest/scale-to-width-down/320?cb=20251015122153"
+  },
+  {
+   "id": "JJK65",
+   "num": "025",
+   "name": "McMurtry Spéirling (2nd Color)",
+   "series": "Exoticars",
+   "sn": "3/10",
+   "type": "",
+   "tags": [],
+   "wiki": "McMurtry Spéirling",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/8/89/Sp%C3%A9irling.jpg/revision/latest/scale-to-width-down/320?cb=20260802141025"
+  },
+  {
+   "id": "JJH34",
+   "num": "026",
+   "name": "Pagani Zonda Cinque",
+   "series": "Exoticars",
+   "sn": "4/10",
+   "type": "",
+   "tags": [
+    "New model"
+   ],
+   "wiki": "Pagani Zonda Cinque (Tooned)",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/9/99/%27ToonedZonda.jpg/revision/latest/scale-to-width-down/320?cb=20251015122209"
+  },
+  {
+   "id": "JJK75",
+   "num": "026",
+   "name": "Pagani Zonda Cinque (2nd Color)",
+   "series": "Exoticars",
+   "sn": "4/10",
+   "type": "",
+   "tags": [
+    "New model"
+   ],
+   "wiki": "Pagani Zonda Cinque (Tooned)",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/2/21/%27ToonedCinque.jpg/revision/latest/scale-to-width-down/320?cb=20260303120535"
+  },
+  {
+   "id": "JJM32",
+   "num": "026",
+   "name": "Pagani Zonda Cinque (3rd Color - Zamac)",
+   "series": "Exoticars",
+   "sn": "4/10",
+   "type": "",
+   "tags": [
+    "New model",
+    "Walmart exclusive"
+   ],
+   "wiki": "Pagani Zonda Cinque (Tooned)",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/2/27/JJM32_o1.jpg/revision/latest/scale-to-width-down/320?cb=20260807103227"
+  },
+  {
+   "id": "JJJ00",
+   "num": "027",
+   "name": "Optimus Prime",
+   "series": "Screen Time",
+   "sn": "1/10",
+   "type": "",
+   "tags": [],
+   "wiki": "Optimus Prime",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/8/80/Optimus.jpg/revision/latest/scale-to-width-down/320?cb=20250120090211"
+  },
+  {
+   "id": "JJH98",
+   "num": "028",
+   "name": "HW K.I.T.T. Concept",
+   "series": "Screen Time",
+   "sn": "2/10",
+   "type": "",
+   "tags": [],
+   "wiki": "HW K.I.T.T. Concept",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/d/db/HWKITTConcept.jpg/revision/latest/scale-to-width-down/320?cb=20251015122239"
+  },
+  {
+   "id": "JJM01",
+   "num": "029",
+   "name": "'92 Dodge Viper RT/10",
+   "series": "Drop Tops",
+   "sn": "2/5",
+   "type": "TH",
+   "tags": [],
+   "wiki": "'92 Dodge Viper RT/10",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/a/a5/1992Viper.jpg/revision/latest/scale-to-width-down/320?cb=20251015122319"
+  },
+  {
+   "id": "JJJ01",
+   "num": "030",
+   "name": "X-Steam",
+   "series": "X-Raycers",
+   "sn": "2/5",
+   "type": "",
+   "tags": [],
+   "wiki": "X-Steam",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/d/d4/X-SteamRacer.jpg/revision/latest/scale-to-width-down/320?cb=20251015122335"
+  },
+  {
+   "id": "JJK76",
+   "num": "030",
+   "name": "X-Steam (2nd Color)",
+   "series": "X-Raycers",
+   "sn": "2/5",
+   "type": "",
+   "tags": [],
+   "wiki": "X-Steam",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/6/60/DreamerSteamer.jpg/revision/latest/scale-to-width-down/320?cb=20260303120557"
+  },
+  {
+   "id": "JJH36",
+   "num": "031",
+   "name": "La Liebre",
+   "series": "HW Dream Garage",
+   "sn": "2/5",
+   "type": "",
+   "tags": [
+    "New model"
+   ],
+   "wiki": "La Liebre",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/2/21/LaLiebre.jpg/revision/latest/scale-to-width-down/320?cb=20251210014159"
+  },
+  {
+   "id": "JJK77",
+   "num": "031",
+   "name": "La Liebre (2nd Color)",
+   "series": "HW Dream Garage",
+   "sn": "2/5",
+   "type": "",
+   "tags": [
+    "New model"
+   ],
+   "wiki": "La Liebre",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/5/55/BiancoLibre.jpg/revision/latest/scale-to-width-down/320?cb=20260316113630"
+  },
+  {
+   "id": "JJJ03",
+   "num": "032",
+   "name": "5 Alarm",
+   "series": "HW Heavyweights",
+   "sn": "1/5",
+   "type": "",
+   "tags": [],
+   "wiki": "5 Alarm",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/7/7f/HW5Alarm.jpg/revision/latest/scale-to-width-down/320?cb=20251015122502"
+  },
+  {
+   "id": "JJK99",
+   "num": "032",
+   "name": "5 Alarm (2nd Color)",
+   "series": "HW Heavyweights",
+   "sn": "1/5",
+   "type": "",
+   "tags": [],
+   "wiki": "5 Alarm",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/2/23/5AlarmFireTruck.jpg/revision/latest/scale-to-width-down/320?cb=20260410125014"
+  },
+  {
+   "id": "JJJ04",
+   "num": "033",
+   "name": "Haulerback",
+   "series": "HW Heavyweights",
+   "sn": "2/5",
+   "type": "",
+   "tags": [],
+   "wiki": "Haulerback",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/5/52/CyberpunkTowtruck.jpg/revision/latest/scale-to-width-down/320?cb=20251015122527"
+  },
+  {
+   "id": "JJL00",
+   "num": "033",
+   "name": "Haulerback (2nd Color)",
+   "series": "HW Heavyweights",
+   "sn": "2/5",
+   "type": "",
+   "tags": [],
+   "wiki": "Haulerback",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/8/8d/TurboHaulerback.jpg/revision/latest/scale-to-width-down/320?cb=20260410125055"
+  },
+  {
+   "id": "JJJ05",
+   "num": "034",
+   "name": "Porsche Taycan Turbo S",
+   "series": "HW EV",
+   "sn": "3/10",
+   "type": "",
+   "tags": [],
+   "wiki": "Porsche Taycan Turbo S",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/5/5d/2026PorscheTaycan.jpg/revision/latest/scale-to-width-down/320?cb=20251015122910"
+  },
+  {
+   "id": "JJL01",
+   "num": "034",
+   "name": "Porsche Taycan Turbo S (2nd Color)",
+   "series": "HW EV",
+   "sn": "3/10",
+   "type": "",
+   "tags": [],
+   "wiki": "Porsche Taycan Turbo S",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/6/69/2026Taycan.jpg/revision/latest/scale-to-width-down/320?cb=20260410125140"
+  },
+  {
+   "id": "JJJ06",
+   "num": "035",
+   "name": "Wattzup",
+   "series": "HW EV",
+   "sn": "4/10",
+   "type": "",
+   "tags": [],
+   "wiki": "Wattzup",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/5/55/TazerRacer.jpg/revision/latest/scale-to-width-down/320?cb=20251018122607"
+  },
+  {
+   "id": "JJK86",
+   "num": "035",
+   "name": "Wattzup (2nd Color)",
+   "series": "HW EV",
+   "sn": "4/10",
+   "type": "",
+   "tags": [],
+   "wiki": "Wattzup",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/c/c6/Owwie.jpg/revision/latest/scale-to-width-down/320?cb=20260311125733"
+  },
+  {
+   "id": "JJJ07",
+   "num": "036",
+   "name": "'70 Dodge Hemi Challenger",
+   "series": "Nightspeed",
+   "sn": "4/10",
+   "type": "",
+   "tags": [],
+   "wiki": "'70 Dodge Hemi Challenger",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/5/5a/1970DodgeChallengerHemi.jpg/revision/latest/scale-to-width-down/320?cb=20251015122939"
+  },
+  {
+   "id": "JJM38",
+   "num": "036",
+   "name": "'70 Dodge Hemi Challenger (2nd Color - Zamac)",
+   "series": "Nightspeed",
+   "sn": "4/10",
+   "type": "",
+   "tags": [
+    "Walmart exclusive"
+   ],
+   "wiki": "'70 Dodge Hemi Challenger",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/a/a5/JJM38_4.jpg/revision/latest/scale-to-width-down/320?cb=20260224172848"
+  },
+  {
+   "id": "JJK79",
+   "num": "036",
+   "name": "'70 Dodge Hemi Challenger (3rd Color)",
+   "series": "Nightspeed",
+   "sn": "4/10",
+   "type": "",
+   "tags": [],
+   "wiki": "'70 Dodge Hemi Challenger",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/f/f4/DarkChallenger.jpg/revision/latest/scale-to-width-down/320?cb=20260303120617"
+  },
+  {
+   "id": "JJJ08",
+   "num": "037",
+   "name": "Cupra e-Racer",
+   "series": "Nightspeed",
+   "sn": "5/10",
+   "type": "",
+   "tags": [],
+   "wiki": "Cupra e-Racer",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/d/d9/NightspeedCupra.jpg/revision/latest/scale-to-width-down/320?cb=20251018122708"
+  },
+  {
+   "id": "JJL50",
+   "num": "037",
+   "name": "Cupra e-Racer (2nd Color)",
+   "series": "Nightspeed",
+   "sn": "5/10",
+   "type": "",
+   "tags": [],
+   "wiki": "Cupra e-Racer",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/a/a3/BlueCupra.jpg/revision/latest/scale-to-width-down/320?cb=20260802141116"
+  },
+  {
+   "id": "JJJ09",
+   "num": "038",
+   "name": "24/Seven",
+   "series": "Nightspeed",
+   "sn": "6/10",
+   "type": "",
+   "tags": [],
+   "wiki": "24/Seven",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/d/de/24-Seven.jpg/revision/latest/scale-to-width-down/320?cb=20251015123041"
+  },
+  {
+   "id": "JJL51",
+   "num": "038",
+   "name": "24/Seven (2nd Color)",
+   "series": "Nightspeed",
+   "sn": "6/10",
+   "type": "",
+   "tags": [],
+   "wiki": "24/Seven",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/6/68/Teku24.jpg/revision/latest/scale-to-width-down/320?cb=20260802141141"
+  },
+  {
+   "id": "JJJ10",
+   "num": "039",
+   "name": "Roller Toaster",
+   "series": "Experimotors",
+   "sn": "3/5",
+   "type": "",
+   "tags": [],
+   "wiki": "Roller Toaster",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/3/39/RollerToaster.jpg/revision/latest/scale-to-width-down/320?cb=20251018122748"
+  },
+  {
+   "id": "JJK88",
+   "num": "039",
+   "name": "Roller Toaster (2nd Color)",
+   "series": "Experimotors",
+   "sn": "3/5",
+   "type": "",
+   "tags": [],
+   "wiki": "Roller Toaster",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/3/33/PopTartToaster.jpg/revision/latest/scale-to-width-down/320?cb=20260311125759"
+  },
+  {
+   "id": "JJJ11",
+   "num": "040",
+   "name": "Braille Racer - Twin Mill",
+   "series": "HW All Drivers Welcome",
+   "sn": "1/5",
+   "type": "",
+   "tags": [],
+   "wiki": "HW Braille Racer - Twin Mill",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/4/42/BrailleRacer.jpg/revision/latest/scale-to-width-down/320?cb=20251015123126"
+  },
+  {
+   "id": "JJJ12",
+   "num": "041",
+   "name": "Ferrari SF90 Stradale",
+   "series": "Ferrari",
+   "sn": "1/5",
+   "type": "",
+   "tags": [],
+   "wiki": "Ferrari SF90 Stradale",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/c/c5/2024FerrariSF90.jpg/revision/latest/scale-to-width-down/320?cb=20251015123146"
+  },
+  {
+   "id": "JJK89",
+   "num": "041",
+   "name": "Ferrari SF90 Stradale (2nd Color)",
+   "series": "Ferrari",
+   "sn": "1/5",
+   "type": "",
+   "tags": [],
+   "wiki": "Ferrari SF90 Stradale",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/1/10/2024SF90.jpg/revision/latest/scale-to-width-down/320?cb=20260303120635"
+  },
+  {
+   "id": "JJJ13",
+   "num": "042",
+   "name": "'83 Chevy Silverado",
+   "series": "Truckin' Along",
+   "sn": "3/5",
+   "type": "",
+   "tags": [],
+   "wiki": "'83 Chevy Silverado",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/d/d7/BlackWidowSilverado.jpg/revision/latest/scale-to-width-down/320?cb=20251015123210"
+  },
+  {
+   "id": "JJL07",
+   "num": "042",
+   "name": "'83 Chevy Silverado (2nd Color)",
+   "series": "Truckin' Along",
+   "sn": "3/5",
+   "type": "",
+   "tags": [],
+   "wiki": "'83 Chevy Silverado",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/3/30/PinkWidowSilverado.jpg/revision/latest/scale-to-width-down/320?cb=20260430100823"
+  },
+  {
+   "id": "JJJ14",
+   "num": "043",
+   "name": "Ford Mustang GTD",
+   "series": "Factory Fresh",
+   "sn": "3/5",
+   "type": "",
+   "tags": [],
+   "wiki": "Ford Mustang GTD",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/5/50/2026FordMustangGTD.jpg/revision/latest/scale-to-width-down/320?cb=20251018122815"
+  },
+  {
+   "id": "JJM16",
+   "num": "043",
+   "name": "Ford Mustang GTD",
+   "series": "Factory Fresh",
+   "sn": "3/5",
+   "type": "STH",
+   "tags": [],
+   "wiki": "Ford Mustang GTD",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/4/44/MustangGTDTH.jpg/revision/latest/scale-to-width-down/320?cb=20250930223722"
+  },
+  {
+   "id": "JJJ15",
+   "num": "044",
+   "name": "'59 Chevy Impala",
+   "series": "Layin' Low",
+   "sn": "2/5",
+   "type": "",
+   "tags": [],
+   "wiki": "'59 Chevy Bel Air",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/0/05/1959Impala.jpg/revision/latest/scale-to-width-down/320?cb=20251015123228"
+  },
+  {
+   "id": "JJM35",
+   "num": "044",
+   "name": "'59 Chevy Impala (2nd Color - Zamac)",
+   "series": "Layin' Low",
+   "sn": "2/5",
+   "type": "",
+   "tags": [
+    "Walmart exclusive"
+   ],
+   "wiki": "'59 Chevy Bel Air",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/0/05/JJM35_ZAMAK_o1.jpg/revision/latest/scale-to-width-down/320?cb=20260214235308"
+  },
+  {
+   "id": "JJK81",
+   "num": "044",
+   "name": "'59 Chevy Impala (3rd Color)",
+   "series": "Layin' Low",
+   "sn": "2/5",
+   "type": "",
+   "tags": [],
+   "wiki": "'59 Chevy Bel Air",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/4/47/1959BelAir.jpg/revision/latest/scale-to-width-down/320?cb=20260303120651"
+  },
+  {
+   "id": "JJJ16",
+   "num": "045",
+   "name": "'47 Chevy Fleetline",
+   "series": "Layin' Low",
+   "sn": "3/5",
+   "type": "",
+   "tags": [],
+   "wiki": "'47 Chevy Fleetline",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/8/86/1947Fleetline.jpg/revision/latest/scale-to-width-down/320?cb=20251015123252"
+  },
+  {
+   "id": "JJM64",
+   "num": "045",
+   "name": "'47 Chevy Fleetline (2nd Color)",
+   "series": "Red Edition",
+   "sn": "4/12",
+   "type": "",
+   "tags": [
+    "Target exclusive"
+   ],
+   "wiki": "'47 Chevy Fleetline",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/b/be/2026-045_RED_Ed_JJM64_%2747_Fleetline_o4.jpg/revision/latest/scale-to-width-down/320?cb=20260830142317"
+  },
+  {
+   "id": "JJJ17",
+   "num": "046",
+   "name": "Purple Passion",
+   "series": "HW Fan Driven",
+   "sn": "3/5",
+   "type": "",
+   "tags": [],
+   "wiki": "Purple Passion",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/9/96/PinkPassion.jpg/revision/latest/scale-to-width-down/320?cb=20251015123307"
+  },
+  {
+   "id": "JJK91",
+   "num": "046",
+   "name": "Purple Passion (2nd Color)",
+   "series": "HW Fan Driven",
+   "sn": "3/5",
+   "type": "",
+   "tags": [],
+   "wiki": "Purple Passion",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/a/a7/PearlPassion.jpg/revision/latest/scale-to-width-down/320?cb=20260314102701"
+  },
+  {
+   "id": "JJH35",
+   "num": "047",
+   "name": "High-Tail Chaser",
+   "series": "HW Mods",
+   "sn": "1/5",
+   "type": "",
+   "tags": [
+    "New model"
+   ],
+   "wiki": "High-Tail Chaser",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/e/e0/High-TailChaser.jpg/revision/latest/scale-to-width-down/320?cb=20251015123328"
+  },
+  {
+   "id": "JJK92",
+   "num": "047",
+   "name": "High-Tail Chaser (2nd Color)",
+   "series": "HW Mods",
+   "sn": "1/5",
+   "type": "",
+   "tags": [
+    "New model"
+   ],
+   "wiki": "High-Tail Chaser",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/c/c0/Gray-TailChaser.jpg/revision/latest/scale-to-width-down/320?cb=20260303120825"
+  },
+  {
+   "id": "JJJ19",
+   "num": "048",
+   "name": "Monster High Ghoul Mobile",
+   "series": "Mattel",
+   "sn": "2/5",
+   "type": "",
+   "tags": [],
+   "wiki": "Monster High Ghoul Mobile",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/8/88/MonsterHighCar.jpg/revision/latest/scale-to-width-down/320?cb=20251018122831"
+  },
+  {
+   "id": "JJK93",
+   "num": "048",
+   "name": "Monster High Ghoul Mobile (2nd Color)",
+   "series": "Mattel",
+   "sn": "2/5",
+   "type": "",
+   "tags": [],
+   "wiki": "Monster High Ghoul Mobile",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/4/44/InvertaMobile.jpg/revision/latest/scale-to-width-down/320?cb=20260311125839"
+  },
+  {
+   "id": "JJJ18",
+   "num": "049",
+   "name": "Quick Chat",
+   "series": "Mattel",
+   "sn": "3/5",
+   "type": "",
+   "tags": [],
+   "wiki": "Quick Chat",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/1/1f/PhoneCall.jpg/revision/latest/scale-to-width-down/320?cb=20251121094806"
+  },
+  {
+   "id": "JJK82",
+   "num": "049",
+   "name": "Quick Chat (2nd Color)",
+   "series": "Mattel",
+   "sn": "3/5",
+   "type": "",
+   "tags": [],
+   "wiki": "Quick Chat",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/6/62/PhoneShaker.jpg/revision/latest/scale-to-width-down/320?cb=20260303120902"
+  },
+  {
+   "id": "JJJ20",
+   "num": "050",
+   "name": "Bugatti Bolide",
+   "series": "HW Starting Grid",
+   "sn": "4/10",
+   "type": "",
+   "tags": [],
+   "wiki": "Bugatti Bolide",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/9/92/RacingBolide.jpg/revision/latest/scale-to-width-down/320?cb=20251018122844"
+  },
+  {
+   "id": "JJL22",
+   "num": "050",
+   "name": "Bugatti Bolide (2nd Color)",
+   "series": "HW Starting Grid",
+   "sn": "4/10",
+   "type": "",
+   "tags": [],
+   "wiki": "Bugatti Bolide",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/b/b5/L%C3%A9Bolide.jpg/revision/latest/scale-to-width-down/320?cb=20260530095041"
+  },
+  {
+   "id": "JJJ21",
+   "num": "051",
+   "name": "The Dark Knight Batmobile",
+   "series": "Batman",
+   "sn": "2/5",
+   "type": "",
+   "tags": [],
+   "wiki": "The Dark Knight Batmobile",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/f/fe/TheTumbler.jpg/revision/latest/scale-to-width-down/320?cb=20251121094824"
+  },
+  {
+   "id": "JJL13",
+   "num": "051",
+   "name": "The Dark Knight Batmobile (2nd Color)",
+   "series": "Batman",
+   "sn": "2/5",
+   "type": "",
+   "tags": [],
+   "wiki": "The Dark Knight Batmobile",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/7/7a/TumblerBatmobile.jpg/revision/latest/scale-to-width-down/320?cb=20260530095112"
+  },
+  {
+   "id": "JJJ22",
+   "num": "052",
+   "name": "Porsche 911 Turbo Cabriolet",
+   "series": "Drop Tops",
+   "sn": "3/5",
+   "type": "",
+   "tags": [],
+   "wiki": "Porsche 911 Turbo Cabriolet",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/b/b9/964Turbo.jpg/revision/latest/scale-to-width-down/320?cb=20251121094844"
+  },
+  {
+   "id": "JJM67",
+   "num": "052",
+   "name": "Porsche 911 Turbo Cabriolet (2nd Color)",
+   "series": "Red Edition",
+   "sn": "5/12",
+   "type": "",
+   "tags": [
+    "Target exclusive"
+   ],
+   "wiki": "Porsche 911 Turbo Cabriolet",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/4/49/JJM67_RED_o4.jpg/revision/latest/scale-to-width-down/320?cb=20260319061551"
+  },
+  {
+   "id": "JJL82",
+   "num": "052",
+   "name": "Porsche 911 Turbo Cabriolet (3rd Color)",
+   "series": "Drop Tops",
+   "sn": "3/5",
+   "type": "",
+   "tags": [],
+   "wiki": "Porsche 911 Turbo Cabriolet",
+   "image": null
+  },
+  {
+   "id": "JJJ23",
+   "num": "053",
+   "name": "'69 Chevelle",
+   "series": "X-Raycers",
+   "sn": "3/5",
+   "type": "",
+   "tags": [],
+   "wiki": "'69 Chevelle (X-Raycers)",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/a/a0/1969Chevelle.jpg/revision/latest/scale-to-width-down/320?cb=20251121094921"
+  },
+  {
+   "id": "JJK83",
+   "num": "053",
+   "name": "'69 Chevelle (2nd Color)",
+   "series": "X-Raycers",
+   "sn": "3/5",
+   "type": "",
+   "tags": [],
+   "wiki": "'69 Chevelle (X-Raycers)",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/2/29/Chevellelicious.jpg/revision/latest/scale-to-width-down/320?cb=20260311130430"
+  },
+  {
+   "id": "JJJ24",
+   "num": "054",
+   "name": "Donut Drifter",
+   "series": "Sweet Rides",
+   "sn": "1/5",
+   "type": "",
+   "tags": [],
+   "wiki": "Donut Drifter",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/7/77/DonutCar.jpg/revision/latest/scale-to-width-down/320?cb=20251121094944"
+  },
+  {
+   "id": "JJL31",
+   "num": "054",
+   "name": "Donut Drifter (2nd Color)",
+   "series": "Sweet Rides",
+   "sn": "1/5",
+   "type": "",
+   "tags": [],
+   "wiki": "Donut Drifter",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/a/a3/DriftingDonut.jpg/revision/latest/scale-to-width-down/320?cb=20260802141211"
+  },
+  {
+   "id": "JJJ25",
+   "num": "055",
+   "name": "Dessert Drifter",
+   "series": "Sweet Rides",
+   "sn": "2/5",
+   "type": "",
+   "tags": [],
+   "wiki": "Dessert Drifter",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/9/9b/JelloCar.jpg/revision/latest/scale-to-width-down/320?cb=20251121095007"
+  },
+  {
+   "id": "JJK84",
+   "num": "055",
+   "name": "Dessert Drifter (2nd Color)",
+   "series": "Sweet Rides",
+   "sn": "2/5",
+   "type": "",
+   "tags": [],
+   "wiki": "Dessert Drifter",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/e/ec/OrangeJello.jpg/revision/latest/scale-to-width-down/320?cb=20260311125902"
+  },
+  {
+   "id": "JJJ26",
+   "num": "056",
+   "name": "'67 Camaro",
+   "series": "HW Dream Garage",
+   "sn": "3/5",
+   "type": "",
+   "tags": [],
+   "wiki": "'67 Camaro (2022)",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/c/c0/DreamCamaro.jpg/revision/latest/scale-to-width-down/320?cb=20251121095024"
+  },
+  {
+   "id": "JJM46",
+   "num": "056",
+   "name": "'67 Camaro (2nd Color)",
+   "series": "HW Dream Garage",
+   "sn": "3/5",
+   "type": "",
+   "tags": [
+    "Dollar Tree exclusive"
+   ],
+   "wiki": "'67 Camaro (2022)",
+   "image": null
+  },
+  {
+   "id": "JJJ27",
+   "num": "057",
+   "name": "Raijin Express",
+   "series": "HW Heavyweights",
+   "sn": "3/5",
+   "type": "",
+   "tags": [],
+   "wiki": "Raijin Express",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/3/33/NekoRaijin.jpg/revision/latest/scale-to-width-down/320?cb=20251015123346"
+  },
+  {
+   "id": "JJK85",
+   "num": "057",
+   "name": "Raijin Express (2nd Color)",
+   "series": "HW Heavyweights",
+   "sn": "3/5",
+   "type": "",
+   "tags": [],
+   "wiki": "Raijin Express",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/c/ce/Darkraijin.jpg/revision/latest/scale-to-width-down/320?cb=20260314103036"
+  },
+  {
+   "id": "JJM02",
+   "num": "058",
+   "name": "Electro Silhouette",
+   "series": "HW EV",
+   "sn": "5/10",
+   "type": "TH",
+   "tags": [],
+   "wiki": "Electro Silhouette",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/7/7f/ElectroSilhouetteTH.jpeg/revision/latest/scale-to-width-down/320?cb=20251221174800"
+  },
+  {
+   "id": "JJJ28",
+   "num": "059",
+   "name": "Lucid Air",
+   "series": "HW EV",
+   "sn": "6/10",
+   "type": "",
+   "tags": [],
+   "wiki": "Lucid Air",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/6/6b/2022LucidAir.jpg/revision/latest/scale-to-width-down/320?cb=20251121095044"
+  },
+  {
+   "id": "JJL14",
+   "num": "059",
+   "name": "Lucid Air (2nd Color)",
+   "series": "HW EV",
+   "sn": "6/10",
+   "type": "",
+   "tags": [],
+   "wiki": "Lucid Air",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/c/c2/LucidAirSapphire.jpg/revision/latest/scale-to-width-down/320?cb=20260530095232"
+  },
+  {
+   "id": "JJH37",
+   "num": "060",
+   "name": "Toyota Prius Custom",
+   "series": "HW J-Imports",
+   "sn": "1/10",
+   "type": "",
+   "tags": [
+    "New model"
+   ],
+   "wiki": "Toyota Prius Custom",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/c/c0/ToyotaPriusCustom.jpg/revision/latest/scale-to-width-down/320?cb=20251216105344"
+  },
+  {
+   "id": "JJM48",
+   "num": "060",
+   "name": "Toyota Prius Custom (2nd Color)",
+   "series": "HW J-Imports",
+   "sn": "1/10",
+   "type": "",
+   "tags": [
+    "New model",
+    "Dollar Tree exclusive"
+   ],
+   "wiki": "Toyota Prius Custom",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/1/1f/2026_Prius_Custom_DT_plain.jpg/revision/latest/scale-to-width-down/320?cb=20260707091050"
+  },
+  {
+   "id": "JJL34",
+   "num": "060",
+   "name": "Toyota Prius Custom (3rd Color)",
+   "series": "HW J-Imports",
+   "sn": "1/10",
+   "type": "",
+   "tags": [
+    "New model"
+   ],
+   "wiki": "Toyota Prius Custom",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/b/b9/ArmyPrius.jpg/revision/latest/scale-to-width-down/320?cb=20260802141238"
+  },
+  {
+   "id": "JJJ29",
+   "num": "061",
+   "name": "Mazda RX-7",
+   "series": "HW J-Imports",
+   "sn": "2/10",
+   "type": "",
+   "tags": [],
+   "wiki": "Mazda RX-7",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/e/ea/1978MazdaRX-7.jpg/revision/latest/scale-to-width-down/320?cb=20251121095109"
+  },
+  {
+   "id": "JJL35",
+   "num": "061",
+   "name": "Mazda RX-7 (2nd Color)",
+   "series": "HW J-Imports",
+   "sn": "2/10",
+   "type": "",
+   "tags": [],
+   "wiki": "Mazda RX-7",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/6/6a/MazdaRX-7Custom.jpg/revision/latest/scale-to-width-down/320?cb=20260802141313"
+  },
+  {
+   "id": "JJJ30",
+   "num": "062",
+   "name": "Ferrari 365 GTB4 Competizione",
+   "series": "Ferrari",
+   "sn": "2/5",
+   "type": "",
+   "tags": [],
+   "wiki": "Ferrari 365 GTB4 Competizione",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/f/f1/365Comp.jpg/revision/latest/scale-to-width-down/320?cb=20251121095125"
+  },
+  {
+   "id": "JJL06",
+   "num": "062",
+   "name": "Ferrari 365 GTB4 Competizione (2nd Color)",
+   "series": "Ferrari",
+   "sn": "2/5",
+   "type": "",
+   "tags": [],
+   "wiki": "Ferrari 365 GTB4 Competizione",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/e/e7/Ferrari365GTB4C.jpg/revision/latest/scale-to-width-down/320?cb=20260430100854"
+  },
+  {
+   "id": "JJJ31",
+   "num": "063",
+   "name": "Ferrari F40 Competizione",
+   "series": "Ferrari",
+   "sn": "3/5",
+   "type": "",
+   "tags": [],
+   "wiki": "Ferrari F40 Competizione",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/a/a2/FerrariF40Comp.jpg/revision/latest/scale-to-width-down/320?cb=20251111083225"
+  },
+  {
+   "id": "JJM17",
+   "num": "063",
+   "name": "Ferrari F40 Competizione",
+   "series": "Ferrari",
+   "sn": "3/5",
+   "type": "STH",
+   "tags": [],
+   "wiki": "Ferrari F40 Competizione",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/b/b7/NardoF40Comp.jpg/revision/latest/scale-to-width-down/320?cb=20251111083240"
+  },
+  {
+   "id": "JJJ32",
+   "num": "064",
+   "name": "Mercedes-Benz Unimog 1300L",
+   "series": "Truckin' Along",
+   "sn": "4/5",
+   "type": "",
+   "tags": [],
+   "wiki": "Mercedes-Benz Unimog 1300L",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/6/64/Unimog1300.jpg/revision/latest/scale-to-width-down/320?cb=20251209220115"
+  },
+  {
+   "id": "JJH40",
+   "num": "065",
+   "name": "Drift Box",
+   "series": "HW Euro",
+   "sn": "1/10",
+   "type": "",
+   "tags": [
+    "New model"
+   ],
+   "wiki": "Drift Box",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/3/3f/DriftBox.jpg/revision/latest/scale-to-width-down/320?cb=20251015123444"
+  },
+  {
+   "id": "JJL09",
+   "num": "065",
+   "name": "Drift Box (2nd Color)",
+   "series": "HW Euro",
+   "sn": "1/10",
+   "type": "",
+   "tags": [
+    "New model"
+   ],
+   "wiki": "Drift Box",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/c/c0/NukeHatch.jpg/revision/latest/scale-to-width-down/320?cb=20260430100921"
+  },
+  {
+   "id": "JJJ33",
+   "num": "066",
+   "name": "'17 Audi RS 6 Avant",
+   "series": "HW Euro",
+   "sn": "2/10",
+   "type": "",
+   "tags": [],
+   "wiki": "'17 Audi RS 6 Avant",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/1/1a/2017Avant.jpg/revision/latest/scale-to-width-down/320?cb=20251121095157"
+  },
+  {
+   "id": "JJK90",
+   "num": "066",
+   "name": "'17 Audi RS 6 Avant (2nd Color)",
+   "series": "HW Euro",
+   "sn": "2/10",
+   "type": "",
+   "tags": [],
+   "wiki": "'17 Audi RS 6 Avant",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/6/6f/2017RS6.jpg/revision/latest/scale-to-width-down/320?cb=20260311125926"
+  },
+  {
+   "id": "JJJ34",
+   "num": "067",
+   "name": "Lotus Cortina",
+   "series": "HW Euro",
+   "sn": "3/10",
+   "type": "",
+   "tags": [],
+   "wiki": "Lotus Cortina",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/9/99/1963Cortina.jpg/revision/latest/scale-to-width-down/320?cb=20251121095216"
+  },
+  {
+   "id": "JJM47",
+   "num": "067",
+   "name": "Lotus Cortina (2nd Color)",
+   "series": "HW Euro",
+   "sn": "3/10",
+   "type": "",
+   "tags": [
+    "Dollar Tree exclusive"
+   ],
+   "wiki": "Lotus Cortina",
+   "image": null
+  },
+  {
+   "id": "JJL16",
+   "num": "067",
+   "name": "Lotus Cortina (3rd Color)",
+   "series": "HW Euro",
+   "sn": "3/10",
+   "type": "",
+   "tags": [],
+   "wiki": "Lotus Cortina",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/b/b7/ConsulCortina.jpg/revision/latest/scale-to-width-down/320?cb=20260530095259"
+  },
+  {
+   "id": "JJJ35",
+   "num": "068",
+   "name": "Visa Cash App Racing Bulls Formula One Team",
+   "series": "Formula 1",
+   "sn": "2/5",
+   "type": "",
+   "tags": [],
+   "wiki": "Formula 1 (2025)",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/e/e8/VCARB02.jpg/revision/latest/scale-to-width-down/320?cb=20251216105514"
+  },
+  {
+   "id": "JJJ36",
+   "num": "069",
+   "name": "Volvo 240 Drift Wagon",
+   "series": "HW Mods",
+   "sn": "2/5",
+   "type": "",
+   "tags": [],
+   "wiki": "Volvo 240 Drift Wagon",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/a/a4/VolvoDriftWagon.jpg/revision/latest/scale-to-width-down/320?cb=20251121095318"
+  },
+  {
+   "id": "JJL20",
+   "num": "069",
+   "name": "Volvo 240 Drift Wagon (2nd Color)",
+   "series": "HW Mods",
+   "sn": "2/5",
+   "type": "",
+   "tags": [],
+   "wiki": "Volvo 240 Drift Wagon",
+   "image": null
+  },
+  {
+   "id": "JJJ37",
+   "num": "070",
+   "name": "Decidedly Go",
+   "series": "Mattel",
+   "sn": "4/5",
+   "type": "",
+   "tags": [],
+   "wiki": "Decidedly Go",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/d/dd/8Ballin%27.jpg/revision/latest/scale-to-width-down/320?cb=20251121095334"
+  },
+  {
+   "id": "JJL12",
+   "num": "070",
+   "name": "Decidedly Go (2nd Color)",
+   "series": "Mattel",
+   "sn": "4/5",
+   "type": "",
+   "tags": [],
+   "wiki": "Decidedly Go",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/4/43/RedBallin%27.jpg/revision/latest/scale-to-width-down/320?cb=20260430100952"
+  },
+  {
+   "id": "JJH39",
+   "num": "071",
+   "name": "Austin Mini Cooper S",
+   "series": "Then and Now",
+   "sn": "1/10",
+   "type": "",
+   "tags": [
+    "New model"
+   ],
+   "wiki": "Austin Mini Cooper S",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/c/c8/AustinMini.jpg/revision/latest/scale-to-width-down/320?cb=20251213090022"
+  },
+  {
+   "id": "JJK94",
+   "num": "071",
+   "name": "Austin Mini Cooper S (2nd Color)",
+   "series": "Then and Now",
+   "sn": "1/10",
+   "type": "",
+   "tags": [
+    "New model"
+   ],
+   "wiki": "Austin Mini Cooper S",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/3/3d/RacingMini.jpg/revision/latest/scale-to-width-down/320?cb=20260311125951"
+  },
+  {
+   "id": "JJJ38",
+   "num": "072",
+   "name": "Datsun 240Z",
+   "series": "Then and Now",
+   "sn": "2/10",
+   "type": "",
+   "tags": [],
+   "wiki": "Datsun 240Z",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/1/17/1972240Z.jpg/revision/latest/scale-to-width-down/320?cb=20251121095527"
+  },
+  {
+   "id": "JJL53",
+   "num": "072",
+   "name": "Datsun 240Z (2nd Color)",
+   "series": "Then and Now",
+   "sn": "2/10",
+   "type": "",
+   "tags": [],
+   "wiki": "Datsun 240Z",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/5/54/1972Datsun240Z.jpg/revision/latest/scale-to-width-down/320?cb=20260802141347"
+  },
+  {
+   "id": "JJM69",
+   "num": "072",
+   "name": "Datsun 240Z (3rd Color)",
+   "series": "Then and Now",
+   "sn": "2/10",
+   "type": "",
+   "tags": [],
+   "wiki": "Datsun 240Z",
+   "image": null
+  },
+  {
+   "id": "JNG69",
+   "num": "073",
+   "name": "BMW M4 GT3",
+   "series": "HW Starting Grid",
+   "sn": "5/10",
+   "type": "",
+   "tags": [
+    "New model"
+   ],
+   "wiki": "BMW M4 GT3",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/8/8d/BMWM4GT3.jpg/revision/latest/scale-to-width-down/320?cb=20260430101031"
+  },
+  {
+   "id": "JJK96",
+   "num": "073",
+   "name": "BMW M4 GT3 (2nd Color)",
+   "series": "HW Starting Grid",
+   "sn": "5/10",
+   "type": "",
+   "tags": [
+    "New model"
+   ],
+   "wiki": "BMW M4 GT3",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/2/21/BMW_M4_GT3_JJK96.jpg/revision/latest/scale-to-width-down/320?cb=20261115073537"
+  },
+  {
+   "id": "JJJ39",
+   "num": "074",
+   "name": "McLaren W1",
+   "series": "Exoticars",
+   "sn": "5/10",
+   "type": "",
+   "tags": [],
+   "wiki": "McLaren W1",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/c/c8/2025W1.jpg/revision/latest/scale-to-width-down/320?cb=20251121095544"
+  },
+  {
+   "id": "JJM60",
+   "num": "074",
+   "name": "McLaren W1 (2nd Color)",
+   "series": "Red Edition",
+   "sn": "6/12",
+   "type": "",
+   "tags": [
+    "Target exclusive"
+   ],
+   "wiki": "McLaren W1",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/8/83/McLarenW1_RedEdition2026_Large.jpeg/revision/latest/scale-to-width-down/320?cb=20261001222437"
+  },
+  {
+   "id": "JJL43",
+   "num": "074",
+   "name": "McLaren W1 (3rd Color)",
+   "series": "Exoticars",
+   "sn": "5/10",
+   "type": "",
+   "tags": [],
+   "wiki": "McLaren W1",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/8/87/2026McLarenW1.jpg/revision/latest/scale-to-width-down/320?cb=20260802141418"
+  },
+  {
+   "id": "JJH43",
+   "num": "075",
+   "name": "X-cceleron",
+   "series": "Exoticars",
+   "sn": "6/10",
+   "type": "",
+   "tags": [
+    "New model"
+   ],
+   "wiki": "X-cceleron",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/1/17/X-cceleron.jpg/revision/latest/scale-to-width-down/320?cb=20251216105543"
+  },
+  {
+   "id": "JJL23",
+   "num": "075",
+   "name": "X-cceleron (2nd Color)",
+   "series": "Exoticars",
+   "sn": "6/10",
+   "type": "",
+   "tags": [
+    "New model"
+   ],
+   "wiki": "X-cceleron",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/8/89/Blackcceleron.jpg/revision/latest/scale-to-width-down/320?cb=20260802141447"
+  },
+  {
+   "id": "JJJ40",
+   "num": "076",
+   "name": "'76 Chevy Chevette",
+   "series": "Drag Racers",
+   "sn": "1/10",
+   "type": "",
+   "tags": [],
+   "wiki": "'76 Chevy Chevette",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/8/8b/DragChevette.jpg/revision/latest/scale-to-width-down/320?cb=20251121095559"
+  },
+  {
+   "id": "JJL45",
+   "num": "076",
+   "name": "'76 Chevy Chevette (2nd Color)",
+   "series": "Drag Racers",
+   "sn": "1/10",
+   "type": "",
+   "tags": [],
+   "wiki": "'76 Chevy Chevette",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/4/4e/ChevetteDragster.jpg/revision/latest/scale-to-width-down/320?cb=20260802141521"
+  },
+  {
+   "id": "JJJ41",
+   "num": "077",
+   "name": "Supercharged",
+   "series": "Drag Racers",
+   "sn": "2/10",
+   "type": "",
+   "tags": [],
+   "wiki": "Supercharged",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/6/63/NHRASupercharged.jpg/revision/latest/scale-to-width-down/320?cb=20251216110020"
+  },
+  {
+   "id": "JJL02",
+   "num": "077",
+   "name": "Supercharged (2nd Color)",
+   "series": "Drag Racers",
+   "sn": "2/10",
+   "type": "",
+   "tags": [],
+   "wiki": "Supercharged",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/9/94/ElectricFunnyCar.jpg/revision/latest/scale-to-width-down/320?cb=20260430101156"
+  },
+  {
+   "id": "JJJ43",
+   "num": "078",
+   "name": "Hako Type D",
+   "series": "Compact Kings",
+   "sn": "1/10",
+   "type": "",
+   "tags": [],
+   "wiki": "Hako Type D",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/b/b7/CompactSupotsuka.jpg/revision/latest/scale-to-width-down/320?cb=20251216110051"
+  },
+  {
+   "id": "JJL57",
+   "num": "078",
+   "name": "Hako Type D (2nd Color)",
+   "series": "Compact Kings",
+   "sn": "1/10",
+   "type": "",
+   "tags": [],
+   "wiki": "Hako Type D",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/8/8d/Hako_Type_D_Black.jpg/revision/latest/scale-to-width-down/320?cb=20261022200327"
+  },
+  {
+   "id": "JJJ44",
+   "num": "079",
+   "name": "Hoto Roto",
+   "series": "Compact Kings",
+   "sn": "2/10",
+   "type": "",
+   "tags": [],
+   "wiki": "Hoto Roto",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/5/57/BlackRoto.jpg/revision/latest/scale-to-width-down/320?cb=20251216110108"
+  },
+  {
+   "id": "JJL27",
+   "num": "079",
+   "name": "Hoto Roto (2nd Color)",
+   "series": "Compact Kings",
+   "sn": "2/10",
+   "type": "",
+   "tags": [],
+   "wiki": "Hoto Roto",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/b/b2/GoldRoto.jpg/revision/latest/scale-to-width-down/320?cb=20260802141553"
+  },
+  {
+   "id": "JJJ65",
+   "num": "080",
+   "name": "Kei Swap",
+   "series": "Compact Kings",
+   "sn": "3/10",
+   "type": "",
+   "tags": [],
+   "wiki": "Kei Swap",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/7/71/GabeSwap.jpg/revision/latest/scale-to-width-down/320?cb=20260103095921"
+  },
+  {
+   "id": "JJL28",
+   "num": "080",
+   "name": "Kei Swap (2nd Color)",
+   "series": "Compact Kings",
+   "sn": "3/10",
+   "type": "",
+   "tags": [],
+   "wiki": "Kei Swap",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/2/21/MGSwap.jpg/revision/latest/scale-to-width-down/320?cb=20260802141626"
+  },
+  {
+   "id": "JJM03",
+   "num": "081",
+   "name": "Hot Wheengs",
+   "series": "X-Raycers",
+   "sn": "4/5",
+   "type": "TH",
+   "tags": [],
+   "wiki": "Hot Wheengs",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/5/59/HotSauce.jpg/revision/latest/scale-to-width-down/320?cb=20251216110138"
+  },
+  {
+   "id": "JJJ45",
+   "num": "082",
+   "name": "Birthday Burner",
+   "series": "Sweet Rides",
+   "sn": "3/5",
+   "type": "",
+   "tags": [],
+   "wiki": "Birthday Burner",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/c/c7/CakeBake.jpg/revision/latest/scale-to-width-down/320?cb=20251216110235"
+  },
+  {
+   "id": "JJL62",
+   "num": "082",
+   "name": "Birthday Burner (2nd Color)",
+   "series": "Sweet Rides",
+   "sn": "3/5",
+   "type": "",
+   "tags": [],
+   "wiki": "Birthday Burner",
+   "image": null
+  },
+  {
+   "id": "JJJ46",
+   "num": "083",
+   "name": "Rapid Pulse",
+   "series": "HW Heavyweights",
+   "sn": "4/5",
+   "type": "",
+   "tags": [],
+   "wiki": "Rapid Pulse",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/e/e7/TrackPulse.jpg/revision/latest/scale-to-width-down/320?cb=20251216122741"
+  },
+  {
+   "id": "JJL04",
+   "num": "083",
+   "name": "Rapid Pulse (2nd Color)",
+   "series": "HW Heavyweights",
+   "sn": "4/5",
+   "type": "",
+   "tags": [],
+   "wiki": "Rapid Pulse",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/1/15/HeavyPulse.jpg/revision/latest/scale-to-width-down/320?cb=20260430101320"
+  },
+  {
+   "id": "JJJ47",
+   "num": "084",
+   "name": "Polestar TRX",
+   "series": "HW EV",
+   "sn": "7/10",
+   "type": "",
+   "tags": [],
+   "wiki": "Polestar TRX",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/6/6f/RacingTRX.jpg/revision/latest/scale-to-width-down/320?cb=20251216110507"
+  },
+  {
+   "id": "JJL49",
+   "num": "084",
+   "name": "Polestar (2nd Color)",
+   "series": "HW EV",
+   "sn": "7/10",
+   "type": "",
+   "tags": [],
+   "wiki": "Polestar TRX",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/3/3c/PolestarSupercar.jpg/revision/latest/scale-to-width-down/320?cb=20260802141659"
+  },
+  {
+   "id": "JJJ48",
+   "num": "085",
+   "name": "Voltage Spike",
+   "series": "HW EV",
+   "sn": "8/10",
+   "type": "",
+   "tags": [],
+   "wiki": "Voltage Spike",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/b/b7/Spiker.jpg/revision/latest/scale-to-width-down/320?cb=20251216110526"
+  },
+  {
+   "id": "JJL32",
+   "num": "085",
+   "name": "Voltage Spike (2nd Color)",
+   "series": "HW EV",
+   "sn": "8/10",
+   "type": "",
+   "tags": [],
+   "wiki": "Voltage Spike",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/2/27/OrangeSpiker.jpg/revision/latest/scale-to-width-down/320?cb=20260802141739"
+  },
+  {
+   "id": "JJH46",
+   "num": "086",
+   "name": "VW ID. Buzz Bomb",
+   "series": "HW Euro",
+   "sn": "4/10",
+   "type": "",
+   "tags": [
+    "New model"
+   ],
+   "wiki": "VW ID. Buzz Bomb",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/e/e5/VolkswagenID.BuzzBomb.jpg/revision/latest/scale-to-width-down/320?cb=20251216110548"
+  },
+  {
+   "id": "JJL95",
+   "num": "086",
+   "name": "VW ID. Buzz Bomb (2nd Color)",
+   "series": "HW Euro",
+   "sn": "4/10",
+   "type": "",
+   "tags": [
+    "New model"
+   ],
+   "wiki": "VW ID. Buzz Bomb",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/c/c1/VWBuzzBomb.jpg/revision/latest/scale-to-width-down/320?cb=20260311130016"
+  },
+  {
+   "id": "JJJ49",
+   "num": "087",
+   "name": "Cruise Bruiser",
+   "series": "Wagons",
+   "sn": "1/10",
+   "type": "",
+   "tags": [],
+   "wiki": "Cruise Bruiser",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/4/49/TanBruiser.jpg/revision/latest/scale-to-width-down/320?cb=20251216110622"
+  },
+  {
+   "id": "JJL33",
+   "num": "087",
+   "name": "Cruise Bruiser (2nd Color)",
+   "series": "Wagons",
+   "sn": "1/10",
+   "type": "",
+   "tags": [],
+   "wiki": "Cruise Bruiser",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/0/00/PearlBruiser.jpg/revision/latest/scale-to-width-down/320?cb=20260802141819"
+  },
+  {
+   "id": "JJJ50",
+   "num": "088",
+   "name": "Nissan Skyline 2000 GT-R",
+   "series": "HW J-Imports",
+   "sn": "3/10",
+   "type": "",
+   "tags": [],
+   "wiki": "Nissan Skyline 2000GT-R",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/c/c6/1973NissanKenmeri.jpg/revision/latest/scale-to-width-down/320?cb=20251216110702"
+  },
+  {
+   "id": "JJL68",
+   "num": "088",
+   "name": "Nissan Skyline 2000 GT-R (2nd Color)",
+   "series": "HW J-Imports",
+   "sn": "3/10",
+   "type": "",
+   "tags": [],
+   "wiki": "Nissan Skyline 2000GT-R",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/d/d4/Skyline_2000_GT-R_2026_HW_J-Imports.jpg/revision/latest/scale-to-width-down/320?cb=20261119232708"
+  },
+  {
+   "id": "JJJ51",
+   "num": "089",
+   "name": "1985 Honda CR-X",
+   "series": "HW J-Imports",
+   "sn": "4/10",
+   "type": "",
+   "tags": [],
+   "wiki": "1985 Honda CR-X",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/f/fc/1985HondaCR-XMugen.jpg/revision/latest/scale-to-width-down/320?cb=20251216110719"
+  },
+  {
+   "id": "JJM40",
+   "num": "089",
+   "name": "1985 Honda CR-X (2nd Color - Zamac)",
+   "series": "HW J-Imports",
+   "sn": "4/10",
+   "type": "",
+   "tags": [
+    "Walmart exclusive"
+   ],
+   "wiki": "1985 Honda CR-X",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/f/f5/85CRX2026Zamac.jpg/revision/latest/scale-to-width-down/320?cb=20260522172056"
+  },
+  {
+   "id": "JJL86",
+   "num": "089",
+   "name": "1985 Honda CR-X (3rd Color)",
+   "series": "HW J-Imports",
+   "sn": "4/10",
+   "type": "",
+   "tags": [],
+   "wiki": "1985 Honda CR-X",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/8/80/85_Honda_CRX_2026_HW_J-Imports._Aqua.jpg/revision/latest/scale-to-width-down/320?cb=20261125035512"
+  },
+  {
+   "id": "JJJ52",
+   "num": "090",
+   "name": "'16 Cadillac ATS-V R",
+   "series": "Nightspeed",
+   "sn": "7/10",
+   "type": "",
+   "tags": [],
+   "wiki": "'16 Cadillac ATS-V R",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/b/b4/CadillacGT3.jpg/revision/latest/scale-to-width-down/320?cb=20260103095942"
+  },
+  {
+   "id": "JJL36",
+   "num": "090",
+   "name": "'16 Cadillac ATS-V R (2nd Color)",
+   "series": "Nightspeed",
+   "sn": "7/10",
+   "type": "",
+   "tags": [],
+   "wiki": "'16 Cadillac ATS-V R",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/0/00/2016CadillacGT3.jpg/revision/latest/scale-to-width-down/320?cb=20260802141849"
+  },
+  {
+   "id": "JJJ53",
+   "num": "091",
+   "name": "LB-WORKS Lamborghini Huracán Coupé",
+   "series": "Nightspeed",
+   "sn": "8/10",
+   "type": "",
+   "tags": [],
+   "wiki": "LB-WORKS Lamborghini Huracán Coupé",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/5/5d/LBHurac%C3%A1n.jpg/revision/latest/scale-to-width-down/320?cb=20251216110804"
+  },
+  {
+   "id": "JJJ54",
+   "num": "092",
+   "name": "Feline Lucky",
+   "series": "Experimotors",
+   "sn": "2/5",
+   "type": "",
+   "tags": [],
+   "wiki": "Feline Lucky",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/9/91/I%27mFelineLucky.jpg/revision/latest/scale-to-width-down/320?cb=20251216110828"
+  },
+  {
+   "id": "JJL72",
+   "num": "092",
+   "name": "Feline Lucky (2nd Color)",
+   "series": "Experimotors",
+   "sn": "2/5",
+   "type": "",
+   "tags": [],
+   "wiki": "Feline Lucky",
+   "image": null
+  },
+  {
+   "id": "JJJ55",
+   "num": "093",
+   "name": "Coupé Clip",
+   "series": "Experimotors",
+   "sn": "4/5",
+   "type": "",
+   "tags": [],
+   "wiki": "Coupe Clip",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/7/7d/Coup%C3%A9Clip.jpg/revision/latest/scale-to-width-down/320?cb=20251216110913"
+  },
+  {
+   "id": "JJL05",
+   "num": "093",
+   "name": "El Segundo Coupé Clip (2nd Color)",
+   "series": "Experimotors",
+   "sn": "4/5",
+   "type": "",
+   "tags": [],
+   "wiki": "Coupe Clip",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/e/ea/ElSegundoCoupeClip.jpg/revision/latest/scale-to-width-down/320?cb=20260530095411"
+  },
+  {
+   "id": "JJH41",
+   "num": "094",
+   "name": "Ferrari 12Cilindri",
+   "series": "Ferrari",
+   "sn": "4/5",
+   "type": "",
+   "tags": [
+    "New model"
+   ],
+   "wiki": "Ferrari 12Cilindri",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/6/6f/Ferrari12Cilindri.jpg/revision/latest/scale-to-width-down/320?cb=20251128012749"
+  },
+  {
+   "id": "JJL37",
+   "num": "094",
+   "name": "Ferrari 12Cilindri (2nd Color)",
+   "series": "Ferrari",
+   "sn": "4/5",
+   "type": "",
+   "tags": [
+    "New model"
+   ],
+   "wiki": "Ferrari 12Cilindri",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/a/af/2024Ferrari12Cilindri.jpg/revision/latest/scale-to-width-down/320?cb=20260802141949"
+  },
+  {
+   "id": "JJJ56",
+   "num": "095",
+   "name": "'64 Impala",
+   "series": "Layin' Low",
+   "sn": "4/5",
+   "type": "",
+   "tags": [],
+   "wiki": "'64 Impala",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/c/c8/1964ChevroletImpala.jpg/revision/latest/scale-to-width-down/320?cb=20251216111004"
+  },
+  {
+   "id": "JJM18",
+   "num": "095",
+   "name": "'64 Impala",
+   "series": "Layin' Low",
+   "sn": "4/5",
+   "type": "STH",
+   "tags": [],
+   "wiki": "'64 Impala",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/9/9f/ImpalaSTH.jpg/revision/latest/scale-to-width-down/320?cb=20251126104959"
+  },
+  {
+   "id": "JJJ57",
+   "num": "096",
+   "name": "El Segundo Coupe",
+   "series": "HW Fan Driven",
+   "sn": "4/5",
+   "type": "",
+   "tags": [],
+   "wiki": "El Segundo Coupe",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/e/ec/RacingCoupe.jpg/revision/latest/scale-to-width-down/320?cb=20251216111033"
+  },
+  {
+   "id": "JJL17",
+   "num": "096",
+   "name": "El Segundo Coupe (2nd Color)",
+   "series": "HW Fan Driven",
+   "sn": "4/5",
+   "type": "",
+   "tags": [],
+   "wiki": "El Segundo Coupe",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/6/6c/ESCoupe.jpg/revision/latest/scale-to-width-down/320?cb=20260530095333"
+  },
+  {
+   "id": "JJJ58",
+   "num": "097",
+   "name": "Corvette Grand Sport",
+   "series": "Then and Now",
+   "sn": "3/10",
+   "type": "",
+   "tags": [],
+   "wiki": "Corvette Grand Sport",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/5/54/C2GrandSport.jpg/revision/latest/scale-to-width-down/320?cb=20251121095618"
+  },
+  {
+   "id": "JJJ59",
+   "num": "098",
+   "name": "'96 Porsche Carrera",
+   "series": "Then and Now",
+   "sn": "4/10",
+   "type": "",
+   "tags": [],
+   "wiki": "'96 Porsche Carrera",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/0/01/1996Porsche996.jpg/revision/latest/scale-to-width-down/320?cb=20251216111051"
+  },
+  {
+   "id": "JJL39",
+   "num": "098",
+   "name": "'96 Porsche Carrera (2nd Color)",
+   "series": "Then and Now",
+   "sn": "4/10",
+   "type": "",
+   "tags": [],
+   "wiki": "'96 Porsche Carrera",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/8/86/1996Carrera.jpg/revision/latest/scale-to-width-down/320?cb=20260802142103"
+  },
+  {
+   "id": "JJJ60",
+   "num": "099",
+   "name": "Renault Espace F1",
+   "series": "HW Starting Grid",
+   "sn": "6/10",
+   "type": "",
+   "tags": [],
+   "wiki": "Renault Espace F1",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/4/4d/RacingEspace.jpg/revision/latest/scale-to-width-down/320?cb=20251216111129"
+  },
+  {
+   "id": "JJL40",
+   "num": "099",
+   "name": "Renault Espace F1 (2nd Color)",
+   "series": "HW Starting Grid",
+   "sn": "6/10",
+   "type": "",
+   "tags": [],
+   "wiki": "Renault Espace F1",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/5/5f/TunedEspace.jpg/revision/latest/scale-to-width-down/320?cb=20260430101422"
+  },
+  {
+   "id": "JJJ61",
+   "num": "100",
+   "name": "Twin Dorado",
+   "series": "HW Starting Grid",
+   "sn": "7/10",
+   "type": "",
+   "tags": [],
+   "wiki": "Twin Dorado",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/4/44/RacingDorado.jpg/revision/latest/scale-to-width-down/320?cb=20251216111219"
+  },
+  {
+   "id": "JJL54",
+   "num": "100",
+   "name": "Twin Dorado (2nd Color)",
+   "series": "HW Starting Grid",
+   "sn": "7/10",
+   "type": "",
+   "tags": [],
+   "wiki": "Twin Dorado",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/2/2a/ChromeDorado.jpg/revision/latest/scale-to-width-down/320?cb=20260802142544"
+  },
+  {
+   "id": "JJH99",
+   "num": "101",
+   "name": "'17 Pagani Huayra Roadster",
+   "series": "Exoticars",
+   "sn": "7/10",
+   "type": "",
+   "tags": [],
+   "wiki": "'17 Pagani Huayra Roadster",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/a/ac/2017Huayra.jpg/revision/latest/scale-to-width-down/320?cb=20260121131545"
+  },
+  {
+   "id": "JJK30",
+   "num": "102",
+   "name": "Pass'n Gasser",
+   "series": "Drag Racers",
+   "sn": "3/10",
+   "type": "",
+   "tags": [],
+   "wiki": "Pass'n Gasser",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/7/7e/Passin%27Gas.jpg/revision/latest/scale-to-width-down/320?cb=20251216111241"
+  },
+  {
+   "id": "JJM59",
+   "num": "102",
+   "name": "Pass'n Gasser (2nd Color)",
+   "series": "Red Edition",
+   "sn": "11/12",
+   "type": "",
+   "tags": [
+    "Target exclusive"
+   ],
+   "wiki": "Pass'n Gasser",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/b/ba/JJM59_2026-102_RED_Ed_Pass%27n_Gasser_o4.jpg/revision/latest/scale-to-width-down/320?cb=20261006191517"
+  },
+  {
+   "id": "JJH47",
+   "num": "103",
+   "name": "Eggshelleracer",
+   "series": "Drag Racers",
+   "sn": "4/10",
+   "type": "",
+   "tags": [
+    "New model"
+   ],
+   "wiki": "Eggshelleracer",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/0/0e/Eggshelleracer.jpg/revision/latest/scale-to-width-down/320?cb=20260103100024"
+  },
+  {
+   "id": "JJL25",
+   "num": "103",
+   "name": "Eggshelleracer (2nd Color)",
+   "series": "Drag Racers",
+   "sn": "4/10",
+   "type": "",
+   "tags": [
+    "New model"
+   ],
+   "wiki": "Eggshelleracer",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/6/61/EggshellRacer.jpg/revision/latest/scale-to-width-down/320?cb=20260802142612"
+  },
+  {
+   "id": "JJJ63",
+   "num": "104",
+   "name": "'68 Dodge Dart",
+   "series": "Drag Racers",
+   "sn": "5/10",
+   "type": "",
+   "tags": [],
+   "wiki": "'68 Dodge Dart",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/8/89/1968Dart.jpg/revision/latest/scale-to-width-down/320?cb=20260103100040"
+  },
+  {
+   "id": "JJL79",
+   "num": "104",
+   "name": "'68 Dodge Dart (2nd Color)",
+   "series": "Drag Racers",
+   "sn": "5/10",
+   "type": "",
+   "tags": [],
+   "wiki": "'68 Dodge Dart",
+   "image": null
+  },
+  {
+   "id": "JJJ66",
+   "num": "105",
+   "name": "'85 Honda City Turbo II",
+   "series": "Compact Kings",
+   "sn": "4/10",
+   "type": "",
+   "tags": [],
+   "wiki": "'85 Honda City Turbo II",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/4/4f/HondaCityTurbo.jpg/revision/latest/scale-to-width-down/320?cb=20260103100055"
+  },
+  {
+   "id": "JJL47",
+   "num": "105",
+   "name": "'85 Honda City Turbo II (2nd Color)",
+   "series": "Compact Kings",
+   "sn": "4/10",
+   "type": "",
+   "tags": [],
+   "wiki": "'85 Honda City Turbo II",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/2/2f/1985HondaCityTurbo.jpg/revision/latest/scale-to-width-down/320?cb=20260802142639"
+  },
+  {
+   "id": "JJJ82",
+   "num": "106",
+   "name": "Mazda RX-3",
+   "series": "Compact Kings",
+   "sn": "5/10",
+   "type": "",
+   "tags": [],
+   "wiki": "Mazda RX-3",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/4/43/MazdaRX-3Custom.jpg/revision/latest/scale-to-width-down/320?cb=20260103100117"
+  },
+  {
+   "id": "JJM58",
+   "num": "106",
+   "name": "Mazda RX-3 (2nd Color)",
+   "series": "Red Edition",
+   "sn": "8/12",
+   "type": "",
+   "tags": [
+    "Target exclusive"
+   ],
+   "wiki": "Mazda RX-3",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/c/ca/2026-106_RED_Ed_JJM58_RX-3_o1.jpg/revision/latest/scale-to-width-down/320?cb=20260729113050"
+  },
+  {
+   "id": "JJL80",
+   "num": "106",
+   "name": "Mazda RX-3 (3rd Color)",
+   "series": "Compact Kings",
+   "sn": "5/10",
+   "type": "",
+   "tags": [],
+   "wiki": "Mazda RX-3",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/d/d8/Mazda_RX-3_2026_Compact_Kings.jpg/revision/latest/scale-to-width-down/320?cb=20261125002305"
+  },
+  {
+   "id": "JJJ67",
+   "num": "107",
+   "name": "1966 Bat Boat",
+   "series": "Batman",
+   "sn": "3/5",
+   "type": "",
+   "tags": [],
+   "wiki": "1966 Bat Boat",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/7/7b/1966Batboat.jpg/revision/latest/scale-to-width-down/320?cb=20260103100152"
+  },
+  {
+   "id": "JJL81",
+   "num": "107",
+   "name": "1966 Bat Boat (2nd Color)",
+   "series": "Batman",
+   "sn": "3/5",
+   "type": "",
+   "tags": [],
+   "wiki": "1966 Bat Boat",
+   "image": null
+  },
+  {
+   "id": "JJJ68",
+   "num": "108",
+   "name": "The Simpsons Family Car",
+   "series": "Screen Time",
+   "sn": "3/10",
+   "type": "",
+   "tags": [],
+   "wiki": "The Simpsons Family Car",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/6/6f/SimpsonsCar.jpg/revision/latest/scale-to-width-down/320?cb=20260103100211"
+  },
+  {
+   "id": "JJJ69",
+   "num": "109",
+   "name": "Time Shifter",
+   "series": "Wagons",
+   "sn": "2/10",
+   "type": "",
+   "tags": [],
+   "wiki": "Time Shifter",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/0/0a/Shiftin%27Time.jpg/revision/latest/scale-to-width-down/320?cb=20260103100226"
+  },
+  {
+   "id": "JJL65",
+   "num": "109",
+   "name": "Time Shifter (2nd Color)",
+   "series": "Wagons",
+   "sn": "2/10",
+   "type": "",
+   "tags": [],
+   "wiki": "Time Shifter",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/4/4b/Time_shifter_2026-2.jpg/revision/latest/scale-to-width-down/320?cb=20261027072128"
+  },
+  {
+   "id": "JJJ70",
+   "num": "110",
+   "name": "'70 Chevelle SS Wagon",
+   "series": "Wagons",
+   "sn": "3/10",
+   "type": "",
+   "tags": [],
+   "wiki": "'70 Chevelle SS Wagon",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/c/c4/ATNChevelle.jpg/revision/latest/scale-to-width-down/320?cb=20260103100306"
+  },
+  {
+   "id": "JJJ71",
+   "num": "111",
+   "name": "Long Bloc",
+   "series": "Wagons",
+   "sn": "4/10",
+   "type": "",
+   "tags": [],
+   "wiki": "Long Bloc",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/d/d0/MoonBloc.jpg/revision/latest/scale-to-width-down/320?cb=20260103100340"
+  },
+  {
+   "id": "JJL66",
+   "num": "111",
+   "name": "Long Bloc (2nd Color)",
+   "series": "Wagons",
+   "sn": "4/10",
+   "type": "",
+   "tags": [],
+   "wiki": "Long Bloc",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/f/f2/Long_Bloc_26-2.jpg/revision/latest/scale-to-width-down/320?cb=20261027072246"
+  },
+  {
+   "id": "JJJ72",
+   "num": "112",
+   "name": "'89 Mazda Savanna RX-7 FC3S",
+   "series": "HW J-Imports",
+   "sn": "5/10",
+   "type": "",
+   "tags": [],
+   "wiki": "'89 Mazda Savanna RX-7 FC3S",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/7/7b/1989MazdaRX-7.jpg/revision/latest/scale-to-width-down/320?cb=20260103100355"
+  },
+  {
+   "id": "JJL69",
+   "num": "112",
+   "name": "'89 Mazda Savanna RX-7 FC3S (2nd Color)",
+   "series": "HW J-Imports",
+   "sn": "5/10",
+   "type": "",
+   "tags": [],
+   "wiki": "'89 Mazda Savanna RX-7 FC3S",
+   "image": null
+  },
+  {
+   "id": "JJJ73",
+   "num": "113",
+   "name": "Corvette C7 Z06",
+   "series": "Nightspeed",
+   "sn": "9/10",
+   "type": "",
+   "tags": [],
+   "wiki": "Corvette C7 Z06",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/1/14/2015CorvetteZ06.jpg/revision/latest/scale-to-width-down/320?cb=20260103100415"
+  },
+  {
+   "id": "JJL89",
+   "num": "113",
+   "name": "Corvette C7 Z06 (2nd Color)",
+   "series": "Nightspeed",
+   "sn": "9/10",
+   "type": "",
+   "tags": [],
+   "wiki": "Corvette C7 Z06",
+   "image": null
+  },
+  {
+   "id": "JPD53",
+   "num": "113",
+   "name": "Corvette C7 Z06 (3rd Color)",
+   "series": "Nightspeed",
+   "sn": "9/10",
+   "type": "",
+   "tags": [
+    "Dollar General exclusive"
+   ],
+   "wiki": "Corvette C7 Z06",
+   "image": null
+  },
+  {
+   "id": "JJH45",
+   "num": "114",
+   "name": "Custom '66 Toronado",
+   "series": "Factory Fresh",
+   "sn": "4/5",
+   "type": "",
+   "tags": [
+    "New model"
+   ],
+   "wiki": "Custom '66 Toronado",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/9/91/OldsToronado.jpg/revision/latest/scale-to-width-down/320?cb=20260103100431"
+  },
+  {
+   "id": "JJL93",
+   "num": "114",
+   "name": "Custom '66 Toronado (2nd Color)",
+   "series": "Factory Fresh",
+   "sn": "4/5",
+   "type": "",
+   "tags": [
+    "New model"
+   ],
+   "wiki": "Custom '66 Toronado",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/d/d7/%2766_Toronado_custom_JJL93_Factory_Fresh_4-5_114-250_2026.jpg/revision/latest/scale-to-width-down/320?cb=20261114072655"
+  },
+  {
+   "id": "JPD55",
+   "num": "114",
+   "name": "Custom '66 Toronado (3rd Color)",
+   "series": "Factory Fresh",
+   "sn": "4/5",
+   "type": "",
+   "tags": [
+    "New model",
+    "Dollar General exclusive"
+   ],
+   "wiki": "Custom '66 Toronado",
+   "image": null
+  },
+  {
+   "id": "JMB11",
+   "num": "115",
+   "name": "Custom 2020 Honda e",
+   "series": "HW EV",
+   "sn": "9/10",
+   "type": "",
+   "tags": [
+    "New model"
+   ],
+   "wiki": "Custom 2020 Honda e",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/a/a0/HondaeCustom.jpg/revision/latest/scale-to-width-down/320?cb=20260103100446"
+  },
+  {
+   "id": "JJL64",
+   "num": "115",
+   "name": "Custom 2020 Honda e (2nd Color)",
+   "series": "HW EV",
+   "sn": "9/10",
+   "type": "",
+   "tags": [
+    "New model"
+   ],
+   "wiki": "Custom 2020 Honda e",
+   "image": null
+  },
+  {
+   "id": "JJJ74",
+   "num": "116",
+   "name": "'87 Ford Sierra Cosworth",
+   "series": "HW Euro",
+   "sn": "5/10",
+   "type": "",
+   "tags": [],
+   "wiki": "'87 Ford Sierra Cosworth",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/c/c4/1987Sierra.jpg/revision/latest/scale-to-width-down/320?cb=20260103100500"
+  },
+  {
+   "id": "JJM19",
+   "num": "116",
+   "name": "'87 Ford Sierra Cosworth",
+   "series": "HW Euro",
+   "sn": "5/10",
+   "type": "STH",
+   "tags": [],
+   "wiki": "'87 Ford Sierra Cosworth",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/5/51/2026ML-116B_%28Large%29.JPG/revision/latest/scale-to-width-down/320?cb=20260208034953"
+  },
+  {
+   "id": "JJJ75",
+   "num": "117",
+   "name": "Erikenstein Rod",
+   "series": "Rod Squad",
+   "sn": "1/10",
+   "type": "",
+   "tags": [],
+   "wiki": "Erikenstein Rod",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/6/61/GreenRod.jpg/revision/latest/scale-to-width-down/320?cb=20260103100517"
+  },
+  {
+   "id": "JJL10",
+   "num": "117",
+   "name": "Erikenstein Rod (2nd Color)",
+   "series": "Rod Squad",
+   "sn": "1/10",
+   "type": "",
+   "tags": [],
+   "wiki": "Erikenstein Rod",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/b/b4/AcidRod.jpg/revision/latest/scale-to-width-down/320?cb=20260430101451"
+  },
+  {
+   "id": "JJJ77",
+   "num": "118",
+   "name": "Pedal Driver",
+   "series": "Rod Squad",
+   "sn": "2/10",
+   "type": "",
+   "tags": [],
+   "wiki": "Pedal Driver",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/2/26/PedalDriver.jpg/revision/latest/scale-to-width-down/320?cb=20260103100531"
+  },
+  {
+   "id": "JJL11",
+   "num": "118",
+   "name": "Pedal Driver (2nd Color)",
+   "series": "Rod Squad",
+   "sn": "2/10",
+   "type": "",
+   "tags": [],
+   "wiki": "Pedal Driver",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/8/88/RodDriver.jpg/revision/latest/scale-to-width-down/320?cb=20260430101521"
+  },
+  {
+   "id": "JJJ76",
+   "num": "119",
+   "name": "'33 Ford Lo Boy",
+   "series": "Rod Squad",
+   "sn": "3/10",
+   "type": "",
+   "tags": [],
+   "wiki": "'33 Ford Lo Boy",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/a/ae/FordLoBoy.jpg/revision/latest/scale-to-width-down/320?cb=20260303121013"
+  },
+  {
+   "id": "JJL18",
+   "num": "119",
+   "name": "'33 Ford Lo Boy (2nd Color)",
+   "series": "Rod Squad",
+   "sn": "3/10",
+   "type": "",
+   "tags": [],
+   "wiki": "'33 Ford Lo Boy",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/3/35/LoBoyFord.jpg/revision/latest/scale-to-width-down/320?cb=20260530095450"
+  },
+  {
+   "id": "JJJ78",
+   "num": "120",
+   "name": "Scuderia Ferrari HP",
+   "series": "Formula 1",
+   "sn": "3/5",
+   "type": "",
+   "tags": [],
+   "wiki": "Formula 1 (2025)",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/9/9a/ScuderiaFerrariSF-25.jpg/revision/latest/scale-to-width-down/320?cb=20260110124837"
+  },
+  {
+   "id": "JJJ79",
+   "num": "121",
+   "name": "2023 Nissan Z",
+   "series": "Then and Now",
+   "sn": "5/10",
+   "type": "",
+   "tags": [],
+   "wiki": "2023 Nissan Z",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/9/9d/2023NissanZSport.jpg/revision/latest/scale-to-width-down/320?cb=20251216111257"
+  },
+  {
+   "id": "JJM34",
+   "num": "121",
+   "name": "2023 Nissan Z (2nd Color - Zamac)",
+   "series": "Then and Now",
+   "sn": "5/10",
+   "type": "",
+   "tags": [
+    "Walmart exclusive"
+   ],
+   "wiki": "2023 Nissan Z",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/8/8d/2026-121_JJM34_ZAMAK_2023_Nissan_Z_o1.jpg/revision/latest/scale-to-width-down/320?cb=20260904132557"
+  },
+  {
+   "id": "JJM04",
+   "num": "122",
+   "name": "Cone Shaker",
+   "series": "HW Starting Grid",
+   "sn": "8/10",
+   "type": "TH",
+   "tags": [],
+   "wiki": "Cone Shaker",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/d/d7/HotConez.jpg/revision/latest/scale-to-width-down/320?cb=20260103111850"
+  },
+  {
+   "id": "JJH44",
+   "num": "123",
+   "name": "Maserati Tipo 61",
+   "series": "HW Starting Grid",
+   "sn": "9/10",
+   "type": "",
+   "tags": [
+    "New model"
+   ],
+   "wiki": "Maserati Tipo 61",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/7/76/MaseratiBirdcage.jpg/revision/latest/scale-to-width-down/320?cb=20260103100549"
+  },
+  {
+   "id": "JJM39",
+   "num": "123",
+   "name": "Maserati Tipo 61 (2nd Color)",
+   "series": "Red Edition",
+   "sn": "7/12",
+   "type": "",
+   "tags": [
+    "Target exclusive"
+   ],
+   "wiki": "Maserati Tipo 61",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/1/11/RED_Tipo.jpg/revision/latest/scale-to-width-down/320?cb=20260730164741"
+  },
+  {
+   "id": "JJL41",
+   "num": "123",
+   "name": "Maserati Tipo 61 (3rd Color)",
+   "series": "HW Starting Grid",
+   "sn": "9/10",
+   "type": "",
+   "tags": [
+    "New model"
+   ],
+   "wiki": "Maserati Tipo 61",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/a/a0/Tipo61.jpg/revision/latest/scale-to-width-down/320?cb=20260802142804"
+  },
+  {
+   "id": "JJM05",
+   "num": "124",
+   "name": "2016 Ford GT Race",
+   "series": "Exoticars",
+   "sn": "8/10",
+   "type": "TH",
+   "tags": [],
+   "wiki": "2016 Ford GT Race",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/6/6a/2016FordGTLMGTE.jpg/revision/latest/scale-to-width-down/320?cb=20260121131507"
+  },
+  {
+   "id": "JJH55",
+   "num": "125",
+   "name": "2024 Aston Martin Vantage GT3",
+   "series": "Exoticars",
+   "sn": "9/10",
+   "type": "",
+   "tags": [
+    "New model"
+   ],
+   "wiki": "2024 Aston Martin Vantage GT3",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/1/1f/AstonMartinVantageAMRGT3Evo.jpg/revision/latest/scale-to-width-down/320?cb=20260121131524"
+  },
+  {
+   "id": "JJL24",
+   "num": "125",
+   "name": "2024 Aston Martin Vantage GT3 (2nd Color)",
+   "series": "Exoticars",
+   "sn": "9/10",
+   "type": "",
+   "tags": [
+    "New model"
+   ],
+   "wiki": "2024 Aston Martin Vantage GT3",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/3/3c/VantageGT3Evo.jpg/revision/latest/scale-to-width-down/320?cb=20260530095529"
+  },
+  {
+   "id": "JJJ64",
+   "num": "126",
+   "name": "'64 Dodge 330",
+   "series": "Drag Racers",
+   "sn": "6/10",
+   "type": "",
+   "tags": [
+    "Not in mainline packaging"
+   ],
+   "wiki": "'64 Dodge 330",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/e/e0/1964Dodge330.jpg/revision/latest/scale-to-width-down/320?cb=20260103100603"
+  },
+  {
+   "id": "JJL56",
+   "num": "126",
+   "name": "'64 Dodge 330 (2nd Color)",
+   "series": "Drag Racers",
+   "sn": "6/10",
+   "type": "",
+   "tags": [
+    "Not in mainline packaging"
+   ],
+   "wiki": "'64 Dodge 330",
+   "image": null
+  },
+  {
+   "id": "JJJ80",
+   "num": "127",
+   "name": "Custom '72 Chevy LUV",
+   "series": "Drag Racers",
+   "sn": "7/10",
+   "type": "",
+   "tags": [],
+   "wiki": "Custom '72 Chevy LUV",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/b/b7/1972LUV.jpg/revision/latest/scale-to-width-down/320?cb=20260128102812"
+  },
+  {
+   "id": "JJL63",
+   "num": "127",
+   "name": "Custom '72 Chevy LUV (2nd Color)",
+   "series": "Drag Racers",
+   "sn": "7/10",
+   "type": "",
+   "tags": [],
+   "wiki": "Custom '72 Chevy LUV",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/e/e7/Custom_72_Chevy_Luv_DragRacers_2026.jpg/revision/latest/scale-to-width-down/320?cb=20261120005450"
+  },
+  {
+   "id": "JPJ80",
+   "num": "128",
+   "name": "Datsun 620",
+   "series": "Compact Kings",
+   "sn": "6/10",
+   "type": "",
+   "tags": [],
+   "wiki": "Datsun 620",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/d/d4/DatsunnyDay.jpg/revision/latest/scale-to-width-down/320?cb=20260311130042"
+  },
+  {
+   "id": "JJL26",
+   "num": "128",
+   "name": "Datsun 620 (2nd Color)",
+   "series": "Compact Kings",
+   "sn": "6/10",
+   "type": "",
+   "tags": [],
+   "wiki": "Datsun 620",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/3/35/DatMidnight.jpg/revision/latest/scale-to-width-down/320?cb=20260802142840"
+  },
+  {
+   "id": "JJJ83",
+   "num": "129",
+   "name": "Standard Kart",
+   "series": "Screen Time",
+   "sn": "4/10",
+   "type": "",
+   "tags": [],
+   "wiki": "Standard Kart",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/2/22/StandardKart.jpg/revision/latest/scale-to-width-down/320?cb=20210926022809"
+  },
+  {
+   "id": "JJJ84",
+   "num": "130",
+   "name": "2019 Audi R8 Spyder",
+   "series": "Drop Tops",
+   "sn": "4/5",
+   "type": "",
+   "tags": [],
+   "wiki": "2019 Audi R8 Spyder",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/f/fa/2019AudiR8.jpg/revision/latest/scale-to-width-down/320?cb=20260105100259"
+  },
+  {
+   "id": "JJL60",
+   "num": "130",
+   "name": "2019 Audi R8 Spyder (2nd Color)",
+   "series": "Drop Tops",
+   "sn": "4/5",
+   "type": "",
+   "tags": [],
+   "wiki": "2019 Audi R8 Spyder",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/0/0c/AudiR8SpyderSilver.jpg/revision/latest/scale-to-width-down/320?cb=20261124194946"
+  },
+  {
+   "id": "JJH48",
+   "num": "131",
+   "name": "Fiat Beast of Turin",
+   "series": "Drop Tops",
+   "sn": "5/5",
+   "type": "",
+   "tags": [
+    "New model"
+   ],
+   "wiki": "Fiat Beast of Turin",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/6/64/FiatS76Record.jpg/revision/latest/scale-to-width-down/320?cb=20260303121043"
+  },
+  {
+   "id": "JJM66",
+   "num": "131",
+   "name": "Fiat Beast of Turin (2nd Color - Zamac)",
+   "series": "Drop Tops",
+   "sn": "5/5",
+   "type": "",
+   "tags": [
+    "New model",
+    "Walmart exclusive"
+   ],
+   "wiki": "Fiat Beast of Turin",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/3/3f/JJM66_o4.jpg/revision/latest/scale-to-width-down/320?cb=20260808033638"
+  },
+  {
+   "id": "JJL61",
+   "num": "131",
+   "name": "Fiat Beast of Turin (3rd Color)",
+   "series": "Drop Tops",
+   "sn": "5/5",
+   "type": "",
+   "tags": [
+    "New model"
+   ],
+   "wiki": "Fiat Beast of Turin",
+   "image": null
+  },
+  {
+   "id": "JJJ85",
+   "num": "132",
+   "name": "Bullet Proof",
+   "series": "X-Raycers",
+   "sn": "5/5",
+   "type": "",
+   "tags": [],
+   "wiki": "Bullet Proof",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/9/9d/BulletProof.jpg/revision/latest/scale-to-width-down/320?cb=20260128103036"
+  },
+  {
+   "id": "JJL30",
+   "num": "132",
+   "name": "Bullet Proof (2nd Color)",
+   "series": "X-Raycers",
+   "sn": "5/5",
+   "type": "",
+   "tags": [],
+   "wiki": "Bullet Proof",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/0/06/BlackBullet.jpg/revision/latest/scale-to-width-down/320?cb=20260802142908"
+  },
+  {
+   "id": "JJJ86",
+   "num": "133",
+   "name": "8 Crate",
+   "series": "Wagons",
+   "sn": "5/10",
+   "type": "",
+   "tags": [],
+   "wiki": "8 Crate",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/4/47/8CrateRanchWagon.jpg/revision/latest/scale-to-width-down/320?cb=20260121131615"
+  },
+  {
+   "id": "JJJ87",
+   "num": "134",
+   "name": "'20 Dodge Charger Hellcat",
+   "series": "Nightspeed",
+   "sn": "10/10",
+   "type": "",
+   "tags": [],
+   "wiki": "'20 Dodge Charger Hellcat",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/e/e4/2020Hellcat.jpg/revision/latest/scale-to-width-down/320?cb=20260121131633"
+  },
+  {
+   "id": "JJL71",
+   "num": "134",
+   "name": "'20 Dodge Charger Hellcat (2nd Color)",
+   "series": "Nightspeed",
+   "sn": "10/10",
+   "type": "",
+   "tags": [],
+   "wiki": "'20 Dodge Charger Hellcat",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/e/ea/2026_%2720_Charger_Hellcat_O.jpg/revision/latest/scale-to-width-down/320?cb=20261121182752"
+  },
+  {
+   "id": "JJJ88",
+   "num": "135",
+   "name": "Flippin Fast",
+   "series": "HW All Drivers Welcome",
+   "sn": "2/5",
+   "type": "",
+   "tags": [],
+   "wiki": "Flippin Fast",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/6/6e/ADWFast.jpg/revision/latest/scale-to-width-down/320?cb=20260121131653"
+  },
+  {
+   "id": "JJJ89",
+   "num": "136",
+   "name": "'98 Honda Prelude",
+   "series": "Factory Fresh",
+   "sn": "5/5",
+   "type": "",
+   "tags": [],
+   "wiki": "'98 Honda Prelude",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/0/05/1998HondaPrelude.jpg/revision/latest/scale-to-width-down/320?cb=20260303121145"
+  },
+  {
+   "id": "JJL15",
+   "num": "136",
+   "name": "'98 Honda Prelude (2nd Color)",
+   "series": "Factory Fresh",
+   "sn": "5/5",
+   "type": "",
+   "tags": [],
+   "wiki": "'98 Honda Prelude",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/4/44/HondaPreludeCoupe.jpg/revision/latest/scale-to-width-down/320?cb=20260802142935"
+  },
+  {
+   "id": "JJJ90",
+   "num": "137",
+   "name": "La Troca",
+   "series": "Layin' Low",
+   "sn": "5/5",
+   "type": "",
+   "tags": [],
+   "wiki": "La Troca",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/4/45/1950ChevyTruck.jpg/revision/latest/scale-to-width-down/320?cb=20260128103137"
+  },
+  {
+   "id": "JJJ91",
+   "num": "138",
+   "name": "Morgan Super 3",
+   "series": "HW Euro",
+   "sn": "6/10",
+   "type": "",
+   "tags": [],
+   "wiki": "Morgan Super 3",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/8/81/Morgan3Wheeler.jpg/revision/latest/scale-to-width-down/320?cb=20260128103231"
+  },
+  {
+   "id": "JJL42",
+   "num": "138",
+   "name": "Morgan Super 3 (2nd Color)",
+   "series": "HW Euro",
+   "sn": "6/10",
+   "type": "",
+   "tags": [],
+   "wiki": "Morgan Super 3",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/4/48/EuroWheeler.jpg/revision/latest/scale-to-width-down/320?cb=20260802143002"
+  },
+  {
+   "id": "JJJ92",
+   "num": "139",
+   "name": "Bone Shaker",
+   "series": "HW Fan Driven",
+   "sn": "5/5",
+   "type": "",
+   "tags": [],
+   "wiki": "Bone Shaker",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/2/23/FanShaker.jpg/revision/latest/scale-to-width-down/320?cb=20260121131749"
+  },
+  {
+   "id": "JJL38",
+   "num": "139",
+   "name": "Bone Shaker (2nd Color)",
+   "series": "HW Fan Driven",
+   "sn": "5/5",
+   "type": "",
+   "tags": [],
+   "wiki": "Bone Shaker",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/7/70/GoldShaker.jpg/revision/latest/scale-to-width-down/320?cb=20260802143031"
+  },
+  {
+   "id": "JJJ93",
+   "num": "140",
+   "name": "Mid Mill",
+   "series": "Rod Squad",
+   "sn": "4/10",
+   "type": "",
+   "tags": [],
+   "wiki": "Mid Mill",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/7/70/MoodyMill.jpg/revision/latest/scale-to-width-down/320?cb=20260121131805"
+  },
+  {
+   "id": "JJL76",
+   "num": "140",
+   "name": "Mid Mill (2nd Color)",
+   "series": "Rod Squad",
+   "sn": "4/10",
+   "type": "",
+   "tags": [],
+   "wiki": "Mid Mill",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/2/2f/2026_Mid_Mill.jpg/revision/latest/scale-to-width-down/320?cb=20261012172655"
+  },
+  {
+   "id": "JJJ94",
+   "num": "141",
+   "name": "Screamliner",
+   "series": "Rod Squad",
+   "sn": "5/10",
+   "type": "",
+   "tags": [],
+   "wiki": "Screamliner",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/7/76/Rodliner.jpg/revision/latest/scale-to-width-down/320?cb=20260121131936"
+  },
+  {
+   "id": "JJL19",
+   "num": "141",
+   "name": "Screamliner (2nd Color)",
+   "series": "Rod Squad",
+   "sn": "5/10",
+   "type": "",
+   "tags": [],
+   "wiki": "Screamliner",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/d/df/Larryliner.jpg/revision/latest/scale-to-width-down/320?cb=20260530095557"
+  },
+  {
+   "id": "JJJ95",
+   "num": "142",
+   "name": "Mazda RX-3",
+   "series": "Tooned",
+   "sn": "1/5",
+   "type": "",
+   "tags": [],
+   "wiki": "Mazda RX-3 (Tooned)",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/8/83/%27ToonedRX-3GT.jpg/revision/latest/scale-to-width-down/320?cb=20260121131826"
+  },
+  {
+   "id": "JJH50",
+   "num": "143",
+   "name": "Deora Too'nd",
+   "series": "Tooned",
+   "sn": "2/5",
+   "type": "",
+   "tags": [
+    "New model"
+   ],
+   "wiki": "Deora Too'nd",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/b/b1/%27ToonedDeoraII.jpg/revision/latest/scale-to-width-down/320?cb=20260121132000"
+  },
+  {
+   "id": "JJL21",
+   "num": "143",
+   "name": "Deora Too'nd (2nd Color)",
+   "series": "Tooned",
+   "sn": "2/5",
+   "type": "",
+   "tags": [
+    "New model"
+   ],
+   "wiki": "Deora Too'nd",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/5/5c/DeoraTooned.jpg/revision/latest/scale-to-width-down/320?cb=20260530095624"
+  },
+  {
+   "id": "JJJ96",
+   "num": "144",
+   "name": "Classic TV Series Batmobile",
+   "series": "Batman",
+   "sn": "4/5",
+   "type": "",
+   "tags": [],
+   "wiki": "Classic TV Series Batmobile (Tooned)",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/f/fa/%27ToonedClassicBatmobile.jpg/revision/latest/scale-to-width-down/320?cb=20260303121204"
+  },
+  {
+   "id": "JJJ97",
+   "num": "145",
+   "name": "El Segundo Rallye",
+   "series": "HW Dirt",
+   "sn": "1/10",
+   "type": "",
+   "tags": [],
+   "wiki": "El Segundo Rallye",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/5/55/ESRallyeDirt.jpg/revision/latest/scale-to-width-down/320?cb=20260303121220"
+  },
+  {
+   "id": "JJL29",
+   "num": "145",
+   "name": "El Segundo Rallye (2nd Color)",
+   "series": "HW Dirt",
+   "sn": "1/10",
+   "type": "",
+   "tags": [],
+   "wiki": "El Segundo Rallye",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/8/8e/ESRallyCar.jpg/revision/latest/scale-to-width-down/320?cb=20260802143054"
+  },
+  {
+   "id": "JJJ98",
+   "num": "146",
+   "name": "Mazda Autozam",
+   "series": "HW Dirt",
+   "sn": "2/10",
+   "type": "",
+   "tags": [],
+   "wiki": "Mazda Autozam",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/d/dd/Purplezam.jpg/revision/latest/scale-to-width-down/320?cb=20260303121240"
+  },
+  {
+   "id": "JJM06",
+   "num": "147",
+   "name": "2 Jet Z",
+   "series": "HW Dream Garage",
+   "sn": "4/5",
+   "type": "TH",
+   "tags": [],
+   "wiki": "2 Jet Z",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/f/f0/THJetZ.jpg/revision/latest/scale-to-width-down/320?cb=20260303121401"
+  },
+  {
+   "id": "JJH54",
+   "num": "148",
+   "name": "Tooned Purple Passion",
+   "series": "HW Dream Garage",
+   "sn": "5/5",
+   "type": "",
+   "tags": [
+    "New model"
+   ],
+   "wiki": "Tooned Purple Passion",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/7/7e/%27ToonedPurplePassion.jpg/revision/latest/scale-to-width-down/320?cb=20260303121417"
+  },
+  {
+   "id": "JJL48",
+   "num": "148",
+   "name": "Tooned Purple Passion (2nd Color)",
+   "series": "HW Dream Garage",
+   "sn": "5/5",
+   "type": "",
+   "tags": [
+    "New model"
+   ],
+   "wiki": "Tooned Purple Passion",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/8/8d/%27ToonedGreenPassion.jpg/revision/latest/scale-to-width-down/320?cb=20260802143120"
+  },
+  {
+   "id": "JJJ99",
+   "num": "149",
+   "name": "Honda Odyssey",
+   "series": "HW J-Imports",
+   "sn": "6/10",
+   "type": "",
+   "tags": [],
+   "wiki": "Honda Odyssey",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/5/53/2014HondaOdyssey.jpg/revision/latest/scale-to-width-down/320?cb=20260303121432"
+  },
+  {
+   "id": "JJM63",
+   "num": "149",
+   "name": "Honda Odyssey (2nd Color)",
+   "series": "Red Edition",
+   "sn": "9/12",
+   "type": "",
+   "tags": [
+    "Target exclusive"
+   ],
+   "wiki": "Honda Odyssey",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/b/bb/26DuMdUm.jpg/revision/latest/scale-to-width-down/320?cb=20260730163652"
+  },
+  {
+   "id": "JJH56",
+   "num": "150",
+   "name": "Dino 206 GT",
+   "series": "Ferrari",
+   "sn": "5/5",
+   "type": "",
+   "tags": [
+    "New model"
+   ],
+   "wiki": "Dino 206 GT",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/3/32/Dino206GT.jpg/revision/latest/scale-to-width-down/320?cb=20260303121449"
+  },
+  {
+   "id": "JJL74",
+   "num": "150",
+   "name": "Dino 206 GT (2nd Color)",
+   "series": "Ferrari",
+   "sn": "5/5",
+   "type": "",
+   "tags": [
+    "New model"
+   ],
+   "wiki": "Dino 206 GT",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/0/08/1967Dino.jpg/revision/latest/scale-to-width-down/320?cb=20260908113109"
+  },
+  {
+   "id": "JJH52",
+   "num": "151",
+   "name": "Ford F-150 Lightning SuperTruck",
+   "series": "Truckin' Along",
+   "sn": "5/5",
+   "type": "",
+   "tags": [
+    "New model"
+   ],
+   "wiki": "Ford F-150 Lightning SuperTruck",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/9/9d/FordSupertruck.jpg/revision/latest/scale-to-width-down/320?cb=20260303121511"
+  },
+  {
+   "id": "JJL92",
+   "num": "151",
+   "name": "Ford F-150 Lightning SuperTruck (2nd Color)",
+   "series": "Truckin' Along",
+   "sn": "5/5",
+   "type": "",
+   "tags": [
+    "New model"
+   ],
+   "wiki": "Ford F-150 Lightning SuperTruck",
+   "image": null
+  },
+  {
+   "id": "JJK00",
+   "num": "152",
+   "name": "BMW 635 CSi",
+   "series": "HW Euro",
+   "sn": "7/10",
+   "type": "",
+   "tags": [],
+   "wiki": "BMW 635 CSi",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/4/43/1980BMW635.jpg/revision/latest/scale-to-width-down/320?cb=20260303121526"
+  },
+  {
+   "id": "JJK01",
+   "num": "153",
+   "name": "'41 Willys",
+   "series": "Rod Squad",
+   "sn": "6/10",
+   "type": "",
+   "tags": [],
+   "wiki": "Custom '41 Willys Coupe",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/a/a6/WillysCoupe.jpg/revision/latest/scale-to-width-down/320?cb=20260311130104"
+  },
+  {
+   "id": "JJK02",
+   "num": "154",
+   "name": "Kick Sauber F1 Team",
+   "series": "Formula 1",
+   "sn": "4/5",
+   "type": "",
+   "tags": [],
+   "wiki": "Formula 1 (2025)",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/4/4b/KickSauberC45.jpg/revision/latest/scale-to-width-down/320?cb=20260311130123"
+  },
+  {
+   "id": "JJH53",
+   "num": "155",
+   "name": "Vairstrike",
+   "series": "HW Mods",
+   "sn": "3/5",
+   "type": "",
+   "tags": [
+    "New model"
+   ],
+   "wiki": "Vairstrike",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/a/a8/Vairstrike.jpg/revision/latest/scale-to-width-down/320?cb=20260121132023"
+  },
+  {
+   "id": "JJM36",
+   "num": "155",
+   "name": "Vairstrike (2nd Color - Zamac)",
+   "series": "HW Mods",
+   "sn": "3/5",
+   "type": "",
+   "tags": [
+    "New model",
+    "Walmart exclusive"
+   ],
+   "wiki": "Vairstrike",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/f/f3/JJM36_o4.jpg/revision/latest/scale-to-width-down/320?cb=20260807112448"
+  },
+  {
+   "id": "JJL78",
+   "num": "155",
+   "name": "Vairstrike (3rd Color)",
+   "series": "HW Mods",
+   "sn": "3/5",
+   "type": "",
+   "tags": [
+    "New model"
+   ],
+   "wiki": "Vairstrike",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/6/60/2026_Vairstrike_Maroon_1.jpg/revision/latest/scale-to-width-down/320?cb=20261120172007"
+  },
+  {
+   "id": "JJK03",
+   "num": "156",
+   "name": "Custom Otto",
+   "series": "Mattel",
+   "sn": "5/5",
+   "type": "",
+   "tags": [],
+   "wiki": "Custom Otto",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/2/2b/CustomOtto.jpg/revision/latest/scale-to-width-down/320?cb=20260303121544"
+  },
+  {
+   "id": "JJM21",
+   "num": "156",
+   "name": "Custom Otto",
+   "series": "Mattel",
+   "sn": "5/5",
+   "type": "STH",
+   "tags": [],
+   "wiki": "Custom Otto",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/3/3a/STH_OTTO_o5.jpg/revision/latest/scale-to-width-down/320?cb=20260207135512"
+  },
+  {
+   "id": "JJK04",
+   "num": "157",
+   "name": "'20 Toyota GR Supra",
+   "series": "Then and Now",
+   "sn": "6/10",
+   "type": "",
+   "tags": [],
+   "wiki": "'20 Toyota GR Supra",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/e/e1/2020ToyotaSupra.jpg/revision/latest/scale-to-width-down/320?cb=20260303121610"
+  },
+  {
+   "id": "JJM68",
+   "num": "157",
+   "name": "'20 Toyota GR Supra (2nd Color)",
+   "series": "Red Edition",
+   "sn": "10/12",
+   "type": "",
+   "tags": [
+    "Target exclusive"
+   ],
+   "wiki": "'20 Toyota GR Supra",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/2/29/2026_RED_ED_JJM68_Supra_o4.jpg/revision/latest/scale-to-width-down/320?cb=20261022051520"
+  },
+  {
+   "id": "JJK05",
+   "num": "158",
+   "name": "Mach Speeder",
+   "series": "Exoticars",
+   "sn": "10/10",
+   "type": "",
+   "tags": [],
+   "wiki": "Mach Speeder",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/6/65/ExotiSpeeder.jpg/revision/latest/scale-to-width-down/320?cb=20260316113652"
+  },
+  {
+   "id": "JJL55",
+   "num": "158",
+   "name": "Mach Speeder (2nd Color)",
+   "series": "Exoticars",
+   "sn": "10/10",
+   "type": "",
+   "tags": [],
+   "wiki": "Mach Speeder",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/4/4e/Q_case_mach_speeder.jpg/revision/latest/scale-to-width-down/320?cb=20261128192612"
+  },
+  {
+   "id": "JJJ81",
+   "num": "159",
+   "name": "Honda Civic Custom",
+   "series": "Drag Racers",
+   "sn": "8/10",
+   "type": "",
+   "tags": [],
+   "wiki": "Honda Civic Custom",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/8/88/HondaCivicDragster.jpg/revision/latest/scale-to-width-down/320?cb=20260128103247"
+  },
+  {
+   "id": "JJM20",
+   "num": "159",
+   "name": "Honda Civic Custom",
+   "series": "Drag Racers",
+   "sn": "8/10",
+   "type": "STH",
+   "tags": [],
+   "wiki": "Honda Civic Custom",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/0/09/2026H_tiaozi.jpg/revision/latest/scale-to-width-down/320?cb=20251129132835"
+  },
+  {
+   "id": "JJK07",
+   "num": "160",
+   "name": "Lotus Sport Elise",
+   "series": "Compact Kings",
+   "sn": "7/10",
+   "type": "",
+   "tags": [],
+   "wiki": "Lotus Sport Elise",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/0/00/LotusElise.jpg/revision/latest/scale-to-width-down/320?cb=20260311130144"
+  },
+  {
+   "id": "JJM22",
+   "num": "160",
+   "name": "Lotus Sport Elise",
+   "series": "Compact Kings",
+   "sn": "7/10",
+   "type": "STH",
+   "tags": [],
+   "wiki": "Lotus Sport Elise",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/e/eb/LotusEliseSTH.jpg/revision/latest/scale-to-width-down/320?cb=20260303121631"
+  },
+  {
+   "id": "JJK08",
+   "num": "161",
+   "name": "'70 Ford Escort RS1600",
+   "series": "HW Dirt",
+   "sn": "3/10",
+   "type": "",
+   "tags": [],
+   "wiki": "'70 Ford Escort RS1600",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/c/c4/1970Escort.jpg/revision/latest/scale-to-width-down/320?cb=20260311130204"
+  },
+  {
+   "id": "JJL58",
+   "num": "161",
+   "name": "'70 Ford Escort RS1600 (2nd Color)",
+   "series": "HW Dirt",
+   "sn": "3/10",
+   "type": "",
+   "tags": [],
+   "wiki": "'70 Ford Escort RS1600",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/0/0a/2026_%2770_RS1600_S.jpg/revision/latest/scale-to-width-down/320?cb=20261102080016"
+  },
+  {
+   "id": "JJM07",
+   "num": "162",
+   "name": "Total Disposal",
+   "series": "HW Heavyweights",
+   "sn": "5/5",
+   "type": "TH",
+   "tags": [],
+   "wiki": "Total Disposal",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/b/bc/%27ToonedTrashTruck.jpg/revision/latest/scale-to-width-down/320?cb=20260311130221"
+  },
+  {
+   "id": "JJH49",
+   "num": "163",
+   "name": "Cadillac Celestiq",
+   "series": "HW EV",
+   "sn": "10/10",
+   "type": "",
+   "tags": [
+    "New model"
+   ],
+   "wiki": "Cadillac Celestiq",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/5/5f/CadillacCelestiq.jpg/revision/latest/scale-to-width-down/320?cb=20260311130240"
+  },
+  {
+   "id": "JJL84",
+   "num": "163",
+   "name": "Cadillac Celestiq (2nd Color)",
+   "series": "HW EV",
+   "sn": "10/10",
+   "type": "",
+   "tags": [
+    "New model"
+   ],
+   "wiki": "Cadillac Celestiq",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/4/46/Cadillac_Celestiq_Aspen_2027.jpg/revision/latest/scale-to-width-down/320?cb=20261119223939"
+  },
+  {
+   "id": "JJK10",
+   "num": "164",
+   "name": "Classic '55 Nomad",
+   "series": "Wagons",
+   "sn": "6/10",
+   "type": "",
+   "tags": [],
+   "wiki": "Classic Nomad",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/5/55/1955Nomad.jpg/revision/latest/scale-to-width-down/320?cb=20260303121651"
+  },
+  {
+   "id": "JJM55",
+   "num": "164",
+   "name": "Classic '55 Nomad (2nd Color)",
+   "series": "Wagons",
+   "sn": "6/10",
+   "type": "",
+   "tags": [
+    "Kroger exclusive"
+   ],
+   "wiki": "Classic Nomad",
+   "image": null
+  },
+  {
+   "id": "JJK09",
+   "num": "165",
+   "name": "Gone Mad",
+   "series": "Wagons",
+   "sn": "7/10",
+   "type": "",
+   "tags": [],
+   "wiki": "Gone Mad",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/3/3f/WagoneMad.jpg/revision/latest/scale-to-width-down/320?cb=20260311130314"
+  },
+  {
+   "id": "JJL67",
+   "num": "165",
+   "name": "Gone Mad (2nd Color)",
+   "series": "Wagons",
+   "sn": "7/10",
+   "type": "",
+   "tags": [],
+   "wiki": "Gone Mad",
+   "image": null
+  },
+  {
+   "id": "JJH64",
+   "num": "166",
+   "name": "Twin Tags",
+   "series": "Experimotors",
+   "sn": "5/5",
+   "type": "",
+   "tags": [
+    "New model"
+   ],
+   "wiki": "Twin Tags",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/c/c6/TwinTags.jpg/revision/latest/scale-to-width-down/320?cb=20260311130511"
+  },
+  {
+   "id": "JJL73",
+   "num": "166",
+   "name": "Twin Tags (2nd Color)",
+   "series": "Experimotors",
+   "sn": "5/5",
+   "type": "",
+   "tags": [
+    "New model"
+   ],
+   "wiki": "Twin Tags",
+   "image": null
+  },
+  {
+   "id": "JJK11",
+   "num": "167",
+   "name": "Head Gasket",
+   "series": "HW All Drivers Welcome",
+   "sn": "3/5",
+   "type": "",
+   "tags": [],
+   "wiki": "Head Gasket",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/e/e4/IDPGasket.jpg/revision/latest/scale-to-width-down/320?cb=20260316113708"
+  },
+  {
+   "id": "JJK12",
+   "num": "168",
+   "name": "Mailed It!",
+   "series": "Team Wheels",
+   "sn": "1/5",
+   "type": "",
+   "tags": [],
+   "wiki": "Mailed It!",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/6/63/MailDragster.jpg/revision/latest/scale-to-width-down/320?cb=20260311130534"
+  },
+  {
+   "id": "JJL75",
+   "num": "168",
+   "name": "Mailed It! (2nd Color)",
+   "series": "Team Wheels",
+   "sn": "1/5",
+   "type": "",
+   "tags": [],
+   "wiki": "Mailed It!",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/7/7b/2026_Mailed_It_S.jpg/revision/latest/scale-to-width-down/320?cb=20261118151944"
+  },
+  {
+   "id": "JJK13",
+   "num": "169",
+   "name": "Super Twin Mill",
+   "series": "Hot Wheels Let's Race",
+   "sn": "1/5",
+   "type": "",
+   "tags": [],
+   "wiki": "Super Twin Mill",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/8/8a/SuperTwinMillII.jpg/revision/latest/scale-to-width-down/320?cb=20260314103058"
+  },
+  {
+   "id": "JJK14",
+   "num": "170",
+   "name": "'64 Lincoln Continental",
+   "series": "Cool Classics",
+   "sn": "1/10",
+   "type": "",
+   "tags": [],
+   "wiki": "'64 Lincoln Continental (2007)",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/1/16/LincolnContinental.jpg/revision/latest/scale-to-width-down/320?cb=20260311130554"
+  },
+  {
+   "id": "JJK15",
+   "num": "171",
+   "name": "1983 Porsche 928S",
+   "series": "HW Euro",
+   "sn": "8/10",
+   "type": "",
+   "tags": [],
+   "wiki": "1983 Porsche 928S",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/2/2c/1983Porsche928.jpg/revision/latest/scale-to-width-down/320?cb=20260311130616"
+  },
+  {
+   "id": "JJK16",
+   "num": "172",
+   "name": "Tooned Volkswagen Golf Mk1",
+   "series": "Tooned",
+   "sn": "3/5",
+   "type": "",
+   "tags": [],
+   "wiki": "Tooned Volkswagen Golf Mk1",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/f/f5/VroomyGolf.jpg/revision/latest/scale-to-width-down/320?cb=20260316113722"
+  },
+  {
+   "id": "JJM56",
+   "num": "172",
+   "name": "Tooned Volkswagen Golf Mk1 (2nd Color)",
+   "series": "Tooned",
+   "sn": "3/5",
+   "type": "",
+   "tags": [
+    "Kroger exclusive"
+   ],
+   "wiki": "Tooned Volkswagen Golf Mk1",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/f/fd/2026-172_JJM56_KrogerExcl_Golf_Mk1_o4.jpg/revision/latest/scale-to-width-down/320?cb=20261021014545"
+  },
+  {
+   "id": "JJL52",
+   "num": "172",
+   "name": "Tooned Volkswagen Golf Mk1 (3rd Color)",
+   "series": "Tooned",
+   "sn": "3/5",
+   "type": "",
+   "tags": [],
+   "wiki": "Tooned Volkswagen Golf Mk1",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/4/4a/MustardGolf.jpg/revision/latest/scale-to-width-down/320?cb=20260802143245"
+  },
+  {
+   "id": "JJH51",
+   "num": "173",
+   "name": "Ferrari F2004",
+   "series": "HW Starting Grid",
+   "sn": "10/10",
+   "type": "",
+   "tags": [
+    "New model"
+   ],
+   "wiki": "Ferrari F2004",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/1/12/FerrariF2004.jpg/revision/latest/scale-to-width-down/320?cb=20260620015911"
+  },
+  {
+   "id": "JJK17",
+   "num": "174",
+   "name": "Duck N' Roll",
+   "series": "HW Dirt",
+   "sn": "4/10",
+   "type": "",
+   "tags": [],
+   "wiki": "Duck N' Roll",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/0/0e/JeepN%27Roll.jpg/revision/latest/scale-to-width-down/320?cb=20260410125245"
+  },
+  {
+   "id": "JJL59",
+   "num": "174",
+   "name": "Duck N' Roll (2nd Color)",
+   "series": "HW Dirt",
+   "sn": "4/10",
+   "type": "",
+   "tags": [],
+   "wiki": "Duck N' Roll",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/2/24/JJL59_PinK_rDuck_N%27_Roll.jpg/revision/latest/scale-to-width-down/320?cb=20260916145439"
+  },
+  {
+   "id": "JJK18",
+   "num": "175",
+   "name": "'94 Audi Avant RS2",
+   "series": "Wagons",
+   "sn": "8/10",
+   "type": "",
+   "tags": [],
+   "wiki": "'94 Audi Avant RS2",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/d/d5/1994AudiRS2Avant.jpg/revision/latest/scale-to-width-down/320?cb=20260410125305"
+  },
+  {
+   "id": "JJL85",
+   "num": "175",
+   "name": "'94 Audi Avant RS2 (2nd Color)",
+   "series": "Wagons",
+   "sn": "8/10",
+   "type": "",
+   "tags": [],
+   "wiki": "'94 Audi Avant RS2",
+   "image": null
+  },
+  {
+   "id": "JPD54",
+   "num": "175",
+   "name": "'94 Audi Avant RS2 (3rd Color)",
+   "series": "Wagons",
+   "sn": "8/10",
+   "type": "",
+   "tags": [
+    "Dollar General exclusive"
+   ],
+   "wiki": "'94 Audi Avant RS2",
+   "image": null
+  },
+  {
+   "id": "JJK19",
+   "num": "176",
+   "name": "Subaru Impreza WRX",
+   "series": "HW J-Imports",
+   "sn": "7/10",
+   "type": "",
+   "tags": [],
+   "wiki": "Subaru Impreza",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/3/3e/2005SubaruImpreza.jpg/revision/latest/scale-to-width-down/320?cb=20260410125327"
+  },
+  {
+   "id": "JJM23",
+   "num": "176",
+   "name": "Subaru Impreza WRX",
+   "series": "HW J-Imports",
+   "sn": "7/10",
+   "type": "STH",
+   "tags": [],
+   "wiki": "Subaru Impreza",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/2/22/STHImpreza.jpg/revision/latest/scale-to-width-down/320?cb=20260410125346"
+  },
+  {
+   "id": "JJH58",
+   "num": "177",
+   "name": "'88 Mitsubishi Starion",
+   "series": "HW J-Imports",
+   "sn": "8/10",
+   "type": "",
+   "tags": [
+    "New model"
+   ],
+   "wiki": "'88 Mitsubishi Starion",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/d/d3/MitsubishiStarion.jpg/revision/latest/scale-to-width-down/320?cb=20260410125415"
+  },
+  {
+   "id": "JJM54",
+   "num": "177",
+   "name": "'88 Mitsubishi Starion (2nd Color)",
+   "series": "HW J-Imports",
+   "sn": "8/10",
+   "type": "",
+   "tags": [
+    "New model",
+    "Kroger exclusive"
+   ],
+   "wiki": "'88 Mitsubishi Starion",
+   "image": null
+  },
+  {
+   "id": "JJL70",
+   "num": "177",
+   "name": "'88 Mitsubishi Starion (3rd Color)",
+   "series": "HW J-Imports",
+   "sn": "8/10",
+   "type": "",
+   "tags": [
+    "New model"
+   ],
+   "wiki": "'88 Mitsubishi Starion",
+   "image": null
+  },
+  {
+   "id": "JJH61",
+   "num": "178",
+   "name": "Click Shift",
+   "series": "HW All Drivers Welcome",
+   "sn": "4/5",
+   "type": "",
+   "tags": [
+    "New model"
+   ],
+   "wiki": "Click Shift",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/1/10/ClickShift.jpg/revision/latest/scale-to-width-down/320?cb=20260430101557"
+  },
+  {
+   "id": "JJL90",
+   "num": "178",
+   "name": "Click Shift (2nd Color)",
+   "series": "HW All Drivers Welcome",
+   "sn": "4/5",
+   "type": "",
+   "tags": [
+    "New model"
+   ],
+   "wiki": "Click Shift",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/d/d0/2026_Click_Shift_O.jpg/revision/latest/scale-to-width-down/320?cb=20261117184320"
+  },
+  {
+   "id": "JJK20",
+   "num": "179",
+   "name": "Mountain Mauler",
+   "series": "Hot Wheels Let's Race",
+   "sn": "2/5",
+   "type": "",
+   "tags": [],
+   "wiki": "Mountain Mauler",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/a/a3/LRMauler.jpg/revision/latest/scale-to-width-down/320?cb=20260410125433"
+  },
+  {
+   "id": "JJK21",
+   "num": "180",
+   "name": "'55 Chevy",
+   "series": "Cool Classics",
+   "sn": "2/10",
+   "type": "",
+   "tags": [],
+   "wiki": "'55 Chevy (2006)",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/4/49/1955ChevyFever.jpg/revision/latest/scale-to-width-down/320?cb=20260410125452"
+  },
+  {
+   "id": "JJH63",
+   "num": "181",
+   "name": "Mercedes-Benz CLA HW",
+   "series": "HW Euro",
+   "sn": "9/10",
+   "type": "",
+   "tags": [
+    "New model"
+   ],
+   "wiki": "Mercedes-Benz CLA HW",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/7/75/Mercedes-BenzCLAHW.jpg/revision/latest/scale-to-width-down/320?cb=20260316113738"
+  },
+  {
+   "id": "JJL97",
+   "num": "181",
+   "name": "Mercedes-Benz CLA HW (2nd Color)",
+   "series": "HW Euro",
+   "sn": "9/10",
+   "type": "",
+   "tags": [
+    "New model"
+   ],
+   "wiki": "Mercedes-Benz CLA HW",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/d/d5/HWCLA.jpg/revision/latest/scale-to-width-down/320?cb=20260908113146"
+  },
+  {
+   "id": "JJH60",
+   "num": "182",
+   "name": "Chop 'n Bloc",
+   "series": "Rod Squad",
+   "sn": "7/10",
+   "type": "",
+   "tags": [
+    "New model"
+   ],
+   "wiki": "Chop 'n Bloc",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/9/9c/Chop%27nBloc.jpg/revision/latest/scale-to-width-down/320?cb=20260410125509"
+  },
+  {
+   "id": "JJL77",
+   "num": "182",
+   "name": "Chop 'n Bloc (2nd Color)",
+   "series": "Rod Squad",
+   "sn": "7/10",
+   "type": "",
+   "tags": [
+    "New model"
+   ],
+   "wiki": "Chop 'n Bloc",
+   "image": null
+  },
+  {
+   "id": "JJK23",
+   "num": "183",
+   "name": "'70 Buick GSX",
+   "series": "HW Torque",
+   "sn": "1/10",
+   "type": "",
+   "tags": [],
+   "wiki": "'70 Buick GSX",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/2/23/1970BuickGSX.jpg/revision/latest/scale-to-width-down/320?cb=20260410125525"
+  },
+  {
+   "id": "JJM37",
+   "num": "183",
+   "name": "'70 Buick GSX (2nd Color - Zamac)",
+   "series": "HW Torque",
+   "sn": "1/10",
+   "type": "",
+   "tags": [
+    "Walmart exclusive"
+   ],
+   "wiki": "'70 Buick GSX",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/b/bb/2026-183_JJM37_ZAMAK_%2770_Buick_GSX_rGSX.jpg/revision/latest/scale-to-width-down/320?cb=20260904092516"
+  },
+  {
+   "id": "JJK24",
+   "num": "184",
+   "name": "'68 Shelby GT500",
+   "series": "HW Torque",
+   "sn": "2/10",
+   "type": "",
+   "tags": [],
+   "wiki": "'68 Shelby GT500",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/5/51/1968ShelbyGT500.jpg/revision/latest/scale-to-width-down/320?cb=20260410125601"
+  },
+  {
+   "id": "JJK25",
+   "num": "185",
+   "name": "Aston Martin Aramco Formula One Team",
+   "series": "Formula 1",
+   "sn": "5/5",
+   "type": "",
+   "tags": [],
+   "wiki": "Formula 1 (2025)",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/f/f6/AstonMartinAramcoAMR25.jpg/revision/latest/scale-to-width-down/320?cb=20260430101625"
+  },
+  {
+   "id": "JJM08",
+   "num": "186",
+   "name": "Amaru GTC",
+   "series": "HW Mods",
+   "sn": "4/5",
+   "type": "TH",
+   "tags": [],
+   "wiki": "Amaru GTC",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/0/08/ModsAmaru.jpg/revision/latest/scale-to-width-down/320?cb=20260425093332"
+  },
+  {
+   "id": "JJH59",
+   "num": "187",
+   "name": "PT Fast",
+   "series": "HW Mods",
+   "sn": "5/5",
+   "type": "",
+   "tags": [
+    "New model"
+   ],
+   "wiki": "PT Fast",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/3/39/PTFast.jpg/revision/latest/scale-to-width-down/320?cb=20260410125625"
+  },
+  {
+   "id": "JJK26",
+   "num": "188",
+   "name": "'70 Dodge Charger",
+   "series": "Tooned",
+   "sn": "4/5",
+   "type": "",
+   "tags": [],
+   "wiki": "'70 Dodge Charger (Tooned)",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/4/48/%27ToonedRT.jpg/revision/latest/scale-to-width-down/320?cb=20260410125641"
+  },
+  {
+   "id": "JJK27",
+   "num": "189",
+   "name": "'11 Corvette Grand Sport",
+   "series": "Then and Now",
+   "sn": "7/10",
+   "type": "",
+   "tags": [],
+   "wiki": "'11 Corvette Grand Sport",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/1/17/2011Corvette.jpg/revision/latest/scale-to-width-down/320?cb=20260410125656"
+  },
+  {
+   "id": "JJK28",
+   "num": "190",
+   "name": "'82 Toyota Supra",
+   "series": "Then and Now",
+   "sn": "8/10",
+   "type": "",
+   "tags": [],
+   "wiki": "'82 Toyota Supra",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/f/f2/1982CelicaSupra.jpg/revision/latest/scale-to-width-down/320?cb=20260410125714"
+  },
+  {
+   "id": "JJK06",
+   "num": "191",
+   "name": "'65 Mercury Comet Cyclone",
+   "series": "Drag Racers",
+   "sn": "9/10",
+   "type": "",
+   "tags": [],
+   "wiki": "'65 Mercury Comet Cyclone",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/b/b2/1965Cyclone.jpg/revision/latest/scale-to-width-down/320?cb=20260311130635"
+  },
+  {
+   "id": "JJM53",
+   "num": "191",
+   "name": "'65 Mercury Comet Cyclone (2nd Color)",
+   "series": "Drag Racers",
+   "sn": "9/10",
+   "type": "",
+   "tags": [
+    "Kroger exclusive"
+   ],
+   "wiki": "'65 Mercury Comet Cyclone",
+   "image": null
+  },
+  {
+   "id": "JJL46",
+   "num": "191",
+   "name": "'65 Mercury Comet Cyclone (3rd Color)",
+   "series": "Drag Racers",
+   "sn": "9/10",
+   "type": "",
+   "tags": [],
+   "wiki": "'65 Mercury Comet Cyclone",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/f/fd/MercuryCyclone.jpg/revision/latest/scale-to-width-down/320?cb=20260802143311"
+  },
+  {
+   "id": "JJK29",
+   "num": "192",
+   "name": "Fiat 500C",
+   "series": "Drag Racers",
+   "sn": "10/10",
+   "type": "",
+   "tags": [],
+   "wiki": "Fiat 500C",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/f/f9/Fiat500Drag.jpg/revision/latest/scale-to-width-down/320?cb=20260430101701"
+  },
+  {
+   "id": "JJK31",
+   "num": "193",
+   "name": "'63 Chevy II",
+   "series": "Compact Kings",
+   "sn": "8/10",
+   "type": "",
+   "tags": [],
+   "wiki": "'63 Chevy II",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/b/b9/1963ChevyII.jpg/revision/latest/scale-to-width-down/320?cb=20260410125730"
+  },
+  {
+   "id": "JJK32",
+   "num": "194",
+   "name": "Lil' Roar",
+   "series": "HW Dirt",
+   "sn": "5/10",
+   "type": "",
+   "tags": [],
+   "wiki": "Lil' Roar",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/4/4b/2003MiniCooper.jpg/revision/latest/scale-to-width-down/320?cb=20260430101728"
+  },
+  {
+   "id": "JJK33",
+   "num": "195",
+   "name": "Spider-Mobile",
+   "series": "Screen Time",
+   "sn": "5/10",
+   "type": "",
+   "tags": [],
+   "wiki": "Spider-Mobile",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/0/0d/SpiderBuggy.jpg/revision/latest/scale-to-width-down/320?cb=20260430101754"
+  },
+  {
+   "id": "JJM09",
+   "num": "196",
+   "name": "Sweet Driver",
+   "series": "Sweet Rides",
+   "sn": "4/5",
+   "type": "TH",
+   "tags": [],
+   "wiki": "Sweet Driver",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/5/5f/CupcakeRacer.jpg/revision/latest/scale-to-width-down/320?cb=20260513083806"
+  },
+  {
+   "id": "JJH57",
+   "num": "197",
+   "name": "Mad Drip",
+   "series": "Sweet Rides",
+   "sn": "5/5",
+   "type": "",
+   "tags": [
+    "New model"
+   ],
+   "wiki": "Mad Drip",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/7/7c/MadDrip.jpg/revision/latest/scale-to-width-down/320?cb=20260410125748"
+  },
+  {
+   "id": "JJL83",
+   "num": "197",
+   "name": "Mad Drip (2nd Color)",
+   "series": "Sweet Rides",
+   "sn": "5/5",
+   "type": "",
+   "tags": [
+    "New model"
+   ],
+   "wiki": "Mad Drip",
+   "image": null
+  },
+  {
+   "id": "JJK34",
+   "num": "198",
+   "name": "Toyota AE86 Sprinter Trueno",
+   "series": "HW J-Imports",
+   "sn": "9/10",
+   "type": "",
+   "tags": [],
+   "wiki": "Toyota AE86 Sprinter Trueno",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/d/d0/1987ToyotaTrueno.jpg/revision/latest/scale-to-width-down/320?cb=20260430101827"
+  },
+  {
+   "id": "JJL87",
+   "num": "198",
+   "name": "Toyota AE86 Sprinter Trueno (2nd Color)",
+   "series": "HW J-Imports",
+   "sn": "9/10",
+   "type": "",
+   "tags": [],
+   "wiki": "Toyota AE86 Sprinter Trueno",
+   "image": null
+  },
+  {
+   "id": "JJK35",
+   "num": "199",
+   "name": "Nissan Skyline GT-R (BNR34)",
+   "series": "HW J-Imports",
+   "sn": "10/10",
+   "type": "",
+   "tags": [],
+   "wiki": "Nissan Skyline GT-R (BNR34)",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/0/0f/1999NissanSkylineR34.jpg/revision/latest/scale-to-width-down/320?cb=20260430101851"
+  },
+  {
+   "id": "JJL88",
+   "num": "199",
+   "name": "Nissan Skyline GT-R (BNR34) (2nd Color)",
+   "series": "HW J-Imports",
+   "sn": "10/10",
+   "type": "",
+   "tags": [],
+   "wiki": "Nissan Skyline GT-R (BNR34)",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/1/18/2026BlackR34FrontDetail.jpg/revision/latest/scale-to-width-down/320?cb=20260811175118"
+  },
+  {
+   "id": "JPD52",
+   "num": "199",
+   "name": "Nissan Skyline GT-R (BNR34) (3rd Color)",
+   "series": "HW J-Imports",
+   "sn": "10/10",
+   "type": "",
+   "tags": [
+    "Dollar General exclusive"
+   ],
+   "wiki": "Nissan Skyline GT-R (BNR34)",
+   "image": null
+  },
+  {
+   "id": "JJK36",
+   "num": "200",
+   "name": "Punk Rod",
+   "series": "Team Wheels",
+   "sn": "2/5",
+   "type": "",
+   "tags": [],
+   "wiki": "Punk Rod",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/7/7a/HWRTRod.jpg/revision/latest/scale-to-width-down/320?cb=20260430101922"
+  },
+  {
+   "id": "JJL91",
+   "num": "200",
+   "name": "Punk Rod (2nd Color)",
+   "series": "Team Wheels",
+   "sn": "2/5",
+   "type": "",
+   "tags": [],
+   "wiki": "Punk Rod",
+   "image": null
+  },
+  {
+   "id": "JJK37",
+   "num": "201",
+   "name": "1970 Pontiac Firebird",
+   "series": "Team Wheels",
+   "sn": "3/5",
+   "type": "",
+   "tags": [],
+   "wiki": "1970 Pontiac Firebird",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/6/6e/HWRTFirebird.jpg/revision/latest/scale-to-width-down/320?cb=20260430101947"
+  },
+  {
+   "id": "JJM65",
+   "num": "201",
+   "name": "1970 Pontiac Firebird (2nd Color)",
+   "series": "Red Edition",
+   "sn": "12/12",
+   "type": "",
+   "tags": [
+    "Target exclusive"
+   ],
+   "wiki": "1970 Pontiac Firebird",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/f/f5/2026_Target_Firebird_Loose.jpg/revision/latest/scale-to-width-down/320?cb=20260919022101"
+  },
+  {
+   "id": "JJK38",
+   "num": "202",
+   "name": "Street Shaker",
+   "series": "Trophy Case",
+   "sn": "1/5",
+   "type": "",
+   "tags": [],
+   "wiki": "Street Shaker",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/1/16/2026Hammerhead.jpg/revision/latest/scale-to-width-down/320?cb=20260430102014"
+  },
+  {
+   "id": "JJK39",
+   "num": "203",
+   "name": "Street Shrieker",
+   "series": "Hot Wheels Let's Race",
+   "sn": "3/5",
+   "type": "",
+   "tags": [],
+   "wiki": "Street Shrieker",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/2/2f/StreetShrieker.jpg/revision/latest/scale-to-width-down/320?cb=20241125121149"
+  },
+  {
+   "id": "JJK40",
+   "num": "204",
+   "name": "Mod Mill",
+   "series": "Cool Classics",
+   "sn": "3/10",
+   "type": "",
+   "tags": [],
+   "wiki": "Mod Mill",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/f/fb/CoolMill.jpg/revision/latest/scale-to-width-down/320?cb=20260430102252"
+  },
+  {
+   "id": "JJL94",
+   "num": "204",
+   "name": "Mod Mill (2nd Color)",
+   "series": "Cool Classics",
+   "sn": "3/10",
+   "type": "",
+   "tags": [],
+   "wiki": "Mod Mill",
+   "image": null
+  },
+  {
+   "id": "JJK22",
+   "num": "205",
+   "name": "Jaguar XJC V12 Coupe",
+   "series": "HW Euro",
+   "sn": "10/10",
+   "type": "",
+   "tags": [],
+   "wiki": "Jaguar XJC V12 Coupe",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/1/17/1976JaguarXJC.jpg/revision/latest/scale-to-width-down/320?cb=20260410125803"
+  },
+  {
+   "id": "JJL96",
+   "num": "205",
+   "name": "Jaguar XJC V12 Coupe (2nd Color)",
+   "series": "HW Euro",
+   "sn": "10/10",
+   "type": "",
+   "tags": [],
+   "wiki": "Jaguar XJC V12 Coupe",
+   "image": null
+  },
+  {
+   "id": "JJK41",
+   "num": "206",
+   "name": "Bully Goat",
+   "series": "HW Torque",
+   "sn": "3/10",
+   "type": "",
+   "tags": [],
+   "wiki": "Bully Goat",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/c/cc/BullyGTO.jpg/revision/latest/scale-to-width-down/320?cb=20260430102335"
+  },
+  {
+   "id": "JJL98",
+   "num": "206",
+   "name": "Bully Goat (2nd Color)",
+   "series": "HW Torque",
+   "sn": "3/10",
+   "type": "",
+   "tags": [],
+   "wiki": "Bully Goat",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/8/8d/2026_Bully_Goat_B.jpg/revision/latest/scale-to-width-down/320?cb=20261121003444"
+  },
+  {
+   "id": "JJK42",
+   "num": "207",
+   "name": "'18 Camaro SS",
+   "series": "HW Torque",
+   "sn": "4/10",
+   "type": "",
+   "tags": [],
+   "wiki": "'18 Camaro SS",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/d/df/2018Camaro.jpg/revision/latest/scale-to-width-down/320?cb=20260430102358"
+  },
+  {
+   "id": "JJK43",
+   "num": "208",
+   "name": "Porsche 911 Carrera RS 2.7",
+   "series": "Then and Now",
+   "sn": "9/10",
+   "type": "",
+   "tags": [],
+   "wiki": "Porsche 911 Carrera RS 2.7",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/1/1b/1973PorscheRS2.7.jpg/revision/latest/scale-to-width-down/320?cb=20260802143444"
+  },
+  {
+   "id": "JJM24",
+   "num": "208",
+   "name": "Porsche 911 Carrera RS 2.7",
+   "series": "Then and Now",
+   "sn": "9/10",
+   "type": "STH",
+   "tags": [],
+   "wiki": "Porsche 911 Carrera RS 2.7",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/4/48/1973PorscheRSTH.jpg/revision/latest/scale-to-width-down/320?cb=20260616083549"
+  },
+  {
+   "id": "JJH62",
+   "num": "209",
+   "name": "Mini JCW Electric",
+   "series": "Then and Now",
+   "sn": "10/10",
+   "type": "",
+   "tags": [
+    "New model"
+   ],
+   "wiki": "Mini JCW Electric",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/0/0d/MiniJCWElectric.jpg/revision/latest/scale-to-width-down/320?cb=20260802143506"
+  },
+  {
+   "id": "JJL99",
+   "num": "209",
+   "name": "Mini JCW Electric (2nd Color)",
+   "series": "Then and Now",
+   "sn": "10/10",
+   "type": "",
+   "tags": [
+    "New model"
+   ],
+   "wiki": "Mini JCW Electric",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/d/d5/Mini_JCW_Electric_BRG.jpg/revision/latest/scale-to-width-down/320?cb=20261119231646"
+  },
+  {
+   "id": "JJK44",
+   "num": "210",
+   "name": "'19 Mercedes-Benz A-Class",
+   "series": "Compact Kings",
+   "sn": "9/10",
+   "type": "",
+   "tags": [],
+   "wiki": "'19 Mercedes-Benz A-Class",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/9/91/IWCMercedesAClass.jpg/revision/latest/scale-to-width-down/320?cb=20260802143530"
+  },
+  {
+   "id": "JJH66",
+   "num": "211",
+   "name": "1972 Datsun Sunny Coupe",
+   "series": "Compact Kings",
+   "sn": "10/10",
+   "type": "",
+   "tags": [
+    "New model"
+   ],
+   "wiki": "1972 Datsun Sunny Coupe",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/5/5b/DatsunSunnyCoupe.jpg/revision/latest/scale-to-width-down/320?cb=20260530095659"
+  },
+  {
+   "id": "JJM41",
+   "num": "211",
+   "name": "1972 Datsun Sunny Coupe (2nd Color - Zamac)",
+   "series": "Compact Kings",
+   "sn": "10/10",
+   "type": "",
+   "tags": [
+    "New model",
+    "Walmart exclusive"
+   ],
+   "wiki": "1972 Datsun Sunny Coupe",
+   "image": null
+  },
+  {
+   "id": "JJK45",
+   "num": "212",
+   "name": "Hyper Rocker",
+   "series": "HW Dirt",
+   "sn": "6/10",
+   "type": "",
+   "tags": [],
+   "wiki": "Hyper Rocker",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/9/9b/HyperRocker.jpg/revision/latest/scale-to-width-down/320?cb=20260530095731"
+  },
+  {
+   "id": "JJK46",
+   "num": "213",
+   "name": "'21 Ford Bronco",
+   "series": "HW Dirt",
+   "sn": "7/10",
+   "type": "",
+   "tags": [],
+   "wiki": "'21 Ford Bronco",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/9/96/2021FordBroncoBigBend.jpg/revision/latest/scale-to-width-down/320?cb=20260530095943"
+  },
+  {
+   "id": "JJK47",
+   "num": "214",
+   "name": "'68 Corvette - Gas Monkey Garage",
+   "series": "Screen Time",
+   "sn": "6/10",
+   "type": "",
+   "tags": [],
+   "wiki": "'68 Corvette - Gas Monkey Garage",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/5/53/GMGCorvetteC3.jpg/revision/latest/scale-to-width-down/320?cb=20260530100010"
+  },
+  {
+   "id": "JJH65",
+   "num": "215",
+   "name": "Lil' Mad",
+   "series": "Wagons",
+   "sn": "9/10",
+   "type": "",
+   "tags": [
+    "New model"
+   ],
+   "wiki": "Lil' Mad",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/7/7c/Lil%27Mad.jpg/revision/latest/scale-to-width-down/320?cb=20260430102422"
+  },
+  {
+   "id": "JJH68",
+   "num": "216",
+   "name": "HW Test Ride",
+   "series": "Trophy Case",
+   "sn": "2/5",
+   "type": "",
+   "tags": [
+    "New model"
+   ],
+   "wiki": "HW Test Ride",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/e/e0/HWTestRide.jpg/revision/latest/scale-to-width-down/320?cb=20260530100038"
+  },
+  {
+   "id": "JJM10",
+   "num": "217",
+   "name": "Mad Manga",
+   "series": "Hot Wheels Let's Race",
+   "sn": "4/5",
+   "type": "TH",
+   "tags": [],
+   "wiki": "Mad Manga",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/1/1d/MadManganese.jpg/revision/latest/scale-to-width-down/320?cb=20260530100101"
+  },
+  {
+   "id": "JJK48",
+   "num": "218",
+   "name": "Alfa Romeo Giulia TI Super",
+   "series": "Cool Classics",
+   "sn": "4/10",
+   "type": "",
+   "tags": [],
+   "wiki": "Alfa Romeo Giulia TI Super",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/2/2b/1963AlfaGiulia.jpg/revision/latest/scale-to-width-down/320?cb=20260802143604"
+  },
+  {
+   "id": "JJM30",
+   "num": "218",
+   "name": "Alfa Romeo Giulia TI Super (2nd Color - Zamac)",
+   "series": "Cool Classics",
+   "sn": "4/10",
+   "type": "",
+   "tags": [
+    "Walmart exclusive"
+   ],
+   "wiki": "Alfa Romeo Giulia TI Super",
+   "image": null
+  },
+  {
+   "id": "JJH67",
+   "num": "219",
+   "name": "Project Twin Mill",
+   "series": "Cool Classics",
+   "sn": "5/10",
+   "type": "",
+   "tags": [
+    "New model"
+   ],
+   "wiki": "Project Twin Mill",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/c/cf/ProjectTwinMill.jpg/revision/latest/scale-to-width-down/320?cb=20260530100130"
+  },
+  {
+   "id": "JJK49",
+   "num": "220",
+   "name": "Custom '62 Chevy Pickup",
+   "series": "Rod Squad",
+   "sn": "8/10",
+   "type": "",
+   "tags": [],
+   "wiki": "Custom '62 Chevy",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/d/df/FiTechPickup.jpg/revision/latest/scale-to-width-down/320?cb=20260530100200"
+  },
+  {
+   "id": "JJK50",
+   "num": "221",
+   "name": "'96 Dodge Viper GTS",
+   "series": "HW Torque",
+   "sn": "5/10",
+   "type": "",
+   "tags": [],
+   "wiki": "'96 Dodge Viper GTS",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/a/a5/MuscleViper.jpg/revision/latest/scale-to-width-down/320?cb=20260530100228"
+  },
+  {
+   "id": "JJK51",
+   "num": "222",
+   "name": "'94 Toyota Supra",
+   "series": "Tooned",
+   "sn": "5/5",
+   "type": "",
+   "tags": [],
+   "wiki": "'94 Toyota Supra (Tooned)",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/1/13/%27Tooned1994Supra.jpg/revision/latest/scale-to-width-down/320?cb=20260430102446"
+  },
+  {
+   "id": "JJM25",
+   "num": "222",
+   "name": "'94 Toyota Supra",
+   "series": "Tooned",
+   "sn": "5/5",
+   "type": "STH",
+   "tags": [],
+   "wiki": "'94 Toyota Supra (Tooned)",
+   "image": null
+  },
+  {
+   "id": "JJH69",
+   "num": "223",
+   "name": "2019 Audi TT Safari",
+   "series": "HW Dirt",
+   "sn": "8/10",
+   "type": "",
+   "tags": [
+    "New model"
+   ],
+   "wiki": "2019 Audi TT Safari",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/8/83/AudiTTSafari.jpg/revision/latest/scale-to-width-down/320?cb=20260802143631"
+  },
+  {
+   "id": "JJK52",
+   "num": "224",
+   "name": "1970 Custom Plymouth Roadrunner",
+   "series": "Screen Time",
+   "sn": "7/10",
+   "type": "",
+   "tags": [
+    "Not in mainline packaging"
+   ],
+   "wiki": "1970 Custom Plymouth Roadrunner",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/c/c3/CustomRoadrunner.jpg/revision/latest/scale-to-width-down/320?cb=20260802143731"
+  },
+  {
+   "id": "JJK53",
+   "num": "225",
+   "name": "Nissan Maxima Drift Car",
+   "series": "Wagons",
+   "sn": "10/10",
+   "type": "",
+   "tags": [],
+   "wiki": "Nissan Maxima Drift Car",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/c/c0/K%26NMaxima.jpg/revision/latest/scale-to-width-down/320?cb=20260530100253"
+  },
+  {
+   "id": "JJM26",
+   "num": "225",
+   "name": "Nissan Maxima Drift Car",
+   "series": "Wagons",
+   "sn": "10/10",
+   "type": "STH",
+   "tags": [],
+   "wiki": "Nissan Maxima Drift Car",
+   "image": null
+  },
+  {
+   "id": "JJH71",
+   "num": "226",
+   "name": "Salt Streaker",
+   "series": "Team Wheels",
+   "sn": "4/5",
+   "type": "",
+   "tags": [
+    "New model"
+   ],
+   "wiki": "Salt Streaker",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/0/06/SaltStreaker.jpg/revision/latest/scale-to-width-down/320?cb=20260802143753"
+  },
+  {
+   "id": "JJK54",
+   "num": "227",
+   "name": "'71 Lamborghini Miura SV",
+   "series": "Cool Classics",
+   "sn": "6/10",
+   "type": "",
+   "tags": [],
+   "wiki": "'71 Lamborghini Miura SV",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/8/84/1971LamborghiniMiura.jpg/revision/latest/scale-to-width-down/320?cb=20260802143819"
+  },
+  {
+   "id": "JJK55",
+   "num": "228",
+   "name": "'66 Buick Riviera",
+   "series": "Cool Classics",
+   "sn": "7/10",
+   "type": "",
+   "tags": [],
+   "wiki": "'66 Buick Riviera",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/9/9b/1966BuickRiviera.jpg/revision/latest/scale-to-width-down/320?cb=20260802143845"
+  },
+  {
+   "id": "JJM11",
+   "num": "229",
+   "name": "Ford Model A Custom '31",
+   "series": "Rod Squad",
+   "sn": "9/10",
+   "type": "TH",
+   "tags": [],
+   "wiki": "Ford Model A Custom '31",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/2/27/OldBlue.jpg/revision/latest/scale-to-width-down/320?cb=20260913004433"
+  },
+  {
+   "id": "JJH70",
+   "num": "230",
+   "name": "Uncertain-T",
+   "series": "Rod Squad",
+   "sn": "10/10",
+   "type": "",
+   "tags": [
+    "New model"
+   ],
+   "wiki": "Uncertain-T",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/0/0a/UncertainT.jpg/revision/latest/scale-to-width-down/320?cb=20260530100323"
+  },
+  {
+   "id": "JJK56",
+   "num": "231",
+   "name": "'68 Mercury Cougar",
+   "series": "HW Torque",
+   "sn": "6/10",
+   "type": "",
+   "tags": [],
+   "wiki": "'68 Mercury Cougar (2014)",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/0/05/1968CougarCustom.jpg/revision/latest/scale-to-width-down/320?cb=20260802143908"
+  },
+  {
+   "id": "JJK57",
+   "num": "232",
+   "name": "Slide-Burn",
+   "series": "HW Torque",
+   "sn": "7/10",
+   "type": "",
+   "tags": [],
+   "wiki": "Slide-Burn",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/a/aa/MuscleBurn.jpg/revision/latest/scale-to-width-down/320?cb=20260802143934"
+  },
+  {
+   "id": "JJH72",
+   "num": "233",
+   "name": "Armored Batmobile",
+   "series": "Batman",
+   "sn": "5/5",
+   "type": "",
+   "tags": [
+    "New model"
+   ],
+   "wiki": "Armored Batmobile",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/a/a4/ArmoredBatmobile.jpg/revision/latest/scale-to-width-down/320?cb=20260802143957"
+  },
+  {
+   "id": "JJK58",
+   "num": "234",
+   "name": "'23 Ram 1500",
+   "series": "HW Dirt",
+   "sn": "9/10",
+   "type": "",
+   "tags": [],
+   "wiki": "'23 Ram 1500",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/e/eb/Ram1500TRX.jpg/revision/latest/scale-to-width-down/320?cb=20260802144049"
+  },
+  {
+   "id": "JJM27",
+   "num": "234",
+   "name": "'23 Ram 1500",
+   "series": "HW Dirt",
+   "sn": "9/10",
+   "type": "STH",
+   "tags": [],
+   "wiki": "'23 Ram 1500",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/5/5d/RamTRXSTH.jpg/revision/latest/scale-to-width-down/320?cb=20260626090436"
+  },
+  {
+   "id": "JJK59",
+   "num": "235",
+   "name": "Party Wagon",
+   "series": "Screen Time",
+   "sn": "8/10",
+   "type": "",
+   "tags": [],
+   "wiki": "Party Wagon",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/d/d5/TMNTPartyWagon.jpg/revision/latest/scale-to-width-down/320?cb=20260802144113"
+  },
+  {
+   "id": "JJH74",
+   "num": "236",
+   "name": "Mickey Mouse Car",
+   "series": "Screen Time",
+   "sn": "9/10",
+   "type": "",
+   "tags": [
+    "New model"
+   ],
+   "wiki": "Mickey Mouse Car",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/d/da/Mickey%27sCar.jpg/revision/latest/scale-to-width-down/320?cb=20260802144146"
+  },
+  {
+   "id": "JJK60",
+   "num": "237",
+   "name": "Circle Tracker",
+   "series": "HW All Drivers Welcome",
+   "sn": "5/5",
+   "type": "",
+   "tags": [],
+   "wiki": "Circle Tracker",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/c/c8/WMHDTracker.jpg/revision/latest/scale-to-width-down/320?cb=20260802144211"
+  },
+  {
+   "id": "JJM12",
+   "num": "238",
+   "name": "Fast Fish",
+   "series": "Team Wheels",
+   "sn": "5/5",
+   "type": "TH",
+   "tags": [],
+   "wiki": "Fast Fish",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/4/47/HWRTFish.jpg/revision/latest/scale-to-width-down/320?cb=20260802144238"
+  },
+  {
+   "id": "JJH75",
+   "num": "239",
+   "name": "Go-Realla-Fast",
+   "series": "Trophy Case",
+   "sn": "3/5",
+   "type": "",
+   "tags": [
+    "New model"
+   ],
+   "wiki": "Go-Realla-Fast",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/d/d1/Go-Realla-Fast.jpg/revision/latest/scale-to-width-down/320?cb=20260802144430"
+  },
+  {
+   "id": "JJK61",
+   "num": "240",
+   "name": "Surf 'N Turf",
+   "series": "Hot Wheels Let's Race",
+   "sn": "5/5",
+   "type": "",
+   "tags": [],
+   "wiki": "Surf 'N Turf",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/3/3e/RaceSurf.jpg/revision/latest/scale-to-width-down/320?cb=20260802144516"
+  },
+  {
+   "id": "JJH73",
+   "num": "241",
+   "name": "1963 Ford Galaxie",
+   "series": "Cool Classics",
+   "sn": "8/10",
+   "type": "",
+   "tags": [
+    "New model"
+   ],
+   "wiki": "1963 Ford Galaxie",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/3/39/1963FordGalaxie.jpg/revision/latest/scale-to-width-down/320?cb=20260802144539"
+  },
+  {
+   "id": "JJK62",
+   "num": "242",
+   "name": "'96 Chevrolet Impala SS",
+   "series": "HW Torque",
+   "sn": "8/10",
+   "type": "",
+   "tags": [],
+   "wiki": "'96 Chevrolet Impala SS",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/2/28/1996ImpalaSS.jpg/revision/latest/scale-to-width-down/320?cb=20260802144626"
+  },
+  {
+   "id": "JJH76",
+   "num": "243",
+   "name": "Aston Martin DB5 Safari Edition",
+   "series": "HW Dirt",
+   "sn": "10/10",
+   "type": "",
+   "tags": [
+    "New model"
+   ],
+   "wiki": "Aston Martin DB5 Safari Edition",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/4/4d/AstonMartinDB5Safari.jpg/revision/latest/scale-to-width-down/320?cb=20260908113356"
+  },
+  {
+   "id": "JJM13",
+   "num": "244",
+   "name": "Nissan Skyline HT 2000GT-X",
+   "series": "Screen Time",
+   "sn": "10/10",
+   "type": "TH",
+   "tags": [],
+   "wiki": "Nissan Skyline H/T 2000GT-X",
+   "image": null
+  },
+  {
+   "id": "JJK63",
+   "num": "245",
+   "name": "'70 Plymouth AAR Cuda",
+   "series": "HW Torque",
+   "sn": "9/10",
+   "type": "",
+   "tags": [],
+   "wiki": "'70 Plymouth AAR Cuda",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/f/f6/AARCuda2026.png/revision/latest/scale-to-width-down/320?cb=20261107170001"
+  },
+  {
+   "id": "JJM28",
+   "num": "245",
+   "name": "'70 Plymouth AAR Cuda",
+   "series": "HW Torque",
+   "sn": "9/10",
+   "type": "STH",
+   "tags": [],
+   "wiki": "'70 Plymouth AAR Cuda",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/7/71/Cuda_TH_2026.jpg/revision/latest/scale-to-width-down/320?cb=20260901154739"
+  },
+  {
+   "id": "JJH77",
+   "num": "246",
+   "name": "Ridge Crest GT",
+   "series": "HW Torque",
+   "sn": "10/10",
+   "type": "",
+   "tags": [
+    "New model"
+   ],
+   "wiki": "Ridge Crest GT",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/1/1d/RidgeCrestGT.jpg/revision/latest/scale-to-width-down/320?cb=20260908113420"
+  },
+  {
+   "id": "JJM14",
+   "num": "247",
+   "name": "Gazella GT",
+   "series": "Trophy Case",
+   "sn": "4/5",
+   "type": "TH",
+   "tags": [],
+   "wiki": "Gazella GT",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/3/33/GazellaGTTH.jpg/revision/latest/scale-to-width-down/320?cb=20261104151819"
+  },
+  {
+   "id": "JJH79",
+   "num": "248",
+   "name": "Custom Vanster",
+   "series": "Trophy Case",
+   "sn": "5/5",
+   "type": "",
+   "tags": [
+    "New model"
+   ],
+   "wiki": "Custom Vanster",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/e/e3/CustomVanster4WD.jpg/revision/latest/scale-to-width-down/320?cb=20260908113445"
+  },
+  {
+   "id": "JJK64",
+   "num": "249",
+   "name": "'67 Pontiac Firebird 400",
+   "series": "Cool Classics",
+   "sn": "9/10",
+   "type": "",
+   "tags": [],
+   "wiki": "'67 Pontiac Firebird 400",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/0/05/PONTIAC_FIREBIRD_400_1967_%28blue_metallic%29_ref_JJK64.jpg/revision/latest/scale-to-width-down/320?cb=20261114084715"
+  },
+  {
+   "id": "JJM29",
+   "num": "249",
+   "name": "'67 Pontiac Firebird 400",
+   "series": "Cool Classics",
+   "sn": "9/10",
+   "type": "STH",
+   "tags": [],
+   "wiki": "'67 Pontiac Firebird 400",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/f/fe/Firebird_th_2026.jpg/revision/latest/scale-to-width-down/320?cb=20260901154740"
+  },
+  {
+   "id": "JJH78",
+   "num": "250",
+   "name": "Porsche 908-3",
+   "series": "Cool Classics",
+   "sn": "10/10",
+   "type": "",
+   "tags": [
+    "New model"
+   ],
+   "wiki": "Porsche 908-3",
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/b/bd/Porsche908-03.jpg/revision/latest/scale-to-width-down/320?cb=20260908113509"
+  }
+ ]
+}
