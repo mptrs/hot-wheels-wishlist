@@ -4,7 +4,11 @@ A small wishlist for the Hot Wheels cars I'm hunting, with a checkbox per car. W
 
 - **Live:** https://mptrs.github.io/hot-wheels-wishlist/
 - **Data:** `data/catalog-2026.json` is built from the [Hot Wheels Wiki 2026 list](https://hotwheels.fandom.com/wiki/List_of_2026_Hot_Wheels) (CC BY-SA). Photos load from the wiki.
-- **My list:** `data/collection.json` (which cars are on the list and which I've found).
+- **Logo:** `img/hot-wheels-logo.svg` from [Wikipedia](https://en.wikipedia.org/wiki/File:Hot_Wheels_logo-en.svg).
+  `img/th.svg`, `img/sth.svg` and `icon.svg` use its flame. Hot Wheels is a trademark of Mattel; this is a personal fan list.
+- **My list:** `data/collection.json`. Per car: `owned` (found it) and `wish` (`true` = on my wishlist,
+  `false` = bonus TH/STH, only listed in case I come across one). Without `wish`, TH/STH count as bonus
+  and other cars as wishlist.
 
 ## Editing
 

@@ -10,12 +10,12 @@ const LS = { token: 'hw.token', cache: 'hw.collection' };
 const $ = sel => document.querySelector(sel);
 const state = {
   catalog: [], byId: new Map(),
-  items: [],            // [{id, owned}]
+  items: [],            // [{id, owned, wish}] wish=false: bonus TH/STH, only listed in case I find one
   sha: null,            // sha of collection.json on GitHub
   token: localStorage.getItem(LS.token) || '',
   canEdit: false,
-  status: 'all', type: null, query: '',
-  pending: [],          // edits not yet saved: {op:'set'|'add'|'remove', id, owned}
+  view: 'wish', status: null, query: '',
+  pending: [],          // edits not yet saved: {op:'set'|'add'|'remove'|'wish', id, owned, wish}
   saving: false, saveTimer: null
 };
 
@@ -23,6 +23,11 @@ const CAR_SVG = '<svg width="42" height="20" viewBox="0 0 64 30" fill="none" ari
 const CHECK_SVG = '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg>';
 
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+// Row badge: just the real mark (silver TH circle, gold "TH" for STH). Detail sheets add the name.
+const typeBadge = (t, withName = false) => withName
+  ? `<span class="badge ${t} named"><img src="img/${t.toLowerCase()}.svg" alt="">${typeLabel(t)}</span>`
+  : `<span class="badge ${t}" title="${typeLabel(t)}"><img src="img/${t.toLowerCase()}.svg" alt="${typeLabel(t)}"></span>`;
+const STH_HINT = '<span class="sth-hint" title="Also comes as a Super Treasure Hunt"><img src="img/sth.svg" alt="Also comes as a Super Treasure Hunt"></span>';
 const typeLabel = t => t === 'STH' ? 'Super Treasure Hunt' : t === 'TH' ? 'Treasure Hunt' : '';
 const photo = car => car?.image
   ? `<img src="${esc(car.image)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.replaceWith(document.createRange().createContextualFragment(window.__carSvg))">`
@@ -72,12 +77,17 @@ async function checkAccess() {
   }
 }
 
+// TH and STH are bonus cars unless I put them on the wishlist on purpose.
+const defaultWish = id => !state.byId.get(id)?.type;
+const withWish = i => ({ ...i, wish: i.wish ?? defaultWish(i.id) });
+
 function applyOps(items, ops) {
-  let list = items.map(i => ({ ...i }));
+  let list = items.map(withWish);
   for (const o of ops) {
-    if (o.op === 'add' && !list.some(i => i.id === o.id)) list.push({ id: o.id, owned: false });
+    if (o.op === 'add' && !list.some(i => i.id === o.id)) list.push({ id: o.id, owned: false, wish: defaultWish(o.id) });
     if (o.op === 'remove') list = list.filter(i => i.id !== o.id);
     if (o.op === 'set') list.forEach(i => { if (i.id === o.id) i.owned = o.owned; });
+    if (o.op === 'wish') list.forEach(i => { if (i.id === o.id) i.wish = o.wish; });
   }
   return list;
 }
@@ -132,7 +142,9 @@ async function save(attempt = 0) {
 function describeOp(o) {
   const car = state.byId.get(o.id);
   const label = car ? `#${car.num} ${car.name}` : o.id;
-  return o.op === 'set' ? `${o.owned ? 'got' : 'need'} ${label}` : `${o.op} ${label}`;
+  if (o.op === 'set') return `${o.owned ? 'got' : 'need'} ${label}`;
+  if (o.op === 'wish') return `${o.wish ? 'wishlist' : 'bonus'} ${label}`;
+  return `${o.op} ${label}`;
 }
 
 function cacheLocal() {
@@ -140,27 +152,37 @@ function cacheLocal() {
 }
 
 // ---------- Rendering ----------
+// A normal car whose number also comes as an STH gets a reminder to look out for it,
+// unless that STH is on the wishlist itself (it then shows up there) or already found.
+function sthReminder(car) {
+  if (car.type) return null;
+  const sth = state.catalog.find(c => c.type === 'STH' && c.num === car.num);
+  if (!sth) return null;
+  const item = state.items.find(i => i.id === sth.id);
+  return item && (item.wish || item.owned) ? null : sth;
+}
+
 function visibleCars() {
   const q = state.query.trim().toLowerCase().replace(/^#/, '');
   const qNum = /^\d+$/.test(q) ? q.padStart(3, '0') : null;
   return state.items
-    .map(i => ({ ...state.byId.get(i.id), owned: i.owned }))
+    .map(i => ({ ...state.byId.get(i.id), owned: i.owned, wish: i.wish }))
     .filter(c => c.id)
-    .filter(c => state.status === 'all' || (state.status === 'need' ? !c.owned : c.owned))
-    .filter(c => !state.type || (state.type === 'other' ? !c.type : c.type === state.type))
+    .filter(c => state.view === 'all' || (state.view === 'wish' ? c.wish : !c.wish))
+    .filter(c => !state.status || (state.status === 'need' ? !c.owned : c.owned))
     .filter(c => !q || (qNum ? c.num === qNum || c.num.startsWith(q) : `${c.num} ${c.name} ${c.series} ${c.id}`.toLowerCase().includes(q)))
     .sort((a, b) => a.num.localeCompare(b.num) || a.id.localeCompare(b.id));
 }
 
 function render() {
   const all = state.items.filter(i => state.byId.has(i.id));
-  const owned = all.filter(i => i.owned).length;
+  const wish = all.filter(i => i.wish);
+  const owned = wish.filter(i => i.owned).length;
   $('#ownedCount').textContent = owned;
-  $('#totalCount').textContent = all.length;
-  $('#bar').style.width = all.length ? `${Math.round(owned / all.length * 100)}%` : '0';
-  const th = all.filter(i => state.byId.get(i.id).type === 'TH').length;
-  const sth = all.filter(i => state.byId.get(i.id).type === 'STH').length;
-  $('#typeCount').textContent = `${th} TH · ${sth} STH`;
+  $('#totalCount').textContent = wish.length;
+  $('#bar').style.width = wish.length ? `${Math.round(owned / wish.length * 100)}%` : '0';
+  const bonusFound = all.filter(i => !i.wish && i.owned).length;
+  $('#bonusCount').textContent = bonusFound ? `+${bonusFound} bonus` : '';
   $('#addBtn').hidden = !state.canEdit;
   $('#settingsBtn').classList.toggle('on', state.canEdit);
 
@@ -176,7 +198,8 @@ function render() {
         <span class="num">${esc(c.num)}</span>
         <span class="thumb">${photo(c)}</span>
         <span class="info"><span class="name">${esc(c.name)}</span><span class="meta">${esc(c.series)} · ${esc(c.sn)}</span></span>
-        ${c.type ? `<span class="badge ${c.type}">${c.type}</span>` : ''}
+        ${c.type ? typeBadge(c.type) : ''}
+        ${sthReminder(c) ? STH_HINT : ''}
       </button>
       ${check}
     </li>`;
@@ -206,20 +229,23 @@ function openDetail(id) {
     <div class="detail-photo">${photo(car)}</div>
     <div class="detail-title">
       <span class="num">${esc(car.num)}</span>
-      ${car.type ? `<span class="badge ${car.type}">${typeLabel(car.type)}</span>` : ''}
+      ${car.type ? typeBadge(car.type, true) : ''}
     </div>
     <div class="name" style="font-size:20px;white-space:normal">${esc(car.name)}</div>
     <dl class="facts">
       <dt>Series</dt><dd>${esc(car.series)} · ${esc(car.sn)}</dd>
       <dt>Collection #</dt><dd>${esc(car.num)}/250</dd>
       <dt>Toy #</dt><dd>${esc(car.id)}</dd>
+      ${sthReminder(car) ? `<dt>Look out</dt><dd class="sth-line">${STH_HINT}#${esc(car.num)} also comes as a Super Treasure Hunt</dd>` : ''}
       ${car.tags.length ? `<dt>Notes</dt><dd>${esc(car.tags.join(', '))}</dd>` : ''}
+      <dt>List</dt><dd>${item?.wish ? 'Wishlist' : 'Bonus (in case I find it)'}</dd>
       <dt>Status</dt><dd>${item?.owned ? 'Got it' : 'Still looking'}</dd>
     </dl>
     <div class="actions">
       ${state.canEdit ? `<button type="button" class="btn" data-sheet-toggle="${esc(id)}">${item?.owned ? 'Mark as need' : 'Got it!'}</button>` : ''}
       ${wiki ? `<a class="btn light" href="${esc(wiki)}" target="_blank" rel="noopener">Wiki page</a>` : ''}
     </div>
+    ${state.canEdit && item ? `<button type="button" class="btn light" data-wish="${esc(id)}">${item.wish ? 'Move to bonus' : 'Put on wishlist'}</button>` : ''}
     ${state.canEdit ? `<button type="button" class="btn danger" data-remove="${esc(id)}">Remove from list</button>` : ''}
   `);
 }
@@ -256,7 +282,7 @@ function renderAddResults(value) {
         <span class="info">
           <span class="name" style="white-space:normal">${esc(c.name)}</span>
           <span class="meta">${esc(c.series)} · ${esc(c.sn)}</span>
-          ${c.type ? `<span><span class="badge ${c.type}">${typeLabel(c.type)}</span></span>` : ''}
+          ${c.type ? `<span>${typeBadge(c.type, true)}</span>` : ''}
         </span>
         <button type="button" class="btn small" data-add="${esc(c.id)}" ${onList ? 'disabled' : ''}>${onList ? 'On list' : 'Add'}</button>
       </div>`;
@@ -316,7 +342,7 @@ async function openSettings() {
 
 // ---------- Events ----------
 document.addEventListener('click', e => {
-  const t = e.target.closest('[data-toggle],[data-open],[data-add],[data-remove],[data-sheet-toggle],[data-status],[data-type]');
+  const t = e.target.closest('[data-toggle],[data-open],[data-add],[data-remove],[data-sheet-toggle],[data-wish],[data-status],[data-view]');
   if (!t) return;
   const d = t.dataset;
   if (d.toggle && state.canEdit) {
@@ -326,12 +352,16 @@ document.addEventListener('click', e => {
     const item = state.items.find(i => i.id === d.sheetToggle);
     queue({ op: 'set', id: d.sheetToggle, owned: !item.owned });
     openDetail(d.sheetToggle);
+  } else if (d.wish && state.canEdit) {
+    const item = state.items.find(i => i.id === d.wish);
+    queue({ op: 'wish', id: d.wish, wish: !item.wish });
+    openDetail(d.wish);
   } else if (d.open) {
     openDetail(d.open);
   } else if (d.add) {
     queue({ op: 'add', id: d.add });
     const car = state.byId.get(d.add);
-    toast(`#${car.num} ${car.name} added`);
+    toast(`#${car.num} ${car.name} added${car.type ? " as bonus" : ""}`);
     renderAddResults($('#addNum').value);
   } else if (d.remove) {
     const car = state.byId.get(d.remove);
@@ -339,13 +369,13 @@ document.addEventListener('click', e => {
       queue({ op: 'remove', id: d.remove });
       sheet.close();
     }
-  } else if (d.status) {
-    state.status = d.status;
-    document.querySelectorAll('[data-status]').forEach(b => b.setAttribute('aria-pressed', String(b === t)));
+  } else if (d.view) {
+    state.view = d.view;
+    document.querySelectorAll('[data-view]').forEach(b => b.setAttribute('aria-pressed', String(b === t)));
     render();
-  } else if (d.type) {
-    state.type = state.type === d.type ? null : d.type;
-    document.querySelectorAll('[data-type]').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.type === state.type)));
+  } else if (d.status) {
+    state.status = state.status === d.status ? null : d.status;
+    document.querySelectorAll('[data-status]').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.status === state.status)));
     render();
   }
 });
@@ -375,11 +405,11 @@ async function start() {
 
   const cached = JSON.parse(localStorage.getItem(LS.cache) || 'null');
   if (cached) {
-    state.items = cached.items;
+    state.items = cached.items.map(withWish);
     state.pending = cached.pending || [];
   } else {
     const local = await fetch('data/collection.json', { cache: 'no-store' }).then(r => r.json()).catch(() => ({ items: [] }));
-    state.items = local.items;
+    state.items = local.items.map(withWish);
   }
   render();
 
