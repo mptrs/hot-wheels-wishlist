@@ -10,6 +10,13 @@ A small wishlist for the Hot Wheels cars I'm hunting, with a checkbox per car. W
   `false` = bonus TH/STH, only listed in case I come across one). Without `wish`, TH/STH count as bonus
   and other cars as wishlist.
 
+## Shop mode
+
+Tap **Shop** for a shelf view to hold next to the pegs: big photos of what I'm still looking for,
+with tabs for the wishlist and the TH/STH bonus cars, and a grid button for more cars at once.
+"Check one number" looks up a single card. The screen stays on, and `sw.js` caches the app and the
+photos so it also works without signal.
+
 ## Editing
 
 Anyone can view. To edit, tap the lock icon and paste a GitHub fine-grained token with

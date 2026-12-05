@@ -5,7 +5,7 @@
 const REPO = { owner: 'mptrs', repo: 'hot-wheels-wishlist', branch: 'main', path: 'data/collection.json' };
 const YEAR = 2026;
 const API = `https://api.github.com/repos/${REPO.owner}/${REPO.repo}`;
-const LS = { token: 'hw.token', cache: 'hw.collection' };
+const LS = { token: 'hw.token', cache: 'hw.collection', shopCompact: 'hw.shopCompact' };
 
 const $ = sel => document.querySelector(sel);
 const state = {
@@ -16,7 +16,8 @@ const state = {
   canEdit: false,
   view: 'wish', status: null, query: '',
   pending: [],          // edits not yet saved: {op:'set'|'add'|'remove'|'wish', id, owned, wish}
-  saving: false, saveTimer: null
+  saving: false, saveTimer: null,
+  shop: { open: false, tab: 'wish', compact: localStorage.getItem('hw.shopCompact') === '1' }
 };
 
 const CAR_SVG = '<svg width="42" height="20" viewBox="0 0 64 30" fill="none" aria-hidden="true"><path d="M4 22c0-4 2-6 6-7l8-6c2-2 5-3 8-3h10c3 0 6 1 8 3l6 6c5 0 9 2 10 6v2H4z" fill="#8A8880"></path><circle cx="16" cy="23" r="5" fill="#fff" stroke="#5F5E58" stroke-width="3"></circle><circle cx="48" cy="23" r="5" fill="#fff" stroke="#5F5E58" stroke-width="3"></circle></svg>';
@@ -205,20 +206,81 @@ function render() {
     </li>`;
   }).join('');
 
+  renderShop();
+
   const notice = $('#notice');
   if (state.pending.length && state.canEdit) { notice.hidden = false; notice.textContent = 'Saving…'; }
   else notice.hidden = true;
 }
 
 // ---------- Sheets ----------
+// Every popup is a bottom sheet: slides up, closes by tapping outside, Esc, the X, or a swipe down.
+const reduceMotion = matchMedia('(prefers-reduced-motion: reduce)');
+function closeDialog(d) {
+  if (!d.open || d.classList.contains('closing')) return;
+  if (reduceMotion.matches) { d.close(); return; }
+  d.classList.add('closing');
+  let done = false;
+  const finish = () => { if (done) return; done = true; d.classList.remove('closing'); d.style.transform = ''; d.close(); };
+  d.addEventListener('animationend', e => { if (e.target === d) finish(); }, { once: true });
+  setTimeout(finish, 320); // in case the animation never runs (background tab)
+}
+function setupDialog(d) {
+  d.addEventListener('cancel', e => { e.preventDefault(); closeDialog(d); });
+  d.addEventListener('click', e => { if (e.target === d) closeDialog(d); });
+  // Swipe down on the grabber or header to dismiss.
+  const handle = d.querySelectorAll('.grabber, .sheet-head');
+  let startY = null, dy = 0;
+  handle.forEach(h => h.addEventListener('pointerdown', e => {
+    if (e.target.closest('button')) return;
+    startY = e.clientY; dy = 0; d.style.transition = 'none'; h.setPointerCapture(e.pointerId);
+  }));
+  handle.forEach(h => h.addEventListener('pointermove', e => {
+    if (startY === null) return;
+    dy = Math.max(0, e.clientY - startY);
+    d.style.transform = `translateY(${dy}px)`;
+  }));
+  const end = () => {
+    if (startY === null) return;
+    startY = null; d.style.transition = '';
+    if (dy > 90) closeDialog(d); else d.style.transform = '';
+  };
+  handle.forEach(h => { h.addEventListener('pointerup', end); h.addEventListener('pointercancel', end); });
+}
+
 const sheet = $('#sheet');
+setupDialog(sheet);
 function openSheet(title, html) {
   $('#sheetTitle').textContent = title;
   $('#sheetBody').innerHTML = html;
   if (!sheet.open) sheet.showModal();
 }
-$('#sheetClose').addEventListener('click', () => sheet.close());
-sheet.addEventListener('click', e => { if (e.target === sheet) sheet.close(); });
+$('#sheetClose').addEventListener('click', () => closeDialog(sheet));
+
+// Replacement for confirm(): resolves true or false.
+const confirmSheet = $('#confirm');
+setupDialog(confirmSheet);
+function ask({ title, text = '', ok = 'OK', danger = false }) {
+  $('#confirmTitle').textContent = title;
+  $('#confirmText').textContent = text;
+  $('#confirmText').hidden = !text;
+  const okBtn = $('#confirmOk');
+  okBtn.textContent = ok;
+  okBtn.className = `btn ${danger ? 'danger-solid' : ''}`;
+  confirmSheet.showModal();
+  return new Promise(resolve => {
+    const onClick = e => {
+      const b = e.target.closest('[data-answer]');
+      if (!b) return;
+      finish(b.dataset.answer === 'yes');
+      closeDialog(confirmSheet);
+    };
+    const finish = v => { confirmSheet.removeEventListener('click', onClick); confirmSheet.removeEventListener('close', onClose); resolve(v); };
+    const onClose = () => finish(false);
+    confirmSheet.addEventListener('click', onClick);
+    confirmSheet.addEventListener('close', onClose);
+  });
+}
 
 function openDetail(id) {
   const car = state.byId.get(id);
@@ -323,7 +385,7 @@ async function openSettings() {
       status.innerHTML = `<div class="status-line ok">Signed in. You can edit now.</div>`;
       await refreshRemote();
       render();
-      setTimeout(() => sheet.close(), 700);
+      setTimeout(() => closeDialog(sheet), 700);
     } else {
       state.canEdit = false;
       status.innerHTML = `<div class="status-line err">${esc(r.reason)}</div>`;
@@ -335,14 +397,152 @@ async function openSettings() {
     state.token = '';
     state.canEdit = false;
     render();
-    sheet.close();
+    closeDialog(sheet);
     toast('Signed out on this device.');
   });
 }
 
+// ---------- Shop mode ----------
+// A shelf view to hold next to the pegs: photos first, only what I'm still looking for.
+function shopCars(tab) {
+  return state.items
+    .filter(i => state.byId.has(i.id) && !i.owned && (tab === 'wish' ? i.wish : !i.wish))
+    .map(i => state.byId.get(i.id))
+    .sort((a, b) => a.num.localeCompare(b.num) || a.id.localeCompare(b.id));
+}
+
+function shopCard(car) {
+  const hint = sthReminder(car);
+  const mark = car.type
+    ? `<span class="mark ${car.type.toLowerCase()}"><img src="img/${car.type.toLowerCase()}.svg" alt="${typeLabel(car.type)}"></span>`
+    : hint ? `<span class="mark sth"><img src="img/sth.svg" alt="Also comes as a Super Treasure Hunt"></span>` : '';
+  return `<li><button type="button" class="shop-card${car.type === 'STH' ? ' sth' : ''}" data-open="${esc(car.id)}" aria-label="#${esc(car.num)} ${esc(car.name)}">
+    <span class="pic">${photo(car)}<span class="num">${esc(car.num)}</span>${mark}</span>
+    <span class="txt"><b>${esc(car.name)}</b><small>${esc(car.series)} · ${esc(car.sn)}</small></span>
+  </button></li>`;
+}
+
+function renderShop() {
+  if (!state.shop.open) return;
+  const wish = shopCars('wish'), chase = shopCars('chase');
+  $('#shopWishCount').textContent = wish.length;
+  $('#shopChaseCount').textContent = chase.length;
+  const cars = state.shop.tab === 'wish' ? wish : chase;
+  $('#shopGrid').innerHTML = cars.map(shopCard).join('');
+  $('#shopTip').hidden = state.shop.tab !== 'chase' || !cars.length;
+  const empty = $('#shopEmpty');
+  empty.hidden = cars.length > 0;
+  empty.textContent = state.shop.tab === 'wish' ? 'Nothing left on your wishlist. Nice hunting!' : 'No TH or STH left to look for.';
+  document.querySelectorAll('[data-shop-tab]').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.shopTab === state.shop.tab)));
+  $('#shop').classList.toggle('compact', state.shop.compact);
+  const dens = $('#shopDensity');
+  dens.setAttribute('aria-pressed', String(state.shop.compact));
+  dens.setAttribute('aria-label', state.shop.compact ? 'Show bigger photos' : 'Show more cars at once');
+  renderShopStatus();
+}
+
+function renderShopStatus() {
+  const el = $('#shopStatus');
+  const parts = [];
+  if (state.wakeLock) parts.push('Screen stays on');
+  parts.push(navigator.onLine ? (navigator.serviceWorker?.controller ? 'works offline' : 'online') : 'offline, saved list');
+  el.textContent = parts.join(' · ').replace(/^./, c => c.toUpperCase());
+  el.classList.toggle('off', !navigator.onLine);
+}
+
+async function keepAwake() {
+  if (!state.shop.open || document.hidden || !('wakeLock' in navigator)) return;
+  try {
+    state.wakeLock = await navigator.wakeLock.request('screen');
+    state.wakeLock.addEventListener('release', () => { state.wakeLock = null; renderShopStatus(); });
+  } catch (e) { state.wakeLock = null; }
+  renderShopStatus();
+}
+
+function setShopOpen(open) {
+  if (state.shop.open === open) return;
+  state.shop.open = open;
+  $('#shop').hidden = !open;
+  document.body.classList.toggle('shop-open', open);
+  if (open) {
+    renderShop();
+    $('#shop .shop-scroll').scrollTop = 0;
+    keepAwake();
+    cacheShopPhotos();
+  } else {
+    state.wakeLock?.release();
+    state.wakeLock = null;
+  }
+}
+const syncShopWithUrl = () => setShopOpen(location.hash === '#shop');
+window.addEventListener('hashchange', syncShopWithUrl);
+window.addEventListener('online', renderShopStatus);
+window.addEventListener('offline', renderShopStatus);
+$('#shopClose').addEventListener('click', e => {
+  e.preventDefault();
+  // Go back if we came from the list, so the phone's back button stays in sync.
+  if (history.length > 1 && history.state?.shop) history.back();
+  else { history.replaceState(null, '', location.pathname + location.search); setShopOpen(false); }
+});
+$('#shopBtn').addEventListener('click', e => {
+  e.preventDefault();
+  history.pushState({ shop: true }, '', '#shop');
+  setShopOpen(true);
+});
+$('#shopDensity').addEventListener('click', () => {
+  state.shop.compact = !state.shop.compact;
+  localStorage.setItem(LS.shopCompact, state.shop.compact ? '1' : '0');
+  renderShop();
+});
+
+// Ask the service worker to keep the photos of everything I'm hunting, so the shop works without signal.
+function cacheShopPhotos() {
+  const urls = [...shopCars('wish'), ...shopCars('chase')].map(c => c.image).filter(Boolean);
+  navigator.serviceWorker?.controller?.postMessage({ type: 'cache-photos', urls });
+}
+
+// ---------- Check one number ----------
+function verdictFor(car) {
+  const item = state.items.find(i => i.id === car.id);
+  if (item?.owned) return { cls: 'got', label: 'You already have it' };
+  if (item?.wish) return { cls: 'wish', label: 'On your wishlist!' };
+  if (car.type) return { cls: 'chase', label: `${typeLabel(car.type)}!` };
+  return { cls: 'none', label: 'Not on your list' };
+}
+
+function openCheck() {
+  openSheet('Check a number', `
+    <div class="field">
+      <label for="checkNum">Number on the front of the card</label>
+      <div class="big-num"><span>#</span><input id="checkNum" inputmode="numeric" pattern="[0-9]*" maxlength="3" autocomplete="off" placeholder="63"><small>/ 250</small></div>
+    </div>
+    <div class="check-result" id="checkResult"><p class="hint">The answer shows up while you type.</p></div>
+  `);
+  const input = $('#checkNum');
+  input.addEventListener('input', () => renderCheck(input.value));
+  setTimeout(() => input.focus(), 350);
+}
+
+function renderCheck(value) {
+  const box = $('#checkResult');
+  const digits = value.replace(/\D/g, '');
+  if (!digits) { box.innerHTML = '<p class="hint">The answer shows up while you type.</p>'; return; }
+  const num = digits.padStart(3, '0');
+  const hits = state.catalog.filter(c => c.num === num);
+  if (!hits.length) { box.innerHTML = `<div class="status-line">No ${YEAR} car with #${esc(digits)}.</div>`; return; }
+  const rank = { wish: 0, chase: 1, got: 2, none: 3 };
+  box.innerHTML = hits.map(c => ({ c, v: verdictFor(c) })).sort((a, b) => rank[a.v.cls] - rank[b.v.cls]).map(({ c, v }) => {
+    return `<button type="button" class="verdict ${v.cls}" data-open="${esc(c.id)}">
+      <span class="thumb">${photo(c)}</span>
+      <span class="info"><span class="label">${v.label}</span><span class="name" style="white-space:normal">${esc(c.name)}</span><span class="meta">${esc(c.series)} · ${esc(c.sn)}</span></span>
+    </button>`;
+  }).join('');
+}
+$('#shopCheck').addEventListener('click', openCheck);
+
 // ---------- Events ----------
-document.addEventListener('click', e => {
-  const t = e.target.closest('[data-toggle],[data-open],[data-add],[data-remove],[data-sheet-toggle],[data-wish],[data-status],[data-view]');
+document.addEventListener('click', async e => {
+  const t = e.target.closest('[data-toggle],[data-open],[data-add],[data-remove],[data-sheet-toggle],[data-wish],[data-status],[data-view],[data-shop-tab]');
   if (!t) return;
   const d = t.dataset;
   if (d.toggle && state.canEdit) {
@@ -365,10 +565,15 @@ document.addEventListener('click', e => {
     renderAddResults($('#addNum').value);
   } else if (d.remove) {
     const car = state.byId.get(d.remove);
-    if (confirm(`Remove #${car.num} ${car.name} from your list?`)) {
+    const yes = await ask({ title: `Remove #${car.num}?`, text: `${car.name} will be taken off your list.`, ok: 'Remove', danger: true });
+    if (yes) {
       queue({ op: 'remove', id: d.remove });
-      sheet.close();
+      closeDialog(sheet);
     }
+  } else if (d.shopTab) {
+    state.shop.tab = d.shopTab;
+    renderShop();
+    $('#shop .shop-scroll').scrollTop = 0;
   } else if (d.view) {
     state.view = d.view;
     document.querySelectorAll('[data-view]').forEach(b => b.setAttribute('aria-pressed', String(b === t)));
@@ -382,6 +587,7 @@ document.addEventListener('click', e => {
 $('#search').addEventListener('input', e => { state.query = e.target.value; render(); });
 $('#addBtn').addEventListener('click', openAdd);
 $('#settingsBtn').addEventListener('click', openSettings);
+document.addEventListener('visibilitychange', () => { if (!document.hidden) keepAwake(); });
 document.addEventListener('visibilitychange', () => { if (!document.hidden && !state.pending.length) refreshRemote().then(render); });
 
 // ---------- Start ----------
@@ -415,7 +621,13 @@ async function start() {
 
   await Promise.all([refreshRemote(), checkAccess()]);
   render();
+  syncShopWithUrl();
   if (state.pending.length && state.canEdit) save();
+}
+
+if ('serviceWorker' in navigator) {
+  navigator.serviceWorker.register('sw.js').then(() => navigator.serviceWorker.ready).then(() => { renderShopStatus(); if (state.shop.open) cacheShopPhotos(); }).catch(() => {});
+  navigator.serviceWorker.addEventListener('controllerchange', () => { renderShopStatus(); if (state.shop.open) cacheShopPhotos(); });
 }
 
 start();

@@ -25,6 +25,10 @@
           <span class="kicker">2026 Wishlist</span>
         </div>
         <div class="top-actions">
+          <a href="#shop" class="shop-btn" id="shopBtn">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16l-1.5 12h-13z"></path><path d="M9 7a3 3 0 0 1 6 0"></path></svg>
+            Shop
+          </a>
           <button type="button" class="icon-btn ghost" id="settingsBtn" aria-label="Owner sign-in and settings">
             <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2"></rect><path d="M8 11V8a4 4 0 0 1 8 0v3"></path></svg>
           </button>
@@ -69,8 +73,36 @@
     <p class="credit">Car data and photos: <a href="https://hotwheels.fandom.com/wiki/List_of_2026_Hot_Wheels" target="_blank" rel="noopener">Hot Wheels Wiki</a> (CC BY-SA). <span id="catalogDate"></span><br>Fan-made wishlist. Hot Wheels and its logo are trademarks of Mattel.</p>
   </main>
 
+  <section class="shop" id="shop" aria-label="Shop mode" hidden>
+    <div class="shop-head">
+      <a href="#" class="icon-btn ghost" id="shopClose" aria-label="Back to the wishlist">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"></path></svg>
+      </a>
+      <div class="shop-title">
+        <span>Shop mode</span>
+        <small id="shopStatus"></small>
+      </div>
+      <button type="button" class="icon-btn ghost" id="shopDensity" aria-pressed="false" aria-label="Show more cars at once">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="4" y="4" width="7" height="7" rx="1.5"></rect><rect x="13" y="4" width="7" height="7" rx="1.5"></rect><rect x="4" y="13" width="7" height="7" rx="1.5"></rect><rect x="13" y="13" width="7" height="7" rx="1.5"></rect></svg>
+      </button>
+    </div>
+    <div class="shop-tabs" role="group" aria-label="Show">
+      <button type="button" data-shop-tab="wish" aria-pressed="true">Wishlist · <span id="shopWishCount">0</span></button>
+      <button type="button" data-shop-tab="chase" aria-pressed="false">TH / STH · <span id="shopChaseCount">0</span></button>
+    </div>
+    <div class="shop-scroll">
+      <p class="shop-tip" id="shopTip" hidden><img src="img/th.svg" alt="">Look for the flame logo behind the car. STH: Spectraflame paint and rubber tires.</p>
+      <ul class="shop-grid" id="shopGrid"></ul>
+      <p class="empty" id="shopEmpty" hidden></p>
+      <button type="button" class="shop-check" id="shopCheck">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="M20 20l-3.5-3.5"></path></svg>
+        Not sure? Check one number
+      </button>
+    </div>
+  </section>
+
   <dialog id="sheet" class="sheet" aria-labelledby="sheetTitle">
-    <div class="checker" aria-hidden="true"></div>
+    <div class="grabber" aria-hidden="true"></div>
     <div class="sheet-head">
       <h2 id="sheetTitle"></h2>
       <button type="button" class="icon-btn plain" id="sheetClose" aria-label="Close">
@@ -78,6 +110,18 @@
       </button>
     </div>
     <div class="sheet-body" id="sheetBody"></div>
+  </dialog>
+
+  <dialog id="confirm" class="sheet sheet-small" aria-labelledby="confirmTitle">
+    <div class="grabber" aria-hidden="true"></div>
+    <div class="sheet-body">
+      <h2 id="confirmTitle" class="confirm-title"></h2>
+      <p class="confirm-text" id="confirmText"></p>
+      <div class="actions">
+        <button type="button" class="btn light" data-answer="no">Cancel</button>
+        <button type="button" class="btn danger-solid" data-answer="yes" id="confirmOk">OK</button>
+      </div>
+    </div>
   </dialog>
 
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
