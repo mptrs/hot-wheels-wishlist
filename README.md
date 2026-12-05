@@ -17,6 +17,13 @@ with tabs for the wishlist and the TH/STH bonus cars, and a grid button for more
 "Check one number" looks up a single card. The screen stays on, and `sw.js` caches the app and the
 photos so it also works without signal.
 
+## Collection
+
+The **Collection** tab holds everything I own, sorted by year: the owned cars from the 2026 wishlist
+plus `data/owned.json` for the rest. Add a car by year and number (or name); cars older than the
+catalogs in `data/` (2020–2026) can be added by hand with name, year and series. Each year shows
+the cars by series or by number, and search looks through all years at once.
+
 ## Editing
 
 Anyone can view. To edit, tap the lock icon and paste a GitHub fine-grained token with

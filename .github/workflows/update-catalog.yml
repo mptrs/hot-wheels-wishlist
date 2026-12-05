@@ -4,8 +4,8 @@ on:
   workflow_dispatch:
     inputs:
       year:
-        description: Year to fetch from the Hot Wheels Wiki
-        default: '2026'
+        description: Year(s) to fetch from the Hot Wheels Wiki, space separated
+        default: '2026 2025'
   schedule:
     - cron: '0 6 * * 1'   # every Monday morning
 
@@ -20,7 +20,7 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
-      - run: node scripts/update-catalog.mjs "${{ github.event.inputs.year || '2026' }}"
+      - run: for y in ${{ github.event.inputs.year || '2026 2025' }}; do node scripts/update-catalog.mjs "$y"; done
       - name: Commit if changed
         run: |
           if git diff --quiet -- data/; then echo "No changes"; exit 0; fi

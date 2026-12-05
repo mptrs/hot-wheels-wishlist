@@ -1,12 +1,12 @@
 // Service worker: makes the app (and the photos of the cars I'm hunting) work in a shop without signal.
 // App files: network first, so updates arrive right away; the cached copy is the offline fallback.
 // Photos and fonts: cache first, they never change.
-const APP = 'hw-app-v1';
+const APP = 'hw-app-v2';
 const MEDIA = 'hw-media-v1';
 const APP_FILES = [
   './', 'index.html', 'app.js', 'style.css', 'icon.svg', 'manifest.webmanifest',
   'img/hot-wheels-logo.svg', 'img/th.svg', 'img/sth.svg',
-  'data/catalog-2026.json', 'data/collection.json'
+  'data/catalog-2026.json', 'data/collection.json', 'data/owned.json', 'icon-180.png', 'icon-512.png'
 ];
 
 self.addEventListener('install', e => {

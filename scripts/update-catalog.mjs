@@ -28,7 +28,9 @@ async function getJSON(params) {
 }
 
 const wikitext = (await getJSON({ action: 'parse', page, prop: 'wikitext' })).parse.wikitext['*'];
-const start = wikitext.indexOf('{| class="sortable wikitable"');
+// Older pages write the table start as '{|class=' without a space.
+const start = wikitext.search(/\{\|\s*class="sortable wikitable"/);
+if (start < 0) throw new Error(`No car table found on ${page}`);
 const table = wikitext.slice(start, wikitext.indexOf('\n|}', start));
 const rows = table.split(/\n\|-\s*\n/).slice(2); // skip table header + column header
 

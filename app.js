@@ -1,11 +1,15 @@
 // Hot Wheels Wishlist — static app for GitHub Pages.
 // Everyone can view. Only someone with a GitHub token that can write to the repo can edit;
-// edits are saved as commits to data/collection.json, so every device sees the same list.
+// edits are saved as commits, so every device sees the same lists:
+//   data/collection.json  the 2026 wishlist (and which of those I found)
+//   data/owned.json       the rest of my collection, any year
 
 const REPO = { owner: 'mptrs', repo: 'hot-wheels-wishlist', branch: 'main', path: 'data/collection.json' };
 const YEAR = 2026;
+const CATALOG_YEARS = [2026, 2025, 2024, 2023, 2022, 2021, 2020]; // data/catalog-<year>.json
+const OWNED_PATH = 'data/owned.json';
 const API = `https://api.github.com/repos/${REPO.owner}/${REPO.repo}`;
-const LS = { token: 'hw.token', cache: 'hw.collection', shopCompact: 'hw.shopCompact' };
+const LS = { token: 'hw.token', cache: 'hw.collection', owned: 'hw.owned', shopCompact: 'hw.shopCompact', collSort: 'hw.collSort' };
 
 const $ = sel => document.querySelector(sel);
 const state = {
@@ -17,8 +21,14 @@ const state = {
   view: 'wish', status: null, query: '',
   pending: [],          // edits not yet saved: {op:'set'|'add'|'remove'|'wish', id, owned, wish}
   saving: false, saveTimer: null,
-  shop: { open: false, tab: 'wish', compact: localStorage.getItem('hw.shopCompact') === '1' }
+  shop: { open: false, tab: 'wish', compact: localStorage.getItem('hw.shopCompact') === '1' },
+  // Collection: every catalog car by "year/id", loaded per year when needed.
+  cars: new Map(), years: {},
+  coll: { open: false, year: null, query: '', sort: localStorage.getItem('hw.collSort') || 'series', addYear: 2025 }
 };
+// My collection outside the wishlist: [{key, year, id, added}] or, for cars older than the catalogs,
+// [{key, year, name, series, manual: true, added}].
+const owned = { items: [], pending: [], sha: null, saving: false, timer: null };
 
 const CAR_SVG = '<svg width="42" height="20" viewBox="0 0 64 30" fill="none" aria-hidden="true"><path d="M4 22c0-4 2-6 6-7l8-6c2-2 5-3 8-3h10c3 0 6 1 8 3l6 6c5 0 9 2 10 6v2H4z" fill="#8A8880"></path><circle cx="16" cy="23" r="5" fill="#fff" stroke="#5F5E58" stroke-width="3"></circle><circle cx="48" cy="23" r="5" fill="#fff" stroke="#5F5E58" stroke-width="3"></circle></svg>';
 const CHECK_SVG = '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg>';
@@ -57,11 +67,22 @@ const b64encode = str => {
   return btoa(bin);
 };
 
-async function fetchRemoteCollection() {
-  const res = await fetch(`${API}/contents/${REPO.path}?ref=${REPO.branch}&t=${Date.now()}`, { headers: ghHeaders(), cache: 'no-store' });
+async function fetchRemoteFile(path) {
+  const res = await fetch(`${API}/contents/${path}?ref=${REPO.branch}&t=${Date.now()}`, { headers: ghHeaders(), cache: 'no-store' });
+  if (res.status === 404) return { data: { version: 1, items: [] }, sha: null };
   if (!res.ok) throw new Error(`GitHub ${res.status}`);
   const file = await res.json();
   return { data: JSON.parse(b64decode(file.content)), sha: file.sha };
+}
+const fetchRemoteCollection = () => fetchRemoteFile(REPO.path);
+
+function putFile(path, data, sha, message) {
+  const body = JSON.stringify({ ...data, version: 1 }, null, 1) + '\n';
+  return fetch(`${API}/contents/${path}`, {
+    method: 'PUT',
+    headers: ghHeaders({ 'Content-Type': 'application/json' }),
+    body: JSON.stringify({ message, content: b64encode(body), branch: REPO.branch, ...(sha ? { sha } : {}) })
+  });
 }
 
 async function checkAccess() {
@@ -111,13 +132,8 @@ async function save(attempt = 0) {
     // Always build on the latest version, so edits from another device are kept.
     const remote = await fetchRemoteCollection();
     const items = applyOps(remote.data.items || [], ops);
-    const body = JSON.stringify({ ...remote.data, version: 1, items }, null, 1) + '\n';
     const summary = ops.length === 1 ? describeOp(ops[0]) : `${ops.length} changes`;
-    const res = await fetch(`${API}/contents/${REPO.path}`, {
-      method: 'PUT',
-      headers: ghHeaders({ 'Content-Type': 'application/json' }),
-      body: JSON.stringify({ message: `Wishlist: ${summary}`, content: b64encode(body), sha: remote.sha, branch: REPO.branch })
-    });
+    const res = await putFile(REPO.path, { ...remote.data, items }, remote.sha, `Wishlist: ${summary}`);
     if (res.status === 409 || res.status === 422) {
       state.saving = false;
       if (attempt < 3) return save(attempt + 1);
@@ -178,10 +194,10 @@ function visibleCars() {
 function render() {
   const all = state.items.filter(i => state.byId.has(i.id));
   const wish = all.filter(i => i.wish);
-  const owned = wish.filter(i => i.owned).length;
-  $('#ownedCount').textContent = owned;
+  const gotCount = wish.filter(i => i.owned).length;
+  $('#ownedCount').textContent = gotCount;
   $('#totalCount').textContent = wish.length;
-  $('#bar').style.width = wish.length ? `${Math.round(owned / wish.length * 100)}%` : '0';
+  $('#bar').style.width = wish.length ? `${Math.round(gotCount / wish.length * 100)}%` : '0';
   const bonusFound = all.filter(i => !i.wish && i.owned).length;
   $('#bonusCount').textContent = bonusFound ? `+${bonusFound} bonus` : '';
   $('#addBtn').hidden = !state.canEdit;
@@ -207,9 +223,10 @@ function render() {
   }).join('');
 
   renderShop();
+  renderColl();
 
   const notice = $('#notice');
-  if (state.pending.length && state.canEdit) { notice.hidden = false; notice.textContent = 'Saving…'; }
+  if ((state.pending.length || owned.pending.length) && state.canEdit) { notice.hidden = false; notice.textContent = 'Saving…'; }
   else notice.hidden = true;
 }
 
@@ -474,21 +491,9 @@ function setShopOpen(open) {
     state.wakeLock = null;
   }
 }
-const syncShopWithUrl = () => setShopOpen(location.hash === '#shop');
-window.addEventListener('hashchange', syncShopWithUrl);
 window.addEventListener('online', renderShopStatus);
 window.addEventListener('offline', renderShopStatus);
-$('#shopClose').addEventListener('click', e => {
-  e.preventDefault();
-  // Go back if we came from the list, so the phone's back button stays in sync.
-  if (history.length > 1 && history.state?.shop) history.back();
-  else { history.replaceState(null, '', location.pathname + location.search); setShopOpen(false); }
-});
-$('#shopBtn').addEventListener('click', e => {
-  e.preventDefault();
-  history.pushState({ shop: true }, '', '#shop');
-  setShopOpen(true);
-});
+$('#shopClose').addEventListener('click', e => { e.preventDefault(); goBack(); });
 $('#shopDensity').addEventListener('click', () => {
   state.shop.compact = !state.shop.compact;
   localStorage.setItem(LS.shopCompact, state.shop.compact ? '1' : '0');
@@ -532,20 +537,412 @@ function renderCheck(value) {
   if (!hits.length) { box.innerHTML = `<div class="status-line">No ${YEAR} car with #${esc(digits)}.</div>`; return; }
   const rank = { wish: 0, chase: 1, got: 2, none: 3 };
   box.innerHTML = hits.map(c => ({ c, v: verdictFor(c) })).sort((a, b) => rank[a.v.cls] - rank[b.v.cls]).map(({ c, v }) => {
+    const same = v.cls === 'none' ? sameCasting(c) : null;
     return `<button type="button" class="verdict ${v.cls}" data-open="${esc(c.id)}">
       <span class="thumb">${photo(c)}</span>
-      <span class="info"><span class="label">${v.label}</span><span class="name" style="white-space:normal">${esc(c.name)}</span><span class="meta">${esc(c.series)} · ${esc(c.sn)}</span></span>
+      <span class="info"><span class="label">${v.label}</span><span class="name" style="white-space:normal">${esc(c.name)}</span><span class="meta">${esc(c.series)} · ${esc(c.sn)}</span>
+      ${same ? `<span class="same-casting">You have this casting (${esc(same.e.year)})</span>` : ''}</span>
     </button>`;
   }).join('');
 }
 $('#shopCheck').addEventListener('click', openCheck);
 
+// ---------- Navigation ----------
+// Views live in the URL hash: '' wishlist, '#shop', '#collection', '#collection/2025'.
+function navigate(hash) {
+  if (location.hash !== hash) history.pushState({ inApp: true }, '', hash || location.pathname + location.search);
+  route();
+}
+function goBack(fallback) {
+  if (history.state?.inApp) history.back();
+  else { history.replaceState(null, '', fallback || location.pathname + location.search); route(); }
+}
+function route() {
+  const h = location.hash;
+  const m = h.match(/^#collection(?:\/(\w+))?$/);
+  setShopOpen(h === '#shop');
+  setCollOpen(!!m, m?.[1] || null);
+  const active = h === '#shop' ? '#shop' : m ? '#collection' : '';
+  document.querySelectorAll('[data-nav]').forEach(a => {
+    if (a.dataset.nav === active) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current');
+  });
+}
+window.addEventListener('popstate', route);
+window.addEventListener('hashchange', route);
+
+// ---------- Collection: data ----------
+const carKey = (year, id) => `${year}/${id}`;
+const today = () => new Date().toISOString().slice(0, 10);
+
+function addCatalog(year, cars) {
+  state.years[year] = cars.map(c => ({ ...c, year }));
+  for (const c of state.years[year]) state.cars.set(carKey(year, c.id), c);
+}
+const catalogLoads = {};
+function loadCatalog(year) {
+  if (state.years[year]) return Promise.resolve(state.years[year]);
+  if (!CATALOG_YEARS.includes(Number(year))) return Promise.resolve([]);
+  catalogLoads[year] ??= fetch(`data/catalog-${year}.json`).then(r => r.json())
+    .then(d => { addCatalog(Number(year), d.cars); return state.years[year]; })
+    .catch(() => { delete catalogLoads[year]; return []; });
+  return catalogLoads[year];
+}
+
+// Everything I own: wishlist cars I ticked off, plus the cars in owned.json.
+function collectionEntries() {
+  const map = new Map();
+  for (const i of state.items) {
+    if (i.owned && state.byId.has(i.id)) map.set(carKey(YEAR, i.id), { key: carKey(YEAR, i.id), year: YEAR, id: i.id, fromWishlist: true });
+  }
+  for (const o of owned.items) if (!map.has(o.key)) map.set(o.key, o);
+  return [...map.values()];
+}
+function carFor(entry) {
+  if (entry.manual) return { name: entry.name, series: entry.series || '', sn: '', num: '', type: '', tags: [], image: null, year: entry.year };
+  return state.cars.get(entry.key);
+}
+const collYearGroup = e => (CATALOG_YEARS.includes(e.year) ? String(e.year) : 'older');
+
+function applyOwnedOps(items, ops) {
+  let list = items.slice();
+  for (const o of ops) {
+    if (o.op === 'own' && !list.some(i => i.key === o.item.key)) list.push(o.item);
+    if (o.op === 'unown') list = list.filter(i => i.key !== o.key);
+  }
+  return list;
+}
+function cacheOwned() {
+  localStorage.setItem(LS.owned, JSON.stringify({ items: owned.items, pending: owned.pending }));
+}
+function queueOwned(op) {
+  owned.pending.push(op);
+  owned.items = applyOwnedOps(owned.items, [op]);
+  cacheOwned();
+  render();
+  clearTimeout(owned.timer);
+  owned.timer = setTimeout(saveOwned, 900);
+}
+function describeOwnedOp(o) {
+  const e = o.item || owned.items.find(i => i.key === o.key) || { key: o.key };
+  const car = e.manual ? e : state.cars.get(e.key);
+  const label = car ? `${car.num ? '#' + car.num + ' ' : ''}${car.name} (${e.year ?? car.year})` : o.key;
+  return `${o.op === 'own' ? 'add' : 'remove'} ${label}`;
+}
+async function saveOwned(attempt = 0) {
+  owned.timer = null;
+  if (owned.saving || !owned.pending.length) return;
+  owned.saving = true;
+  const ops = owned.pending.slice();
+  try {
+    const remote = await fetchRemoteFile(OWNED_PATH);
+    const items = applyOwnedOps(remote.data.items || [], ops);
+    const summary = ops.length === 1 ? describeOwnedOp(ops[0]) : `${ops.length} changes`;
+    const res = await putFile(OWNED_PATH, { ...remote.data, items }, remote.sha, `Collection: ${summary}`);
+    if (res.status === 409 || res.status === 422) {
+      owned.saving = false;
+      if (attempt < 3) return saveOwned(attempt + 1);
+      throw new Error('conflict');
+    }
+    if (!res.ok) throw new Error(`GitHub ${res.status}`);
+    owned.sha = (await res.json()).content.sha;
+    owned.pending = owned.pending.slice(ops.length);
+    owned.items = applyOwnedOps(items, owned.pending);
+    cacheOwned();
+    render();
+  } catch (e) {
+    toast('Not saved yet. Will retry.');
+    clearTimeout(owned.timer);
+    owned.timer = setTimeout(saveOwned, 8000);
+  } finally {
+    owned.saving = false;
+    if (owned.pending.length && !owned.timer) owned.timer = setTimeout(saveOwned, 900);
+  }
+}
+async function refreshOwned() {
+  try {
+    const remote = await fetchRemoteFile(OWNED_PATH);
+    owned.sha = remote.sha;
+    owned.items = applyOwnedOps(remote.data.items || [], owned.pending);
+    cacheOwned();
+  } catch (e) { /* offline: keep what we have */ }
+}
+
+function addToCollection(year, id) {
+  const wishItem = year === YEAR && state.items.find(i => i.id === id);
+  if (wishItem) queue({ op: 'set', id, owned: true });
+  else queueOwned({ op: 'own', item: { key: carKey(year, id), year, id, added: today() } });
+}
+function removeFromCollection(entry) {
+  if (entry.fromWishlist) queue({ op: 'set', id: entry.id, owned: false });
+  else queueOwned({ op: 'unown', key: entry.key });
+}
+const inCollection = key => collectionEntries().some(e => e.key === key);
+
+// ---------- Collection: views ----------
+function setCollOpen(open, year) {
+  const changed = state.coll.open !== open || state.coll.year !== year;
+  state.coll.open = open;
+  state.coll.year = year;
+  $('#coll').hidden = !open;
+  document.body.classList.toggle('coll-open', open);
+  if (open && changed) {
+    renderColl();
+    $('#coll .coll-scroll').scrollTop = 0;
+  }
+}
+
+function collRow(entry) {
+  const car = carFor(entry);
+  if (!car) return '';
+  const meta = entry.manual ? [entry.series, entry.year].filter(Boolean).join(' · ') : `${car.series} · ${car.sn}`;
+  return `<li class="row">
+    <button type="button" class="row-main" data-coll="${esc(entry.key)}" aria-label="Details for ${esc(car.name)}">
+      ${car.num ? `<span class="num">${esc(car.num)}</span>` : `<span class="num muted-num">${esc(String(entry.year).slice(-2))}</span>`}
+      <span class="thumb">${photo(car)}</span>
+      <span class="info"><span class="name">${esc(car.name)}</span><span class="meta">${esc(meta)}</span></span>
+      ${car.type ? typeBadge(car.type) : ''}
+    </button>
+  </li>`;
+}
+
+function sortEntries(list) {
+  return list.slice().sort((a, b) => {
+    const ca = carFor(a) || {}, cb = carFor(b) || {};
+    return (ca.num || '999').localeCompare(cb.num || '999') || String(ca.name).localeCompare(String(cb.name));
+  });
+}
+
+function renderColl() {
+  if (!state.coll.open) return;
+  $('#collAdd').hidden = !state.canEdit;
+  const entries = collectionEntries();
+  // Make sure every year I own cars from is loaded before drawing.
+  const missing = [...new Set(entries.filter(e => !e.manual && !state.cars.has(e.key)).map(e => e.year))]
+    .filter(y => !state.years[y] && CATALOG_YEARS.includes(y));
+  if (missing.length) {
+    $('#collBody').innerHTML = '<p class="empty">Loading your collection…</p>';
+    Promise.all(missing.map(loadCatalog)).then(renderColl);
+    return;
+  }
+  const known = entries.filter(e => carFor(e));
+  const th = known.filter(e => carFor(e).type === 'TH').length;
+  const sth = known.filter(e => carFor(e).type === 'STH').length;
+  $('#collTotal').textContent = known.length;
+  $('#collTh').textContent = th;
+  $('#collSth').textContent = sth;
+
+  const body = $('#collBody');
+  const q = state.coll.query.trim().toLowerCase();
+  $('#collOverview').hidden = !!state.coll.year;
+  $('#collYearHead').hidden = !state.coll.year;
+
+  if (state.coll.year) {
+    const year = state.coll.year;
+    const list = known.filter(e => collYearGroup(e) === year);
+    $('#collYearTitle').textContent = year === 'older' ? 'Older' : year;
+    $('#collYearCount').textContent = `${list.length} car${list.length === 1 ? '' : 's'}`;
+    document.querySelectorAll('[data-coll-sort]').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.collSort === state.coll.sort)));
+    if (!list.length) { body.innerHTML = '<p class="empty">No cars from this year yet.</p>'; return; }
+    if (state.coll.sort === 'number' || year === 'older') {
+      body.innerHTML = `<ul class="list">${sortEntries(list).map(collRow).join('')}</ul>`;
+      return;
+    }
+    // "4 of 10": the size of a series is the part after the slash in the catalog's "2/10".
+    const seriesSize = es => es.map(e => carFor(e).sn?.split('/')[1]).find(Boolean) || '';
+    const groups = new Map();
+    for (const e of sortEntries(list)) {
+      const s = carFor(e).series || 'Other';
+      if (!groups.has(s)) groups.set(s, []);
+      groups.get(s).push(e);
+    }
+    body.innerHTML = [...groups].sort((a, b) => a[0].localeCompare(b[0])).map(([series, es]) =>
+      `<h3 class="coll-group">${esc(series)}<small>${es.length}${seriesSize(es) ? ` of ${seriesSize(es)}` : ''}</small></h3><ul class="list">${es.map(collRow).join('')}</ul>`).join('');
+    return;
+  }
+
+  if (q) {
+    const hits = known.filter(e => {
+      const c = carFor(e);
+      return `${c.num} ${c.name} ${c.series} ${e.year}`.toLowerCase().includes(q.replace(/^#/, ''));
+    });
+    body.innerHTML = hits.length
+      ? `<ul class="list">${sortEntries(hits).map(collRow).join('')}</ul>`
+      : '<p class="empty">No cars in your collection match this search.</p>';
+    return;
+  }
+
+  if (!known.length) {
+    body.innerHTML = `<p class="empty">No cars yet.${state.canEdit ? ' Tap + to add the ones you have.' : ''}</p>`;
+    return;
+  }
+  const byYear = new Map();
+  for (const e of known) {
+    const g = collYearGroup(e);
+    if (!byYear.has(g)) byYear.set(g, []);
+    byYear.get(g).push(e);
+  }
+  const order = [...CATALOG_YEARS.map(String), 'older'].filter(g => byYear.has(g));
+  body.innerHTML = `<h3 class="coll-group">By year</h3><div class="year-cards">${order.map((g, i) => {
+    const es = byYear.get(g);
+    const cars = es.map(carFor);
+    const series = new Set(cars.map(c => c.series).filter(Boolean)).size;
+    const chase = cars.filter(c => c.type).length;
+    const sub = g === 'older'
+      ? (() => { const ys = es.map(e => e.year).filter(Boolean); const lo = Math.min(...ys), hi = Math.max(...ys); return !ys.length ? '' : lo === hi ? `${lo}` : `${lo} – ${hi}`; })()
+      : [`${series} series`, chase ? `${chase} TH/STH` : ''].filter(Boolean).join(' · ');
+    return `<button type="button" class="year-card" data-coll-year="${g}">
+      <span class="year-plate${i === 0 ? ' hot' : ''}">${g === 'older' ? 'Older' : g}</span>
+      <span class="info"><span class="name">${es.length} car${es.length === 1 ? '' : 's'}</span><span class="meta">${esc(sub)}</span></span>
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"></path></svg>
+    </button>`;
+  }).join('')}</div>`;
+}
+
+function openCollDetail(key) {
+  const entry = collectionEntries().find(e => e.key === key);
+  if (!entry) return;
+  const car = carFor(entry);
+  const wiki = car.wiki ? `https://hotwheels.fandom.com/wiki/${encodeURIComponent(car.wiki.replace(/ /g, '_'))}` : null;
+  openSheet(car.num ? `#${car.num}` : String(entry.year), `
+    <div class="detail-photo">${photo(car)}</div>
+    <div class="detail-title">
+      ${car.num ? `<span class="num">${esc(car.num)}</span>` : ''}
+      ${car.type ? typeBadge(car.type, true) : ''}
+    </div>
+    <div class="name" style="font-size:20px;white-space:normal">${esc(car.name)}</div>
+    <dl class="facts">
+      <dt>Year</dt><dd>${esc(entry.year)}</dd>
+      ${car.series ? `<dt>Series</dt><dd>${esc(car.series)}${car.sn ? ' · ' + esc(car.sn) : ''}</dd>` : ''}
+      ${car.num ? `<dt>Collection #</dt><dd>${esc(car.num)}</dd>` : ''}
+      ${entry.id ? `<dt>Toy #</dt><dd>${esc(entry.id)}</dd>` : ''}
+      ${entry.fromWishlist ? '<dt>From</dt><dd>Your wishlist</dd>' : entry.added ? `<dt>Added</dt><dd>${esc(entry.added)}</dd>` : ''}
+    </dl>
+    ${wiki ? `<div class="actions"><a class="btn light" href="${esc(wiki)}" target="_blank" rel="noopener">Wiki page</a></div>` : ''}
+    ${state.canEdit ? `<button type="button" class="btn danger" data-coll-remove="${esc(key)}">Remove from collection</button>` : ''}
+  `);
+}
+
+function openCollAdd() {
+  const years = [...CATALOG_YEARS.map(String), 'older'];
+  openSheet('Add to collection', `
+    <div class="field">
+      <span class="label">Year on the card</span>
+      <div class="year-chips" role="group" aria-label="Year">${years.map(y =>
+        `<button type="button" class="chip" data-coll-add-year="${y}" aria-pressed="${String(y === String(state.coll.addYear))}">${y === 'older' ? 'Older' : y}</button>`).join('')}</div>
+    </div>
+    <div id="collAddForm"></div>
+  `);
+  renderCollAddForm();
+}
+
+function renderCollAddForm() {
+  const box = $('#collAddForm');
+  if (!box) return;
+  document.querySelectorAll('[data-coll-add-year]').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.collAddYear === String(state.coll.addYear))));
+  if (state.coll.addYear === 'older') {
+    box.innerHTML = `
+      <form class="manual-form" id="manualForm">
+        <p class="hint">Cars older than ${CATALOG_YEARS.at(-1)} aren't in the catalog. Add them by hand.</p>
+        <div class="field"><label for="mName">Name</label><input id="mName" class="text-input" required autocomplete="off" placeholder="Twin Mill"></div>
+        <div class="field-row">
+          <div class="field"><label for="mYear">Year</label><input id="mYear" class="text-input" inputmode="numeric" required pattern="(19|20)[0-9]{2}" maxlength="4" placeholder="2012"></div>
+          <div class="field"><label for="mSeries">Series <small>(optional)</small></label><input id="mSeries" class="text-input" autocomplete="off"></div>
+        </div>
+        <button type="submit" class="btn">Add</button>
+      </form>`;
+    $('#manualForm').addEventListener('submit', e => {
+      e.preventDefault();
+      const name = $('#mName').value.trim(), year = Number($('#mYear').value), series = $('#mSeries').value.trim();
+      if (!name || !(year >= 1968 && year <= YEAR)) return;
+      queueOwned({ op: 'own', item: { key: `m-${Date.now().toString(36)}`, year, name, series, manual: true, added: today() } });
+      toast(`${name} (${year}) added`);
+      e.target.reset();
+      $('#mName').focus();
+    });
+    return;
+  }
+  const year = Number(state.coll.addYear);
+  box.innerHTML = `
+    <div class="field">
+      <label for="collAddInput">Number or name</label>
+      <div class="big-num"><span>#</span><input id="collAddInput" autocomplete="off" placeholder="87 or Supra"></div>
+    </div>
+    <div id="collAddResults" class="check-result"><p class="hint">Loading ${year}…</p></div>`;
+  const input = $('#collAddInput');
+  input.addEventListener('input', () => renderCollAddResults(input.value));
+  loadCatalog(year).then(() => { if (Number(state.coll.addYear) === year) renderCollAddResults(input.value); });
+  setTimeout(() => input.focus(), 350);
+}
+
+function renderCollAddResults(value) {
+  const box = $('#collAddResults');
+  if (!box) return;
+  const year = Number(state.coll.addYear);
+  const cars = state.years[year];
+  if (!cars) return;
+  const q = value.trim().toLowerCase().replace(/^#/, '');
+  if (!q) { box.innerHTML = `<p class="hint">Type the number from the front of the card, or part of the name.</p>`; return; }
+  const hits = /^\d+$/.test(q)
+    ? cars.filter(c => c.num === q.padStart(3, '0'))
+    : q.length < 2 ? [] : cars.filter(c => `${c.name} ${c.series}`.toLowerCase().includes(q)).slice(0, 30);
+  if (!hits.length) { box.innerHTML = `<div class="status-line">No ${year} car matches “${esc(value.trim())}”.</div>`; return; }
+  box.innerHTML = (hits.length > 1 ? `<p class="hint">${hits.length} cars. Pick the one you have.</p>` : '') + hits.map(c => {
+    const key = carKey(year, c.id);
+    const have = inCollection(key);
+    return `<div class="variant">
+      <span class="thumb">${photo(c)}</span>
+      <span class="info">
+        <span class="name" style="white-space:normal">#${esc(c.num)} ${esc(c.name)}</span>
+        <span class="meta">${esc(c.series)} · ${esc(c.sn)}</span>
+        ${c.type ? `<span>${typeBadge(c.type, true)}</span>` : ''}
+      </span>
+      <button type="button" class="btn small${have ? ' light' : ''}" data-coll-add="${esc(key)}" ${have ? 'disabled' : ''}>${have ? 'Have it' : 'Add'}</button>
+    </div>`;
+  }).join('');
+}
+
+// Same casting (wiki page) in my collection from another year, for the shop check.
+function sameCasting(car) {
+  if (!car.wiki) return null;
+  return collectionEntries().map(e => ({ e, c: carFor(e) })).find(({ e, c }) => c && c.wiki === car.wiki && e.key !== carKey(YEAR, car.id)) || null;
+}
+
+$('#collSearch').addEventListener('input', e => { state.coll.query = e.target.value; renderColl(); });
+$('#collAdd').addEventListener('click', openCollAdd);
+$('#collBack').addEventListener('click', e => { e.preventDefault(); goBack('#collection'); });
+
 // ---------- Events ----------
 document.addEventListener('click', async e => {
-  const t = e.target.closest('[data-toggle],[data-open],[data-add],[data-remove],[data-sheet-toggle],[data-wish],[data-status],[data-view],[data-shop-tab]');
+  const t = e.target.closest('[data-toggle],[data-open],[data-add],[data-remove],[data-sheet-toggle],[data-wish],[data-status],[data-view],[data-shop-tab],[data-nav],[data-coll],[data-coll-year],[data-coll-sort],[data-coll-add],[data-coll-add-year],[data-coll-remove]');
   if (!t) return;
   const d = t.dataset;
-  if (d.toggle && state.canEdit) {
+  if (d.nav !== undefined) {
+    e.preventDefault();
+    navigate(d.nav);
+  } else if (d.coll) {
+    openCollDetail(d.coll);
+  } else if (d.collYear) {
+    navigate(`#collection/${d.collYear}`);
+  } else if (d.collSort) {
+    state.coll.sort = d.collSort;
+    localStorage.setItem(LS.collSort, d.collSort);
+    renderColl();
+  } else if (d.collAddYear) {
+    state.coll.addYear = d.collAddYear === 'older' ? 'older' : Number(d.collAddYear);
+    renderCollAddForm();
+  } else if (d.collAdd && state.canEdit) {
+    const [year, id] = d.collAdd.split('/');
+    addToCollection(Number(year), id);
+    const car = state.cars.get(d.collAdd);
+    toast(`#${car.num} ${car.name} added`);
+    renderCollAddResults($('#collAddInput')?.value || '');
+  } else if (d.collRemove) {
+    const entry = collectionEntries().find(x => x.key === d.collRemove);
+    const car = entry && carFor(entry);
+    if (!car) return;
+    const yes = await ask({ title: 'Remove from collection?', text: `${car.name} (${entry.year})${entry.fromWishlist ? ' goes back to “still looking” on your wishlist.' : ''}`, ok: 'Remove', danger: true });
+    if (yes) { removeFromCollection(entry); closeDialog(sheet); }
+  } else if (d.toggle && state.canEdit) {
     const item = state.items.find(i => i.id === d.toggle);
     queue({ op: 'set', id: d.toggle, owned: !item.owned });
   } else if (d.sheetToggle) {
@@ -588,7 +985,10 @@ $('#search').addEventListener('input', e => { state.query = e.target.value; rend
 $('#addBtn').addEventListener('click', openAdd);
 $('#settingsBtn').addEventListener('click', openSettings);
 document.addEventListener('visibilitychange', () => { if (!document.hidden) keepAwake(); });
-document.addEventListener('visibilitychange', () => { if (!document.hidden && !state.pending.length) refreshRemote().then(render); });
+document.addEventListener('visibilitychange', () => {
+  if (document.hidden) return;
+  Promise.all([state.pending.length ? null : refreshRemote(), owned.pending.length ? null : refreshOwned()]).then(render);
+});
 
 // ---------- Start ----------
 async function refreshRemote() {
@@ -604,6 +1004,7 @@ async function refreshRemote() {
 
 async function start() {
   const catalog = await fetch(`data/catalog-${YEAR}.json`).then(r => r.json());
+  addCatalog(YEAR, catalog.cars);
   state.catalog = catalog.cars;
   state.byId = new Map(catalog.cars.map(c => [c.id, c]));
   state.catalogDate = new Date(catalog.fetchedAt).toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric' });
@@ -617,12 +1018,22 @@ async function start() {
     const local = await fetch('data/collection.json', { cache: 'no-store' }).then(r => r.json()).catch(() => ({ items: [] }));
     state.items = local.items.map(withWish);
   }
+  const cachedOwned = JSON.parse(localStorage.getItem(LS.owned) || 'null');
+  if (cachedOwned) {
+    owned.items = cachedOwned.items;
+    owned.pending = cachedOwned.pending || [];
+  } else {
+    owned.items = (await fetch(OWNED_PATH, { cache: 'no-store' }).then(r => r.json()).catch(() => ({ items: [] }))).items || [];
+  }
+  route();
   render();
 
-  await Promise.all([refreshRemote(), checkAccess()]);
+  await Promise.all([refreshRemote(), refreshOwned(), checkAccess()]);
   render();
-  syncShopWithUrl();
   if (state.pending.length && state.canEdit) save();
+  if (owned.pending.length && state.canEdit) saveOwned();
+  // Load the years I own cars from, so the shop check can spot a casting I already have.
+  [...new Set(owned.items.filter(o => !o.manual).map(o => o.year))].forEach(y => loadCatalog(y));
 }
 
 if ('serviceWorker' in navigator) {
