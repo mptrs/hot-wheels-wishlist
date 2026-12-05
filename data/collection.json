@@ -3,175 +3,213 @@
  "items": [
   {
    "id": "JJM00",
-   "owned": false
+   "owned": false,
+   "wish": false
   },
   {
    "id": "JJM15",
-   "owned": false
+   "owned": false,
+   "wish": false
   },
   {
    "id": "JJM01",
-   "owned": false
+   "owned": false,
+   "wish": false
   },
   {
    "id": "JJM16",
-   "owned": false
+   "owned": false,
+   "wish": false
   },
   {
    "id": "JJM02",
-   "owned": false
+   "owned": false,
+   "wish": false
   },
   {
    "id": "JJM17",
-   "owned": false
+   "owned": false,
+   "wish": false
   },
   {
    "id": "JJM03",
-   "owned": false
+   "owned": false,
+   "wish": false
   },
   {
    "id": "JJM18",
-   "owned": false
+   "owned": false,
+   "wish": false
   },
   {
    "id": "JJM19",
-   "owned": false
+   "owned": false,
+   "wish": false
   },
   {
    "id": "JJM04",
-   "owned": false
+   "owned": false,
+   "wish": false
   },
   {
    "id": "JJM05",
-   "owned": false
+   "owned": false,
+   "wish": false
   },
   {
    "id": "JJM06",
-   "owned": false
+   "owned": false,
+   "wish": false
   },
   {
    "id": "JJM21",
-   "owned": false
+   "owned": false,
+   "wish": false
   },
   {
    "id": "JJM20",
-   "owned": false
+   "owned": false,
+   "wish": false
   },
   {
    "id": "JJM22",
-   "owned": false
+   "owned": false,
+   "wish": false
   },
   {
    "id": "JJM07",
-   "owned": false
+   "owned": false,
+   "wish": false
   },
   {
    "id": "JJM23",
-   "owned": false
+   "owned": false,
+   "wish": false
   },
   {
    "id": "JJM08",
-   "owned": false
+   "owned": false,
+   "wish": false
   },
   {
    "id": "JJM09",
-   "owned": false
+   "owned": false,
+   "wish": false
   },
   {
    "id": "JJM24",
-   "owned": false
+   "owned": false,
+   "wish": false
   },
   {
    "id": "JJM10",
-   "owned": false
+   "owned": false,
+   "wish": false
   },
   {
    "id": "JJM25",
-   "owned": false
+   "owned": false,
+   "wish": false
   },
   {
    "id": "JJM26",
-   "owned": false
+   "owned": false,
+   "wish": false
   },
   {
    "id": "JJM11",
-   "owned": false
+   "owned": false,
+   "wish": false
   },
   {
    "id": "JJM27",
-   "owned": false
+   "owned": false,
+   "wish": false
   },
   {
    "id": "JJM12",
-   "owned": false
+   "owned": false,
+   "wish": false
   },
   {
    "id": "JJM13",
-   "owned": false
+   "owned": false,
+   "wish": false
   },
   {
    "id": "JJM28",
-   "owned": false
+   "owned": false,
+   "wish": false
   },
   {
    "id": "JJM14",
-   "owned": false
+   "owned": false,
+   "wish": false
   },
   {
    "id": "JJM29",
-   "owned": false
+   "owned": false,
+   "wish": false
   },
   {
    "id": "JJH34",
-   "owned": false
+   "owned": false,
+   "wish": true
   },
   {
    "id": "JJJ22",
-   "owned": false
+   "owned": false,
+   "wish": true
   },
   {
    "id": "JJJ31",
-   "owned": false
-  },
-  {
-   "id": "JJH39",
-   "owned": false
+   "owned": false,
+   "wish": true
   },
   {
    "id": "JJK16",
-   "owned": false
+   "owned": false,
+   "wish": true
   },
   {
    "id": "JJH51",
-   "owned": false
+   "owned": false,
+   "wish": true
   },
   {
    "id": "JJK19",
-   "owned": false
+   "owned": false,
+   "wish": true
   },
   {
    "id": "JJK43",
-   "owned": false
+   "owned": false,
+   "wish": true
   },
   {
    "id": "JJK51",
-   "owned": false
+   "owned": false,
+   "wish": true
   },
   {
    "id": "JJK59",
-   "owned": true
+   "owned": true,
+   "wish": true
   },
   {
    "id": "JJK26",
-   "owned": true
+   "owned": true,
+   "wish": true
   },
   {
    "id": "JJL72",
-   "owned": true
+   "owned": true,
+   "wish": true
   },
   {
    "id": "JJK94",
-   "owned": true
+   "owned": true,
+   "wish": true
   }
  ]
 }
