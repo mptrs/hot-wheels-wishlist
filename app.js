@@ -303,6 +303,8 @@ function openDetail(id) {
   const car = state.byId.get(id);
   const item = state.items.find(i => i.id === id);
   if (!car) return;
+  // A car that is not on the list can still be owned via the collection.
+  const got = item ? item.owned : inCollection(carKey(YEAR, id));
   const wiki = car.wiki ? `https://hotwheels.fandom.com/wiki/${encodeURIComponent(car.wiki.replace(/ /g, '_'))}` : null;
   openSheet(`#${car.num}`, `
     <div class="detail-photo">${photo(car)}</div>
@@ -317,15 +319,16 @@ function openDetail(id) {
       <dt>Toy #</dt><dd>${esc(car.id)}</dd>
       ${sthReminder(car) ? `<dt>Look out</dt><dd class="sth-line">${STH_HINT}#${esc(car.num)} also comes as a Super Treasure Hunt</dd>` : ''}
       ${car.tags.length ? `<dt>Notes</dt><dd>${esc(car.tags.join(', '))}</dd>` : ''}
-      <dt>List</dt><dd>${item?.wish ? 'Wishlist' : 'Bonus (in case I find it)'}</dd>
-      <dt>Status</dt><dd>${item?.owned ? 'Got it' : 'Still looking'}</dd>
+      <dt>List</dt><dd>${!item ? 'Not on your list' : item.wish ? 'Wishlist' : 'Bonus (in case I find it)'}</dd>
+      <dt>Status</dt><dd>${got ? 'Got it' : 'Still looking'}</dd>
     </dl>
     <div class="actions">
-      ${state.canEdit ? `<button type="button" class="btn" data-sheet-toggle="${esc(id)}">${item?.owned ? 'Mark as need' : 'Got it!'}</button>` : ''}
+      ${state.canEdit ? `<button type="button" class="btn" data-sheet-toggle="${esc(id)}">${got ? 'Mark as need' : 'Got it!'}</button>` : ''}
       ${wiki ? `<a class="btn light" href="${esc(wiki)}" target="_blank" rel="noopener">Wiki page</a>` : ''}
     </div>
     ${state.canEdit && item ? `<button type="button" class="btn light" data-wish="${esc(id)}">${item.wish ? 'Move to bonus' : 'Put on wishlist'}</button>` : ''}
-    ${state.canEdit ? `<button type="button" class="btn danger" data-remove="${esc(id)}">Remove from list</button>` : ''}
+    ${state.canEdit && !item && !got ? `<button type="button" class="btn light" data-sheet-add="${esc(id)}">Add to my list</button>` : ''}
+    ${state.canEdit && item ? `<button type="button" class="btn danger" data-remove="${esc(id)}">Remove from list</button>` : ''}
   `);
 }
 
@@ -913,7 +916,7 @@ $('#collBack').addEventListener('click', e => { e.preventDefault(); goBack('#col
 
 // ---------- Events ----------
 document.addEventListener('click', async e => {
-  const t = e.target.closest('[data-toggle],[data-open],[data-add],[data-remove],[data-sheet-toggle],[data-wish],[data-status],[data-view],[data-shop-tab],[data-nav],[data-coll],[data-coll-year],[data-coll-sort],[data-coll-add],[data-coll-add-year],[data-coll-remove]');
+  const t = e.target.closest('[data-toggle],[data-open],[data-add],[data-remove],[data-sheet-toggle],[data-sheet-add],[data-wish],[data-status],[data-view],[data-shop-tab],[data-nav],[data-coll],[data-coll-year],[data-coll-sort],[data-coll-add],[data-coll-add-year],[data-coll-remove]');
   if (!t) return;
   const d = t.dataset;
   if (d.nav !== undefined) {
@@ -945,10 +948,22 @@ document.addEventListener('click', async e => {
   } else if (d.toggle && state.canEdit) {
     const item = state.items.find(i => i.id === d.toggle);
     queue({ op: 'set', id: d.toggle, owned: !item.owned });
-  } else if (d.sheetToggle) {
-    const item = state.items.find(i => i.id === d.sheetToggle);
-    queue({ op: 'set', id: d.sheetToggle, owned: !item.owned });
-    openDetail(d.sheetToggle);
+  } else if (d.sheetToggle && state.canEdit) {
+    const id = d.sheetToggle;
+    const item = state.items.find(i => i.id === id);
+    if (item) queue({ op: 'set', id, owned: !item.owned });
+    else {
+      const key = carKey(YEAR, id);
+      const entry = collectionEntries().find(x => x.key === key);
+      if (entry) removeFromCollection(entry);
+      else addToCollection(YEAR, id);
+    }
+    openDetail(id);
+  } else if (d.sheetAdd && state.canEdit) {
+    queue({ op: 'add', id: d.sheetAdd });
+    const car = state.byId.get(d.sheetAdd);
+    toast(`#${car.num} ${car.name} added`);
+    openDetail(d.sheetAdd);
   } else if (d.wish && state.canEdit) {
     const item = state.items.find(i => i.id === d.wish);
     queue({ op: 'wish', id: d.wish, wish: !item.wish });
