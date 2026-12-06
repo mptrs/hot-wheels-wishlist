@@ -94,12 +94,6 @@ main { max-width: 1100px; margin: 0 auto; padding: 0 0 calc(96px + env(safe-area
 .sth-hint::before { content: '+'; color: var(--sth-ink); font-weight: 700; font-size: 12px; line-height: 1; }
 .sth-hint img { height: 12px; width: auto; display: block; }
 .sth-line { display: flex; align-items: center; gap: 8px; }
-.check { width: 44px; height: 44px; flex-shrink: 0; border-radius: 12px; border: 2px solid #3A3E4C; background: var(--card-2); display: flex; align-items: center; justify-content: center; color: #16070A; padding: 0; }
-.check.on { background: var(--flame); border-color: transparent; box-shadow: 0 3px 12px rgba(255, 106, 0, .35); }
-.check svg { display: none; }
-.check.on svg { display: block; }
-span.check { cursor: default; }
-.row.owned::before { content: ''; position: absolute; left: 0; top: 0; bottom: 0; width: 3px; background: var(--flame); }
 @media (min-width: 760px) {
   .row { padding: 8px 16px; gap: 16px; }
   .thumb { width: 84px; height: 52px; }
@@ -168,6 +162,9 @@ ol.steps { margin: 0; padding-left: 20px; font-size: 14px; line-height: 1.55; }
 
 .toast { position: fixed; left: 50%; bottom: calc(86px + env(safe-area-inset-bottom)); transform: translateX(-50%) translateY(16px); opacity: 0; pointer-events: none; background: #F4F4F6; color: #0D0E12; font-weight: 600; padding: 10px 16px; border-radius: 12px; font-size: 14px; transition: transform .25s, opacity .25s; z-index: 50; max-width: calc(100% - 32px); }
 .toast.show { transform: translateX(-50%) translateY(0); opacity: 1; }
+.toast.has-action { display: flex; align-items: center; justify-content: space-between; gap: 14px; padding: 6px 6px 6px 16px; width: calc(100% - 32px); max-width: 440px; box-sizing: border-box; }
+.toast.has-action.show { pointer-events: auto; }
+.toast button { flex-shrink: 0; min-height: 36px; padding: 0 14px; border: 0; border-radius: 9px; background: #0D0E12; color: var(--yellow); font: inherit; font-weight: 800; text-transform: uppercase; letter-spacing: .5px; cursor: pointer; }
 
 /* Shop mode: shelf view to hold next to the pegs */
 .shop-btn { height: 44px; padding: 0 14px 0 12px; border-radius: 22px; display: inline-flex; align-items: center; gap: 7px; background: var(--flame); color: #16070A; text-decoration: none;
@@ -184,13 +181,18 @@ body.shop-open { overflow: hidden; }
 .shop-title small.off::before { background: var(--yellow); }
 .shop-title small:empty { display: none; }
 .icon-btn.ghost[aria-pressed="true"] { color: var(--orange); border-color: var(--orange); }
-.shop-tabs { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 4px; padding: 4px; margin: 14px 16px 0; border-radius: 14px; background: var(--card); border: 1px solid var(--line); max-width: 1068px; align-self: center; width: calc(100% - 32px); box-sizing: border-box; }
+.shop-tabs { display: grid; grid-template-columns: 1.6fr 1fr 1fr; gap: 4px; padding: 4px; margin: 14px 16px 0; border-radius: 14px; background: var(--card); border: 1px solid var(--line); max-width: 1068px; align-self: center; width: calc(100% - 32px); box-sizing: border-box; }
 .shop-tabs button { height: 44px; border: 0; border-radius: 10px; background: transparent; color: #C9CBD6; font-family: var(--race); font-style: italic; font-weight: 800; font-size: 18px; text-transform: uppercase; }
 .shop-tabs button[aria-pressed="true"] { background: var(--flame); color: #16070A; }
 .shop-scroll { flex: 1; overflow-y: auto; overscroll-behavior: contain; padding: 12px 16px calc(24px + env(safe-area-inset-bottom)); }
 .shop-scroll > * { max-width: 1068px; margin-left: auto; margin-right: auto; }
 .shop-tip { display: flex; align-items: center; gap: 10px; margin: 0 auto 12px; padding: 10px 12px; border-radius: 12px; background: var(--sth-bg); border: 1px solid #5C4410; color: #F3DFA6; font-size: 13px; line-height: 1.35; }
 .shop-tip img { width: 26px; height: 26px; flex-shrink: 0; }
+.shop-tip.sth img { width: 34px; height: auto; }
+.shop-tip.th { background: var(--card); border-color: var(--line); color: #C9CBD6; }
+.shop-tabs button { display: flex; align-items: center; justify-content: center; gap: 7px; }
+.shop-tabs button img { height: 18px; width: auto; }
+.shop-tabs button[data-shop-tab="sth"] img { height: 13px; }
 .shop-grid { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(160px, 1fr)); gap: 10px; }
 .shop.compact .shop-grid { grid-template-columns: repeat(auto-fill, minmax(104px, 1fr)); gap: 8px; }
 .shop-card { width: 100%; padding: 0; border: 1px solid var(--line); border-radius: 16px; background: var(--card); overflow: hidden; display: flex; flex-direction: column; color: var(--ink); text-align: left; }

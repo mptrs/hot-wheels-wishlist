@@ -6,29 +6,30 @@ A small wishlist for the Hot Wheels cars I'm hunting, with a checkbox per car. W
 - **Data:** `data/catalog-2026.json` is built from the [Hot Wheels Wiki 2026 list](https://hotwheels.fandom.com/wiki/List_of_2026_Hot_Wheels) (CC BY-SA). Photos load from the wiki.
 - **Logo:** `img/hot-wheels-logo.svg` from [Wikipedia](https://en.wikipedia.org/wiki/File:Hot_Wheels_logo-en.svg).
   `img/th.svg`, `img/sth.svg` and `icon.svg` use its flame. Hot Wheels is a trademark of Mattel; this is a personal fan list.
-- **My list:** `data/collection.json`. Per car: `owned` (found it) and `wish` (`true` = on my wishlist,
-  `false` = bonus TH/STH, only listed in case I come across one). Without `wish`, TH/STH count as bonus
-  and other cars as wishlist.
+- **My list:** `data/collection.json`, the 2026 cars I'm still looking for. Per car: `wish` (`true` = on
+  my wishlist, `false` = bonus TH/STH, only listed in case I come across one). Without `wish`, TH/STH
+  count as bonus and other cars as wishlist. **Got it!** moves a car off this list into
+  `data/owned.json`, with `list: "wish"` or `"bonus"` so the progress bar still counts it.
+  A toast offers Undo.
 
 ## Shop mode
 
 Tap **Shop** for a shelf view to hold next to the pegs: big photos of what I'm still looking for,
-with tabs for the wishlist and the TH/STH bonus cars, and a grid button for more cars at once.
+with tabs for the wishlist, the Super Treasure Hunts and the Treasure Hunts (each with a tip on how to spot one), and a grid button for more cars at once.
 "Check one number" looks up a single card. The screen stays on, and `sw.js` caches the app and the
 photos so it also works without signal.
 
 ## Collection
 
-The **Collection** tab holds everything I own, sorted by year: the owned cars from the 2026 wishlist
-plus `data/owned.json` for the rest. Add a car by year and number (or name); cars older than the
+The **Collection** tab holds everything I own (`data/owned.json`), sorted by year. Add a car by year and number (or name); cars older than the
 catalogs in `data/` (2020–2026) can be added by hand with name, year and series. Each year shows
 the cars by series or by number, and search looks through all years at once.
 
 ## Editing
 
 Anyone can view. To edit, tap the lock icon and paste a GitHub fine-grained token with
-**Contents: Read and write** on this repo only. The token stays in that browser. Every tick is saved
-as a commit to `data/collection.json`, so all devices stay in sync.
+**Contents: Read and write** on this repo only. The token stays in that browser. Every change is saved
+as a commit to `data/collection.json` or `data/owned.json`, so all devices stay in sync.
 
 ## Updating the catalog
 

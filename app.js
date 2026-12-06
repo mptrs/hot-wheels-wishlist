@@ -1,8 +1,8 @@
 // Hot Wheels Wishlist — static app for GitHub Pages.
 // Everyone can view. Only someone with a GitHub token that can write to the repo can edit;
 // edits are saved as commits, so every device sees the same lists:
-//   data/collection.json  the 2026 wishlist (and which of those I found)
-//   data/owned.json       the rest of my collection, any year
+//   data/collection.json  the 2026 wishlist: what I'm still looking for
+//   data/owned.json       my collection, any year (a wishlist car moves here once I find it)
 
 const REPO = { owner: 'mptrs', repo: 'hot-wheels-wishlist', branch: 'main', path: 'data/collection.json' };
 const YEAR = 2026;
@@ -14,24 +14,23 @@ const LS = { token: 'hw.token', cache: 'hw.collection', owned: 'hw.owned', shopC
 const $ = sel => document.querySelector(sel);
 const state = {
   catalog: [], byId: new Map(),
-  items: [],            // [{id, owned, wish}] wish=false: bonus TH/STH, only listed in case I find one
+  items: [],            // [{id, wish}] wish=false: bonus TH/STH, only listed in case I find one
   sha: null,            // sha of collection.json on GitHub
   token: localStorage.getItem(LS.token) || '',
   canEdit: false,
-  view: 'wish', status: null, query: '',
-  pending: [],          // edits not yet saved: {op:'set'|'add'|'remove'|'wish', id, owned, wish}
+  view: 'wish', query: '',
+  pending: [],          // edits not yet saved: {op:'add'|'remove'|'wish', id, wish}
   saving: false, saveTimer: null,
   shop: { open: false, tab: 'wish', compact: localStorage.getItem('hw.shopCompact') === '1' },
   // Collection: every catalog car by "year/id", loaded per year when needed.
   cars: new Map(), years: {},
   coll: { open: false, year: null, query: '', sort: localStorage.getItem('hw.collSort') || 'series', addYear: 2025 }
 };
-// My collection outside the wishlist: [{key, year, id, added}] or, for cars older than the catalogs,
+// My collection: [{key, year, id, added, list?}] (list: 'wish'|'bonus' when it came off the wishlist) or, for cars older than the catalogs,
 // [{key, year, name, series, manual: true, added}].
 const owned = { items: [], pending: [], sha: null, saving: false, timer: null };
 
 const CAR_SVG = '<svg width="42" height="20" viewBox="0 0 64 30" fill="none" aria-hidden="true"><path d="M4 22c0-4 2-6 6-7l8-6c2-2 5-3 8-3h10c3 0 6 1 8 3l6 6c5 0 9 2 10 6v2H4z" fill="#8A8880"></path><circle cx="16" cy="23" r="5" fill="#fff" stroke="#5F5E58" stroke-width="3"></circle><circle cx="48" cy="23" r="5" fill="#fff" stroke="#5F5E58" stroke-width="3"></circle></svg>';
-const CHECK_SVG = '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg>';
 
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 // Row badge: just the real mark (silver TH circle, gold "TH" for STH). Detail sheets add the name.
@@ -45,12 +44,22 @@ const photo = car => car?.image
   : CAR_SVG;
 window.__carSvg = CAR_SVG;
 
-function toast(msg) {
+// toast('Saved') or toast('Moved', { label: 'Undo', run: fn }) for a message with one action.
+function toast(msg, action) {
   const t = $('#toast');
   t.textContent = msg;
+  t.classList.toggle('has-action', !!action);
+  if (action) {
+    const b = document.createElement('button');
+    b.type = 'button';
+    b.textContent = action.label;
+    b.addEventListener('click', () => { hide(); action.run(); }, { once: true });
+    t.append(b);
+  }
   t.classList.add('show');
+  const hide = () => { clearTimeout(toast.timer); t.classList.remove('show'); };
   clearTimeout(toast.timer);
-  toast.timer = setTimeout(() => t.classList.remove('show'), 2600);
+  toast.timer = setTimeout(hide, action ? 5000 : 2600);
 }
 
 // ---------- GitHub ----------
@@ -101,14 +110,14 @@ async function checkAccess() {
 
 // TH and STH are bonus cars unless I put them on the wishlist on purpose.
 const defaultWish = id => !state.byId.get(id)?.type;
-const withWish = i => ({ ...i, wish: i.wish ?? defaultWish(i.id) });
+// `owned` is from before found cars moved to the collection; drop it.
+const withWish = ({ owned: _, ...i }) => ({ ...i, wish: i.wish ?? defaultWish(i.id) });
 
 function applyOps(items, ops) {
   let list = items.map(withWish);
   for (const o of ops) {
-    if (o.op === 'add' && !list.some(i => i.id === o.id)) list.push({ id: o.id, owned: false, wish: defaultWish(o.id) });
+    if (o.op === 'add' && !list.some(i => i.id === o.id)) list.push({ id: o.id, wish: o.wish ?? defaultWish(o.id) });
     if (o.op === 'remove') list = list.filter(i => i.id !== o.id);
-    if (o.op === 'set') list.forEach(i => { if (i.id === o.id) i.owned = o.owned; });
     if (o.op === 'wish') list.forEach(i => { if (i.id === o.id) i.wish = o.wish; });
   }
   return list;
@@ -159,7 +168,6 @@ async function save(attempt = 0) {
 function describeOp(o) {
   const car = state.byId.get(o.id);
   const label = car ? `#${car.num} ${car.name}` : o.id;
-  if (o.op === 'set') return `${o.owned ? 'got' : 'need'} ${label}`;
   if (o.op === 'wish') return `${o.wish ? 'wishlist' : 'bonus'} ${label}`;
   return `${o.op} ${label}`;
 }
@@ -176,29 +184,30 @@ function sthReminder(car) {
   const sth = state.catalog.find(c => c.type === 'STH' && c.num === car.num);
   if (!sth) return null;
   const item = state.items.find(i => i.id === sth.id);
-  return item && (item.wish || item.owned) ? null : sth;
+  return item?.wish || inCollection(carKey(YEAR, sth.id)) ? null : sth;
 }
 
 function visibleCars() {
   const q = state.query.trim().toLowerCase().replace(/^#/, '');
   const qNum = /^\d+$/.test(q) ? q.padStart(3, '0') : null;
   return state.items
-    .map(i => ({ ...state.byId.get(i.id), owned: i.owned, wish: i.wish }))
+    .map(i => ({ ...state.byId.get(i.id), wish: i.wish }))
     .filter(c => c.id)
     .filter(c => state.view === 'all' || (state.view === 'wish' ? c.wish : !c.wish))
-    .filter(c => !state.status || (state.status === 'need' ? !c.owned : c.owned))
     .filter(c => !q || (qNum ? c.num === qNum || c.num.startsWith(q) : `${c.num} ${c.name} ${c.series} ${c.id}`.toLowerCase().includes(q)))
     .sort((a, b) => a.num.localeCompare(b.num) || a.id.localeCompare(b.id));
 }
 
 function render() {
-  const all = state.items.filter(i => state.byId.has(i.id));
-  const wish = all.filter(i => i.wish);
-  const gotCount = wish.filter(i => i.owned).length;
+  // Progress: wishlist cars I found (now in the collection) against those plus what is still on the list.
+  const found = list => owned.items.filter(o => o.year === YEAR && o.list === list).length;
+  const toGo = state.items.filter(i => state.byId.has(i.id) && i.wish).length;
+  const gotCount = found('wish');
+  const total = gotCount + toGo;
   $('#ownedCount').textContent = gotCount;
-  $('#totalCount').textContent = wish.length;
-  $('#bar').style.width = wish.length ? `${Math.round(gotCount / wish.length * 100)}%` : '0';
-  const bonusFound = all.filter(i => !i.wish && i.owned).length;
+  $('#totalCount').textContent = total;
+  $('#bar').style.width = total ? `${Math.round(gotCount / total * 100)}%` : '0';
+  const bonusFound = found('bonus');
   $('#bonusCount').textContent = bonusFound ? `+${bonusFound} bonus` : '';
   $('#addBtn').hidden = !state.canEdit;
   $('#settingsBtn').classList.toggle('on', state.canEdit);
@@ -206,11 +215,7 @@ function render() {
   const cars = visibleCars();
   $('#empty').hidden = cars.length > 0;
   $('#list').innerHTML = cars.map(c => {
-    const label = `${c.owned ? 'Got' : 'Need'} #${c.num} ${c.name}`;
-    const check = state.canEdit
-      ? `<button type="button" class="check${c.owned ? ' on' : ''}" data-toggle="${esc(c.id)}" aria-pressed="${c.owned}" aria-label="${esc(label)}">${CHECK_SVG}</button>`
-      : `<span class="check${c.owned ? ' on' : ''}" role="img" aria-label="${esc(label)}">${CHECK_SVG}</span>`;
-    return `<li class="row${c.owned ? ' owned' : ''}">
+    return `<li class="row">
       <button type="button" class="row-main" data-open="${esc(c.id)}" aria-label="Details for #${esc(c.num)} ${esc(c.name)}">
         <span class="num">${esc(c.num)}</span>
         <span class="thumb">${photo(c)}</span>
@@ -218,7 +223,6 @@ function render() {
         ${c.type ? typeBadge(c.type) : ''}
         ${sthReminder(c) ? STH_HINT : ''}
       </button>
-      ${check}
     </li>`;
   }).join('');
 
@@ -303,8 +307,8 @@ function openDetail(id) {
   const car = state.byId.get(id);
   const item = state.items.find(i => i.id === id);
   if (!car) return;
-  // A car that is not on the list can still be owned via the collection.
-  const got = item ? item.owned : inCollection(carKey(YEAR, id));
+  // Found cars live in the collection: show them the way the collection does.
+  if (inCollection(carKey(YEAR, id))) return openCollDetail(carKey(YEAR, id));
   const wiki = car.wiki ? `https://hotwheels.fandom.com/wiki/${encodeURIComponent(car.wiki.replace(/ /g, '_'))}` : null;
   openSheet(`#${car.num}`, `
     <div class="detail-photo">${photo(car)}</div>
@@ -320,14 +324,13 @@ function openDetail(id) {
       ${sthReminder(car) ? `<dt>Look out</dt><dd class="sth-line">${STH_HINT}#${esc(car.num)} also comes as a Super Treasure Hunt</dd>` : ''}
       ${car.tags.length ? `<dt>Notes</dt><dd>${esc(car.tags.join(', '))}</dd>` : ''}
       <dt>List</dt><dd>${!item ? 'Not on your list' : item.wish ? 'Wishlist' : 'Bonus (in case I find it)'}</dd>
-      <dt>Status</dt><dd>${got ? 'Got it' : 'Still looking'}</dd>
     </dl>
     <div class="actions">
-      ${state.canEdit ? `<button type="button" class="btn" data-sheet-toggle="${esc(id)}">${got ? 'Mark as need' : 'Got it!'}</button>` : ''}
+      ${state.canEdit ? `<button type="button" class="btn" data-got="${esc(id)}">Got it!</button>` : ''}
       ${wiki ? `<a class="btn light" href="${esc(wiki)}" target="_blank" rel="noopener">Wiki page</a>` : ''}
     </div>
-    ${state.canEdit && item ? `<button type="button" class="btn light" data-wish="${esc(id)}">${item.wish ? 'Move to bonus' : 'Put on wishlist'}</button>` : ''}
-    ${state.canEdit && !item && !got ? `<button type="button" class="btn light" data-sheet-add="${esc(id)}">Add to my list</button>` : ''}
+    ${state.canEdit && item && car.type ? `<button type="button" class="btn light" data-wish="${esc(id)}">${item.wish ? 'Move to bonus' : 'Put on wishlist'}</button>` : ''}
+    ${state.canEdit && !item ? `<button type="button" class="btn light" data-sheet-add="${esc(id)}">Add to my list</button>` : ''}
     ${state.canEdit && item ? `<button type="button" class="btn danger" data-remove="${esc(id)}">Remove from list</button>` : ''}
   `);
 }
@@ -358,7 +361,8 @@ function renderAddResults(value) {
   }
   box.innerHTML = (hits.length > 1 ? `<p class="hint">${hits.length} versions with this number. Pick the one you want.</p>` : '') +
     hits.map(c => {
-      const onList = state.items.some(i => i.id === c.id);
+      const have = inCollection(carKey(YEAR, c.id));
+      const onList = have || state.items.some(i => i.id === c.id);
       return `<div class="variant">
         <span class="thumb">${photo(c)}</span>
         <span class="info">
@@ -366,7 +370,7 @@ function renderAddResults(value) {
           <span class="meta">${esc(c.series)} · ${esc(c.sn)}</span>
           ${c.type ? `<span>${typeBadge(c.type, true)}</span>` : ''}
         </span>
-        <button type="button" class="btn small" data-add="${esc(c.id)}" ${onList ? 'disabled' : ''}>${onList ? 'On list' : 'Add'}</button>
+        <button type="button" class="btn small" data-add="${esc(c.id)}" ${onList ? 'disabled' : ''}>${have ? 'Have it' : onList ? 'On list' : 'Add'}</button>
       </div>`;
     }).join('');
 }
@@ -424,9 +428,11 @@ async function openSettings() {
 
 // ---------- Shop mode ----------
 // A shelf view to hold next to the pegs: photos first, only what I'm still looking for.
+// Tabs: 'wish' (my wishlist), 'sth' and 'th' (bonus cars). A bonus car without a TH mark goes under TH.
 function shopCars(tab) {
   return state.items
-    .filter(i => state.byId.has(i.id) && !i.owned && (tab === 'wish' ? i.wish : !i.wish))
+    .filter(i => state.byId.has(i.id))
+    .filter(i => tab === 'wish' ? i.wish : !i.wish && (state.byId.get(i.id).type === 'STH') === (tab === 'sth'))
     .map(i => state.byId.get(i.id))
     .sort((a, b) => a.num.localeCompare(b.num) || a.id.localeCompare(b.id));
 }
@@ -442,17 +448,23 @@ function shopCard(car) {
   </button></li>`;
 }
 
+const SHOP_TIPS = {
+  sth: ['sth', 'Spectraflame paint, rubber tires and a gold flame logo on the card.'],
+  th: ['th', 'A silver flame logo in a circle behind the car.']
+};
 function renderShop() {
   if (!state.shop.open) return;
-  const wish = shopCars('wish'), chase = shopCars('chase');
-  $('#shopWishCount').textContent = wish.length;
-  $('#shopChaseCount').textContent = chase.length;
-  const cars = state.shop.tab === 'wish' ? wish : chase;
-  $('#shopGrid').innerHTML = cars.map(shopCard).join('');
-  $('#shopTip').hidden = state.shop.tab !== 'chase' || !cars.length;
+  const tabs = { wish: shopCars('wish'), sth: shopCars('sth'), th: shopCars('th') };
+  $('#shopWishCount').textContent = tabs.wish.length;
+  $('#shopSthCount').textContent = tabs.sth.length;
+  $('#shopThCount').textContent = tabs.th.length;
+  const cars = tabs[state.shop.tab] || tabs.wish;
+  const tip = cars.length && SHOP_TIPS[state.shop.tab];
+  $('#shopGrid').innerHTML = (tip ? `<p class="shop-tip ${tip[0]}"><img src="img/${tip[0]}.svg" alt="">${tip[1]}</p>` : '') +
+    `<ul class="shop-grid">${cars.map(shopCard).join('')}</ul>`;
   const empty = $('#shopEmpty');
   empty.hidden = cars.length > 0;
-  empty.textContent = state.shop.tab === 'wish' ? 'Nothing left on your wishlist. Nice hunting!' : 'No TH or STH left to look for.';
+  empty.textContent = { wish: 'Nothing left on your wishlist. Nice hunting!', sth: 'No Super Treasure Hunts left to look for.', th: 'No Treasure Hunts left to look for.' }[state.shop.tab];
   document.querySelectorAll('[data-shop-tab]').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.shopTab === state.shop.tab)));
   $('#shop').classList.toggle('compact', state.shop.compact);
   const dens = $('#shopDensity');
@@ -505,14 +517,14 @@ $('#shopDensity').addEventListener('click', () => {
 
 // Ask the service worker to keep the photos of everything I'm hunting, so the shop works without signal.
 function cacheShopPhotos() {
-  const urls = [...shopCars('wish'), ...shopCars('chase')].map(c => c.image).filter(Boolean);
+  const urls = ['wish', 'sth', 'th'].flatMap(shopCars).map(c => c.image).filter(Boolean);
   navigator.serviceWorker?.controller?.postMessage({ type: 'cache-photos', urls });
 }
 
 // ---------- Check one number ----------
 function verdictFor(car) {
   const item = state.items.find(i => i.id === car.id);
-  if (item?.owned) return { cls: 'got', label: 'You already have it' };
+  if (inCollection(carKey(YEAR, car.id))) return { cls: 'got', label: 'You already have it' };
   if (item?.wish) return { cls: 'wish', label: 'On your wishlist!' };
   if (car.type) return { cls: 'chase', label: `${typeLabel(car.type)}!` };
   return { cls: 'none', label: 'Not on your list' };
@@ -591,15 +603,8 @@ function loadCatalog(year) {
   return catalogLoads[year];
 }
 
-// Everything I own: wishlist cars I ticked off, plus the cars in owned.json.
-function collectionEntries() {
-  const map = new Map();
-  for (const i of state.items) {
-    if (i.owned && state.byId.has(i.id)) map.set(carKey(YEAR, i.id), { key: carKey(YEAR, i.id), year: YEAR, id: i.id, fromWishlist: true });
-  }
-  for (const o of owned.items) if (!map.has(o.key)) map.set(o.key, o);
-  return [...map.values()];
-}
+// Everything I own.
+const collectionEntries = () => owned.items;
 function carFor(entry) {
   if (entry.manual) return { name: entry.name, series: entry.series || '', sn: '', num: '', type: '', tags: [], image: null, year: entry.year };
   return state.cars.get(entry.key);
@@ -670,16 +675,22 @@ async function refreshOwned() {
   } catch (e) { /* offline: keep what we have */ }
 }
 
+// Found it: into the collection, and off the wishlist if it was on there.
+// Returns a function that puts everything back, for Undo.
 function addToCollection(year, id) {
-  const wishItem = year === YEAR && state.items.find(i => i.id === id);
-  if (wishItem) queue({ op: 'set', id, owned: true });
-  else queueOwned({ op: 'own', item: { key: carKey(year, id), year, id, added: today() } });
+  const key = carKey(year, id);
+  const item = year === YEAR && state.items.find(i => i.id === id);
+  queueOwned({ op: 'own', item: { key, year, id, added: today(), ...(item ? { list: item.wish ? 'wish' : 'bonus' } : {}) } });
+  if (item) queue({ op: 'remove', id });
+  return () => {
+    queueOwned({ op: 'unown', key });
+    if (item) queue({ op: 'add', id, wish: item.wish });
+  };
 }
 function removeFromCollection(entry) {
-  if (entry.fromWishlist) queue({ op: 'set', id: entry.id, owned: false });
-  else queueOwned({ op: 'unown', key: entry.key });
+  queueOwned({ op: 'unown', key: entry.key });
 }
-const inCollection = key => collectionEntries().some(e => e.key === key);
+const inCollection = key => owned.items.some(e => e.key === key);
 
 // ---------- Collection: views ----------
 function setCollOpen(open, year) {
@@ -818,7 +829,8 @@ function openCollDetail(key) {
       ${car.series ? `<dt>Series</dt><dd>${esc(car.series)}${car.sn ? ' · ' + esc(car.sn) : ''}</dd>` : ''}
       ${car.num ? `<dt>Collection #</dt><dd>${esc(car.num)}</dd>` : ''}
       ${entry.id ? `<dt>Toy #</dt><dd>${esc(entry.id)}</dd>` : ''}
-      ${entry.fromWishlist ? '<dt>From</dt><dd>Your wishlist</dd>' : entry.added ? `<dt>Added</dt><dd>${esc(entry.added)}</dd>` : ''}
+      ${entry.list ? `<dt>From</dt><dd>${entry.list === 'wish' ? 'Your wishlist' : 'Your bonus list'}</dd>` : ''}
+      ${entry.added ? `<dt>Added</dt><dd>${esc(entry.added)}</dd>` : ''}
     </dl>
     ${wiki ? `<div class="actions"><a class="btn light" href="${esc(wiki)}" target="_blank" rel="noopener">Wiki page</a></div>` : ''}
     ${state.canEdit ? `<button type="button" class="btn danger" data-coll-remove="${esc(key)}">Remove from collection</button>` : ''}
@@ -916,7 +928,7 @@ $('#collBack').addEventListener('click', e => { e.preventDefault(); goBack('#col
 
 // ---------- Events ----------
 document.addEventListener('click', async e => {
-  const t = e.target.closest('[data-toggle],[data-open],[data-add],[data-remove],[data-sheet-toggle],[data-sheet-add],[data-wish],[data-status],[data-view],[data-shop-tab],[data-nav],[data-coll],[data-coll-year],[data-coll-sort],[data-coll-add],[data-coll-add-year],[data-coll-remove]');
+  const t = e.target.closest('[data-open],[data-add],[data-remove],[data-got],[data-sheet-add],[data-wish],[data-view],[data-shop-tab],[data-nav],[data-coll],[data-coll-year],[data-coll-sort],[data-coll-add],[data-coll-add-year],[data-coll-remove]');
   if (!t) return;
   const d = t.dataset;
   if (d.nav !== undefined) {
@@ -943,22 +955,13 @@ document.addEventListener('click', async e => {
     const entry = collectionEntries().find(x => x.key === d.collRemove);
     const car = entry && carFor(entry);
     if (!car) return;
-    const yes = await ask({ title: 'Remove from collection?', text: `${car.name} (${entry.year})${entry.fromWishlist ? ' goes back to “still looking” on your wishlist.' : ''}`, ok: 'Remove', danger: true });
+    const yes = await ask({ title: 'Remove from collection?', text: `${car.name} (${entry.year})`, ok: 'Remove', danger: true });
     if (yes) { removeFromCollection(entry); closeDialog(sheet); }
-  } else if (d.toggle && state.canEdit) {
-    const item = state.items.find(i => i.id === d.toggle);
-    queue({ op: 'set', id: d.toggle, owned: !item.owned });
-  } else if (d.sheetToggle && state.canEdit) {
-    const id = d.sheetToggle;
-    const item = state.items.find(i => i.id === id);
-    if (item) queue({ op: 'set', id, owned: !item.owned });
-    else {
-      const key = carKey(YEAR, id);
-      const entry = collectionEntries().find(x => x.key === key);
-      if (entry) removeFromCollection(entry);
-      else addToCollection(YEAR, id);
-    }
-    openDetail(id);
+  } else if (d.got && state.canEdit) {
+    const car = state.byId.get(d.got);
+    const undo = addToCollection(YEAR, d.got);
+    closeDialog(sheet);
+    toast(`#${car.num} ${car.name} is in your collection`, { label: 'Undo', run: undo });
   } else if (d.sheetAdd && state.canEdit) {
     queue({ op: 'add', id: d.sheetAdd });
     const car = state.byId.get(d.sheetAdd);
@@ -989,10 +992,6 @@ document.addEventListener('click', async e => {
   } else if (d.view) {
     state.view = d.view;
     document.querySelectorAll('[data-view]').forEach(b => b.setAttribute('aria-pressed', String(b === t)));
-    render();
-  } else if (d.status) {
-    state.status = state.status === d.status ? null : d.status;
-    document.querySelectorAll('[data-status]').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.status === state.status)));
     render();
   }
 });
@@ -1028,7 +1027,7 @@ async function start() {
   const cached = JSON.parse(localStorage.getItem(LS.cache) || 'null');
   if (cached) {
     state.items = cached.items.map(withWish);
-    state.pending = cached.pending || [];
+    state.pending = (cached.pending || []).filter(o => o.op !== 'set'); // 'set' was the old got/need tick
   } else {
     const local = await fetch('data/collection.json', { cache: 'no-store' }).then(r => r.json()).catch(() => ({ items: [] }));
     state.items = local.items.map(withWish);

@@ -54,10 +54,6 @@
           <button type="button" class="chip" data-view="bonus" aria-pressed="false" title="TH and STH, in case I find one">Bonus</button>
           <button type="button" class="chip" data-view="all" aria-pressed="false">All</button>
         </div>
-        <div class="chip-group" role="group" aria-label="Status">
-          <button type="button" class="chip" data-status="need" aria-pressed="false">Need</button>
-          <button type="button" class="chip" data-status="got" aria-pressed="false">Got</button>
-        </div>
       </div>
     </div>
   </div>
@@ -84,11 +80,11 @@
     </div>
     <div class="shop-tabs" role="group" aria-label="Show">
       <button type="button" data-shop-tab="wish" aria-pressed="true">Wishlist · <span id="shopWishCount">0</span></button>
-      <button type="button" data-shop-tab="chase" aria-pressed="false">TH / STH · <span id="shopChaseCount">0</span></button>
+      <button type="button" data-shop-tab="sth" aria-pressed="false" aria-label="Super Treasure Hunts"><img src="img/sth.svg" alt=""><span id="shopSthCount">0</span></button>
+      <button type="button" data-shop-tab="th" aria-pressed="false" aria-label="Treasure Hunts"><img src="img/th.svg" alt=""><span id="shopThCount">0</span></button>
     </div>
     <div class="shop-scroll">
-      <p class="shop-tip" id="shopTip" hidden><img src="img/th.svg" alt="">Look for the flame logo behind the car. STH: Spectraflame paint and rubber tires.</p>
-      <ul class="shop-grid" id="shopGrid"></ul>
+      <div id="shopGrid"></div>
       <p class="empty" id="shopEmpty" hidden></p>
       <button type="button" class="shop-check" id="shopCheck">
         <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="M20 20l-3.5-3.5"></path></svg>
