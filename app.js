@@ -877,14 +877,23 @@ function renderCollAddForm() {
     return;
   }
   const year = Number(state.coll.addYear);
+  const byName = state.coll.addByName;
   box.innerHTML = `
     <div class="field">
-      <label for="collAddInput">Number or name</label>
-      <div class="big-num"><span>#</span><input id="collAddInput" autocomplete="off" placeholder="87 or Supra"></div>
+      <label for="collAddInput">${byName ? 'Name or series' : 'Collection number'}</label>
+      <div class="big-num">${byName
+        ? '<input id="collAddInput" autocomplete="off" placeholder="Supra">'
+        : '<span>#</span><input id="collAddInput" inputmode="numeric" pattern="[0-9]*" maxlength="3" autocomplete="off" placeholder="87">'}</div>
+      <button type="button" class="btn light small" id="collAddMode">${byName ? 'Search by number' : 'Search by name'}</button>
     </div>
     <div id="collAddResults" class="check-result"><p class="hint">Loading ${year}…</p></div>`;
   const input = $('#collAddInput');
   input.addEventListener('input', () => renderCollAddResults(input.value));
+  $('#collAddMode').addEventListener('click', () => {
+    state.coll.addByName = !byName;
+    renderCollAddForm();
+    $('#collAddInput').focus(); // within the tap, so mobile opens the keyboard
+  });
   loadCatalog(year).then(() => { if (Number(state.coll.addYear) === year) renderCollAddResults(input.value); });
   setTimeout(() => input.focus(), 350);
 }
@@ -896,7 +905,7 @@ function renderCollAddResults(value) {
   const cars = state.years[year];
   if (!cars) return;
   const q = value.trim().toLowerCase().replace(/^#/, '');
-  if (!q) { box.innerHTML = `<p class="hint">Type the number from the front of the card, or part of the name.</p>`; return; }
+  if (!q) { box.innerHTML = `<p class="hint">${state.coll.addByName ? 'Type part of the name or series.' : 'Type the number from the front of the card.'}</p>`; return; }
   const hits = /^\d+$/.test(q)
     ? cars.filter(c => c.num === q.padStart(3, '0'))
     : q.length < 2 ? [] : cars.filter(c => `${c.name} ${c.series}`.toLowerCase().includes(q)).slice(0, 30);

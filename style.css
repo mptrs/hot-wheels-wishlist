@@ -132,6 +132,7 @@ main { max-width: 1100px; margin: 0 auto; padding: 0 0 calc(96px + env(safe-area
 .big-num span { font-family: var(--race); font-style: italic; font-weight: 800; font-size: 50px; color: var(--orange); }
 .big-num input { flex: 1; min-width: 0; border: 0; outline: none; background: transparent; font-family: var(--race); font-style: italic; font-weight: 800; font-size: 56px; color: var(--ink); }
 .big-num input::placeholder { color: #474B5A; }
+#collAddMode { margin-bottom: 8px; }
 .big-num small { font-family: var(--race); font-style: italic; font-weight: 700; font-size: 22px; color: var(--muted); }
 .hint { font-size: 13px; color: var(--muted); margin: 0; }
 .variant { display: flex; gap: 12px; align-items: center; background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 10px; }
