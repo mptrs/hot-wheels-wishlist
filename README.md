@@ -22,19 +22,22 @@ photos so it also works without signal.
 ## Collection
 
 The **Collection** tab holds everything I own (`data/owned.json`), sorted by year. Add a car by year and number (or name); cars older than the
-catalogs in `data/` (2020–2026) can be added by hand with name, year and series. Each year shows
+catalogs in `data/` (2020–2027) can be added by hand with name, year and series. Each year shows
 the cars by series or by number, and search looks through all years at once.
 
 ## Editing
 
 Anyone can view. To edit, tap the lock icon and paste a GitHub fine-grained token with
 **Contents: Read and write** on this repo only. The token stays in that browser. Every change is saved
-as a commit to `data/collection.json` or `data/owned.json`, so all devices stay in sync.
+as a commit to `data/collection.json` or `data/owned.json`, so all devices stay in sync. Without signal,
+changes wait on the device and are saved once GitHub can be reached.
 
 ## Updating the catalog
 
-Runs every Monday, or by hand: **Actions › Update catalog › Run workflow**. Locally:
+Runs every Monday for 2025–2027, or by hand: **Actions › Update catalog › Run workflow**. Locally:
 
 ```
-node scripts/update-catalog.mjs 2026
+node scripts/update-catalog.mjs 2027 2026
 ```
+
+Cars without a toy number yet are skipped, and a list that suddenly looks broken is not saved.

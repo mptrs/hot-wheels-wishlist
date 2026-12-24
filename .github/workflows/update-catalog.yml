@@ -5,27 +5,48 @@ on:
     inputs:
       year:
         description: Year(s) to fetch from the Hot Wheels Wiki, space separated
-        default: '2026 2025'
+        default: '2027 2026 2025'
   schedule:
     - cron: '0 6 * * 1'   # every Monday morning
 
 permissions:
   contents: write
 
+concurrency:
+  group: update-catalog
+
 jobs:
   update:
     runs-on: ubuntu-latest
+    timeout-minutes: 10
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
         with:
-          node-version: 22
-      - run: for y in ${{ github.event.inputs.year || '2026 2025' }}; do node scripts/update-catalog.mjs "$y"; done
+          node-version: 26
+      - name: Fetch the lists
+        id: fetch
+        continue-on-error: true   # still commit the years that did work
+        env:
+          YEARS: ${{ github.event.inputs.year || '2027 2026 2025' }}
+        run: |
+          read -ra years <<< "$YEARS"
+          node scripts/update-catalog.mjs "${years[@]}"
       - name: Commit if changed
         run: |
-          if git diff --quiet -- data/; then echo "No changes"; exit 0; fi
+          git add data/catalog-*.json
+          if git diff --cached --quiet; then echo "No changes"; exit 0; fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/
           git commit -m "Update catalog from Hot Wheels Wiki"
-          git push
+          # The app commits to main too, so another commit can land in between.
+          for i in 1 2 3; do
+            git pull --rebase origin main && git push && exit 0
+            sleep 5
+          done
+          exit 1
+      - name: Report years that failed
+        if: steps.fetch.outcome == 'failure'
+        run: |
+          echo "::error::Not every year could be updated, see the fetch step"
+          exit 1

@@ -1,7 +1,7 @@
 {
  "year": 2025,
  "source": "https://hotwheels.fandom.com/wiki/List_of_2025_Hot_Wheels",
- "fetchedAt": "2026-12-21T13:58:06.881Z",
+ "fetchedAt": "2026-12-24T13:34:01.173Z",
  "cars": [
   {
    "id": "HYW18",
@@ -1007,7 +1007,7 @@
    "type": "",
    "tags": [],
    "wiki": "'55 Chevy (2006)",
-   "image": "https://static.wikia.nocookie.net/hotwheels/images/b/bb/HYW96.jpg/revision/latest/scale-to-width-down/320?cb=20250819123325"
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/3/3f/HYW96-LOOSE.webp/revision/latest/scale-to-width-down/320?cb=20261221162040"
   },
   {
    "id": "HYY15",
@@ -1354,7 +1354,7 @@
    "image": "https://static.wikia.nocookie.net/hotwheels/images/6/6f/Hi-Roller_II_STH_2025.jpg/revision/latest/scale-to-width-down/320?cb=20241012135408"
   },
   {
-   "id": "JJB80<!-- toy number as shown on back of card, do not change -->",
+   "id": "JJB80",
    "num": "062",
    "name": "Datsun 240Z",
    "series": "HW Art Cars",

@@ -1,7 +1,7 @@
 {
  "year": 2021,
  "source": "https://hotwheels.fandom.com/wiki/List_of_2021_Hot_Wheels",
- "fetchedAt": "2026-12-05T16:53:45.304Z",
+ "fetchedAt": "2026-12-24T13:34:01.202Z",
  "cars": [
   {
    "id": "GRX19",
@@ -540,7 +540,7 @@
    "type": "",
    "tags": [],
    "wiki": "2020 Jaguar F-Type",
-   "image": null
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/7/7f/2021NM04_%28Large%29.JPG/revision/latest/scale-to-width-down/320?cb=20201121103024"
   },
   {
    "id": "GTB71",
@@ -848,7 +848,7 @@
    "type": "",
    "tags": [],
    "wiki": "Kool Kombi",
-   "image": null
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/4/47/2021_Hot_Wheels_Kool_Kombi_%282%29.jpg/revision/latest/scale-to-width-down/320?cb=20210107101358"
   },
   {
    "id": "GTD52",
@@ -870,7 +870,7 @@
    "type": "",
    "tags": [],
    "wiki": "Party Wagon",
-   "image": null
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/f/f7/PVDW_Party_Wagon_2021.jpg/revision/latest/scale-to-width-down/320?cb=20201210123906"
   },
   {
    "id": "GRY01",
@@ -936,7 +936,7 @@
    "type": "",
    "tags": [],
    "wiki": "Volvo 850 Estate",
-   "image": null
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/0/0c/GTC62_-_Volvo_850_Estate-1.jpg/revision/latest/scale-to-width-down/320?cb=20210429165845"
   },
   {
    "id": "GRY33",
@@ -947,7 +947,7 @@
    "type": "",
    "tags": [],
    "wiki": "'80 El Camino",
-   "image": null
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/c/c7/80ElCamino.2021ArtCars.Red1.jpg/revision/latest/scale-to-width-down/320?cb=20201219184550"
   },
   {
    "id": "GTB96",
@@ -980,7 +980,7 @@
    "type": "",
    "tags": [],
    "wiki": "'89 Porsche 944 Turbo",
-   "image": null
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/5/56/944.2021HWTurbo.UrbanOutlaw1.jpg/revision/latest/scale-to-width-down/320?cb=20201219182642"
   },
   {
    "id": "GTC38",
@@ -991,7 +991,7 @@
    "type": "",
    "tags": [],
    "wiki": "'89 Porsche 944 Turbo",
-   "image": null
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/9/95/GTC38-LOOSE.webp/revision/latest/scale-to-width-down/320?cb=20261222200855"
   },
   {
    "id": "GRY69",
@@ -1079,7 +1079,7 @@
    "type": "",
    "tags": [],
    "wiki": "Lancia Delta Integrale",
-   "image": null
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/4/4d/2021NM07_%28Large%29.JPG/revision/latest/scale-to-width-down/320?cb=20201226091433"
   },
   {
    "id": "GTB59",
@@ -1090,7 +1090,7 @@
    "type": "",
    "tags": [],
    "wiki": "Lancia Delta Integrale",
-   "image": null
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/e/ef/GTB59_Lancia_Delta_Integrale.jpg/revision/latest/scale-to-width-down/320?cb=20210521040012"
   },
   {
    "id": "GTD45",
@@ -1101,7 +1101,7 @@
    "type": "",
    "tags": [],
    "wiki": "Lancia Delta Integrale",
-   "image": null
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/f/f6/Lancia_Delta_Integrale_GTD45.jpg/revision/latest/scale-to-width-down/320?cb=20210929150336"
   },
   {
    "id": "GRX76",
@@ -1365,7 +1365,7 @@
    "type": "",
    "tags": [],
    "wiki": "Honda Civic Si (2001)",
-   "image": null
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/d/d7/GRY27-01.JPG/revision/latest/scale-to-width-down/320?cb=20201218052131"
   },
   {
    "id": "GTC63",
@@ -1376,7 +1376,7 @@
    "type": "",
    "tags": [],
    "wiki": "Honda Civic Si (2001)",
-   "image": null
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/9/9f/HW_HONDA_CIVIC_SI_Multipack_exclusive_BLACK.jpg/revision/latest/scale-to-width-down/320?cb=20210330213202"
   },
   {
    "id": "GRY29",
@@ -1453,7 +1453,7 @@
    "type": "",
    "tags": [],
    "wiki": "2016 Ford GT Race",
-   "image": null
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/3/36/GRY40-01.JPG/revision/latest/scale-to-width-down/320?cb=20201218025554"
   },
   {
    "id": "GTB52",
@@ -1464,7 +1464,7 @@
    "type": "",
    "tags": [],
    "wiki": "2016 Ford GT Race",
-   "image": null
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/8/88/GTB52_2016_Ford_GT_Race.jpg/revision/latest/scale-to-width-down/320?cb=20210517005555"
   },
   {
    "id": "GRY42",
@@ -1695,7 +1695,7 @@
    "type": "",
    "tags": [],
    "wiki": "Ford GT-40",
-   "image": null
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/1/18/GT40-2021ML1_%28Large%29.JPG/revision/latest/scale-to-width-down/320?cb=20210605102442"
   },
   {
    "id": "GTD17",
@@ -2157,7 +2157,7 @@
    "type": "",
    "tags": [],
    "wiki": "Astana Hotto",
-   "image": null
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/2/2e/2021AstanaHottoBlkML.jpg/revision/latest/scale-to-width-down/320?cb=20210221232733"
   },
   {
    "id": "GTB28",
@@ -2685,7 +2685,7 @@
    "type": "",
    "tags": [],
    "wiki": "'98 Subaru Impreza 22B STi-Version",
-   "image": null
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/8/89/22b.png/revision/latest/scale-to-width-down/320?cb=20210129163417"
   },
   {
    "id": "GTC74",
@@ -2696,7 +2696,7 @@
    "type": "",
    "tags": [],
    "wiki": "'98 Subaru Impreza 22B STi-Version",
-   "image": null
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/5/5d/GTC74_%2798_Subaru_Impreza_22B-STi_Version_Loose.jpg/revision/latest/scale-to-width-down/320?cb=20210728032800"
   },
   {
    "id": "GTB05",
@@ -2707,7 +2707,7 @@
    "type": "",
    "tags": [],
    "wiki": "'98 Honda Prelude",
-   "image": null
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/2/2c/98_Honda_Prelude_2021.jpg/revision/latest/scale-to-width-down/320?cb=20210107175646"
   },
   {
    "id": "GTD34",
@@ -2718,7 +2718,7 @@
    "type": "",
    "tags": [],
    "wiki": "'98 Honda Prelude",
-   "image": null
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/9/93/DollarGeneralHondaPreludeLoose.jpg/revision/latest/scale-to-width-down/320?cb=20240618175326"
   },
   {
    "id": "GTC08",
@@ -2762,7 +2762,7 @@
    "type": "",
    "tags": [],
    "wiki": "Custom '18 Ford Mustang GT",
-   "image": null
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/0/01/GTB25-01.JPG/revision/latest/scale-to-width-down/320?cb=20210625070415"
   },
   {
    "id": "GTC45",
@@ -2773,7 +2773,7 @@
    "type": "",
    "tags": [],
    "wiki": "Custom '18 Ford Mustang GT",
-   "image": null
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/7/78/GTC45-01.JPG/revision/latest/scale-to-width-down/320?cb=20210716091512"
   },
   {
    "id": "GTD46",
@@ -2806,7 +2806,7 @@
    "type": "",
    "tags": [],
    "wiki": "Forward Force",
-   "image": null
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/f/f7/GTC47_Forward_Force_Loose.jpg/revision/latest/scale-to-width-down/320?cb=20210728033303"
   },
   {
    "id": "GTB35",
@@ -2817,7 +2817,7 @@
    "type": "",
    "tags": [],
    "wiki": "'15 Mazda MX-5 Miata",
-   "image": null
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/f/f7/Mx5.jpeg/revision/latest/scale-to-width-down/320?cb=20210129163821"
   },
   {
    "id": "GTC67",
@@ -2905,7 +2905,7 @@
    "type": "",
    "tags": [],
    "wiki": "2018 Bentley Continental GT3",
-   "image": null
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/f/ff/21_bently.jpg/revision/latest/scale-to-width-down/320?cb=20210317024912"
   },
   {
    "id": "GTC29",
@@ -2916,7 +2916,7 @@
    "type": "",
    "tags": [],
    "wiki": "2018 Bentley Continental GT3",
-   "image": null
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/c/c6/GTC29_2018_Bentley_Continental_GT3_Loose.jpg/revision/latest/scale-to-width-down/320?cb=20210606225806"
   },
   {
    "id": "GRY03",
@@ -2982,7 +2982,7 @@
    "type": "",
    "tags": [],
    "wiki": "Mazda RX-3",
-   "image": null
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/e/eb/Mazda_rx3_whity.jpg/revision/latest/scale-to-width-down/320?cb=20210328014959"
   },
   {
    "id": "GTD00",
@@ -3081,7 +3081,7 @@
    "type": "",
    "tags": [],
    "wiki": "Minecart",
-   "image": null
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/6/64/2021_mine_cart.JPG/revision/latest/scale-to-width-down/320?cb=20210427022053"
   },
   {
    "id": "GRY02",
@@ -3466,7 +3466,7 @@
    "type": "",
    "tags": [],
    "wiki": "Datsun Bluebird 510",
-   "image": null
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/7/73/%2771Datsun510.jpg/revision/latest/scale-to-width-down/320?cb=20210927123108"
   },
   {
    "id": "GTD04",
@@ -3477,7 +3477,7 @@
    "type": "STH",
    "tags": [],
    "wiki": "Datsun Bluebird 510",
-   "image": null
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/6/68/2021Datsun510STH.jpg/revision/latest/scale-to-width-down/320?cb=20210927122837"
   },
   {
    "id": "GTB36",
@@ -3800,7 +3800,7 @@
   },
   {
    "id": "HCY48",
-   "num": "178<!-- Incorrectly numbered as 160 -->",
+   "num": "178",
    "name": "'20 Toyota GR Supra (3rd Color)",
    "series": "HW Speed Graphics",
    "sn": "5/10",
@@ -4126,7 +4126,7 @@
    "type": "",
    "tags": [],
    "wiki": "Disney Steamboat",
-   "image": null
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/9/9a/GRX18_Disney_Steamboat_Loose.jpg/revision/latest/scale-to-width-down/320?cb=20210629030113"
   },
   {
    "id": "GRY20",
@@ -4342,7 +4342,7 @@
    "num": "207",
    "name": "'68 Mercury Cougar",
    "series": "HW Flames",
-   "sn": "2/5<br>",
+   "sn": "2/5",
    "type": "",
    "tags": [],
    "wiki": "'68 Mercury Cougar (2014)",
@@ -4379,7 +4379,7 @@
    "type": "",
    "tags": [],
    "wiki": "'71 Plymouth Road Runner",
-   "image": null
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/6/64/GTB42-01.JPG/revision/latest/scale-to-width-down/320?cb=20210625071858"
   },
   {
    "id": "GRX47",
@@ -4401,7 +4401,7 @@
    "type": "",
    "tags": [],
    "wiki": "2019 Audi R8 Spyder",
-   "image": null
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/e/e5/GRY87-01.jpg/revision/latest/scale-to-width-down/320?cb=20210626142005"
   },
   {
    "id": "GTD01",
@@ -4489,7 +4489,7 @@
    "type": "",
    "tags": [],
    "wiki": "'87 Buick Regal GNX",
-   "image": null
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/0/04/GTB43-01.JPG/revision/latest/scale-to-width-down/320?cb=20210716075703"
   },
   {
    "id": "GTD44",
@@ -4500,7 +4500,7 @@
    "type": "",
    "tags": [],
    "wiki": "'87 Buick Regal GNX",
-   "image": null
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/5/50/87_Buick_Regal_GNX_GTD44.jpg/revision/latest/scale-to-width-down/320?cb=20210929151244"
   },
   {
    "id": "GTB44",
@@ -4654,7 +4654,7 @@
    "type": "",
    "tags": [],
    "wiki": "FusionBusta",
-   "image": null
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/2/20/FusionBusta.jpg/revision/latest/scale-to-width-down/320?cb=20210925141457"
   },
   {
    "id": "GTB41",
@@ -4665,7 +4665,7 @@
    "type": "",
    "tags": [],
    "wiki": "'67 Oldsmobile 442",
-   "image": null
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/f/f6/67_Oldsmobile_442_Gulf.jpg/revision/latest/scale-to-width-down/320?cb=20210929145142"
   },
   {
    "id": "GRY24",
@@ -4698,7 +4698,7 @@
    "type": "",
    "tags": [],
    "wiki": "Sand Burner",
-   "image": null
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/e/e4/SandBurner.jpg/revision/latest/scale-to-width-down/320?cb=20211205092225"
   },
   {
    "id": "GRY89",
@@ -4808,7 +4808,7 @@
    "type": "",
    "tags": [],
    "wiki": "Aston Martin V12 Speedster",
-   "image": null
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/7/72/AstonMartinV12Speedster.jpg/revision/latest/scale-to-width-down/320?cb=20211005082837"
   },
   {
    "id": "HCY47",
@@ -4819,7 +4819,7 @@
    "type": "",
    "tags": [],
    "wiki": "Aston Martin V12 Speedster",
-   "image": null
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/d/d1/GamestopSpeedster.jpg/revision/latest/scale-to-width-down/320?cb=20211209102240"
   },
   {
    "id": "GRY90",
@@ -4830,7 +4830,7 @@
    "type": "",
    "tags": [],
    "wiki": "Pagani Huayra",
-   "image": null
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/3/3e/GRY90-01.JPG/revision/latest/scale-to-width-down/320?cb=20211203034215"
   },
   {
    "id": "GRX34",

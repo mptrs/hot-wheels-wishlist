@@ -6,29 +6,41 @@
 
 const REPO = { owner: 'mptrs', repo: 'hot-wheels-wishlist', branch: 'main', path: 'data/collection.json' };
 const YEAR = 2026;
-const CATALOG_YEARS = [2026, 2025, 2024, 2023, 2022, 2021, 2020]; // data/catalog-<year>.json
+const CATALOG_YEARS = [2027, 2026, 2025, 2024, 2023, 2022, 2021, 2020]; // data/catalog-<year>.json
 const OWNED_PATH = 'data/owned.json';
 const API = `https://api.github.com/repos/${REPO.owner}/${REPO.repo}`;
 const LS = { token: 'hw.token', cache: 'hw.collection', owned: 'hw.owned', shopCompact: 'hw.shopCompact', collSort: 'hw.collSort' };
+
+// Storage can be full, blocked or damaged; the app must keep working without it.
+const store = {
+  get(key) { try { return localStorage.getItem(key); } catch (e) { return null; } },
+  set(key, value) { try { localStorage.setItem(key, value); return true; } catch (e) { return false; } },
+  remove(key) { try { localStorage.removeItem(key); } catch (e) { /* nothing to remove */ } },
+  list(key) {
+    try {
+      const v = JSON.parse(this.get(key));
+      return Array.isArray(v?.items) ? { items: v.items, pending: Array.isArray(v.pending) ? v.pending : [] } : null;
+    } catch (e) { return null; }
+  }
+};
 
 const $ = sel => document.querySelector(sel);
 const state = {
   catalog: [], byId: new Map(),
   items: [],            // [{id, wish}] wish=false: bonus TH/STH, only listed in case I find one
-  sha: null,            // sha of collection.json on GitHub
-  token: localStorage.getItem(LS.token) || '',
+  token: store.get(LS.token) || '',
   canEdit: false,
   view: 'wish', query: '',
   pending: [],          // edits not yet saved: {op:'add'|'remove'|'wish', id, wish}
-  saving: false, saveTimer: null,
-  shop: { open: false, tab: 'wish', compact: localStorage.getItem('hw.shopCompact') === '1' },
+  saving: false, timer: null, rev: 0, fails: 0,
+  shop: { open: false, tab: 'wish', compact: store.get(LS.shopCompact) === '1' },
   // Collection: every catalog car by "year/id", loaded per year when needed.
   cars: new Map(), years: {},
-  coll: { open: false, year: null, query: '', sort: localStorage.getItem('hw.collSort') || 'series', addYear: 2025 }
+  coll: { open: false, year: null, query: '', sort: store.get(LS.collSort) || 'series', addYear: 2025 }
 };
 // My collection: [{key, year, id, added, list?}] (list: 'wish'|'bonus' when it came off the wishlist) or, for cars older than the catalogs,
 // [{key, year, name, series, manual: true, added}].
-const owned = { items: [], pending: [], sha: null, saving: false, timer: null };
+const owned = { items: [], pending: [], saving: false, timer: null, rev: 0, fails: 0 };
 
 const CAR_SVG = '<svg width="42" height="20" viewBox="0 0 64 30" fill="none" aria-hidden="true"><path d="M4 22c0-4 2-6 6-7l8-6c2-2 5-3 8-3h10c3 0 6 1 8 3l6 6c5 0 9 2 10 6v2H4z" fill="#8A8880"></path><circle cx="16" cy="23" r="5" fill="#fff" stroke="#5F5E58" stroke-width="3"></circle><circle cx="48" cy="23" r="5" fill="#fff" stroke="#5F5E58" stroke-width="3"></circle></svg>';
 
@@ -40,9 +52,15 @@ const typeBadge = (t, withName = false) => withName
 const STH_HINT = '<span class="sth-hint" title="Also comes as a Super Treasure Hunt"><img src="img/sth.svg" alt="Also comes as a Super Treasure Hunt"></span>';
 const typeLabel = t => t === 'STH' ? 'Super Treasure Hunt' : t === 'TH' ? 'Treasure Hunt' : '';
 const photo = car => car?.image
-  ? `<img src="${esc(car.image)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.replaceWith(document.createRange().createContextualFragment(window.__carSvg))">`
+  ? `<img src="${esc(car.image)}" alt="" loading="lazy" referrerpolicy="no-referrer" data-photo>`
   : CAR_SVG;
-window.__carSvg = CAR_SVG;
+// A photo that doesn't load becomes a drawing. (error events don't bubble, so catch them on the way down.)
+document.addEventListener('error', e => {
+  const img = e.target;
+  if (!(img instanceof HTMLImageElement) || !img.hasAttribute('data-photo')) return;
+  if (navigator.onLine) navigator.serviceWorker?.controller?.postMessage({ type: 'forget-photos', urls: [img.src] });
+  img.outerHTML = CAR_SVG;
+}, true);
 
 // toast('Saved') or toast('Moved', { label: 'Undo', run: fn }) for a message with one action.
 function toast(msg, action) {
@@ -64,8 +82,10 @@ function toast(msg, action) {
 
 // ---------- GitHub ----------
 function ghHeaders(extra = {}) {
-  const h = { Accept: 'application/vnd.github+json', 'X-GitHub-Api-Version': '2022-11-28', ...extra };
+  const h = { Accept: 'application/vnd.github+json', 'X-GitHub-Api-Version': '2026-03-10' };
   if (state.token) h.Authorization = `Bearer ${state.token}`;
+  Object.assign(h, extra);
+  if (!h.Authorization) delete h.Authorization;
   return h;
 }
 const b64decode = b64 => new TextDecoder().decode(Uint8Array.from(atob(b64.replace(/\n/g, '')), c => c.charCodeAt(0)));
@@ -76,35 +96,48 @@ const b64encode = str => {
   return btoa(bin);
 };
 
+const ghFetch = (url, opts = {}) => fetch(url, { cache: 'no-store', signal: AbortSignal.timeout(15000), ...opts });
+
 async function fetchRemoteFile(path) {
-  const res = await fetch(`${API}/contents/${path}?ref=${REPO.branch}&t=${Date.now()}`, { headers: ghHeaders(), cache: 'no-store' });
+  const url = `${API}/contents/${path}?ref=${REPO.branch}&t=${Date.now()}`;
+  let res = await ghFetch(url, { headers: ghHeaders() });
+  // An expired token must not stop reading: the lists are public.
+  if (res.status === 401 && state.token) res = await ghFetch(url, { headers: ghHeaders({ Authorization: undefined }) });
   if (res.status === 404) return { data: { version: 1, items: [] }, sha: null };
-  if (!res.ok) throw new Error(`GitHub ${res.status}`);
+  if (!res.ok) throw httpError(res);
   const file = await res.json();
-  return { data: JSON.parse(b64decode(file.content)), sha: file.sha };
+  const data = JSON.parse(b64decode(file.content));
+  // Never build on (and then overwrite) a file that isn't what we expect.
+  if (!Array.isArray(data?.items)) throw new Error(`${path} has no items`);
+  return { data, sha: file.sha };
 }
-const fetchRemoteCollection = () => fetchRemoteFile(REPO.path);
+const httpError = res => Object.assign(new Error(`GitHub ${res.status}`), { status: res.status });
 
 function putFile(path, data, sha, message) {
   const body = JSON.stringify({ ...data, version: 1 }, null, 1) + '\n';
-  return fetch(`${API}/contents/${path}`, {
+  return ghFetch(`${API}/contents/${path}`, {
     method: 'PUT',
     headers: ghHeaders({ 'Content-Type': 'application/json' }),
     body: JSON.stringify({ message, content: b64encode(body), branch: REPO.branch, ...(sha ? { sha } : {}) })
   });
 }
 
+// Sets canEdit. When GitHub gives no clear answer, a token that worked before (only those are stored)
+// keeps its rights, so "Got it!" also works in a shop without signal; it is saved later.
 async function checkAccess() {
-  if (!state.token) { state.canEdit = false; return { ok: false, reason: 'No token' }; }
+  const token = state.token;
+  if (!token) { state.canEdit = false; return { ok: false, reason: 'No token' }; }
+  const unsure = reason => { state.canEdit = token === store.get(LS.token); return { ok: false, unsure: true, reason }; };
   try {
-    const res = await fetch(API, { headers: ghHeaders(), cache: 'no-store' });
-    if (res.status === 401) return { ok: false, reason: 'This token is not valid (expired or mistyped).' };
-    if (!res.ok) return { ok: false, reason: `GitHub answered ${res.status}. Does the token have access to ${REPO.owner}/${REPO.repo}?` };
+    const res = await ghFetch(API, { headers: ghHeaders() });
+    if (state.token !== token) return { ok: false, unsure: true, reason: 'Token changed' };
+    if (res.status === 401) { state.canEdit = false; return { ok: false, expired: true, reason: 'This token is not valid (expired or mistyped).' }; }
+    if (!res.ok) return unsure(`GitHub answered ${res.status}. Does the token have access to ${REPO.owner}/${REPO.repo}?`);
     const repo = await res.json();
     state.canEdit = !!repo.permissions?.push;
     return state.canEdit ? { ok: true } : { ok: false, reason: 'The token can read but not write. Give it "Contents: Read and write" on this repo.' };
   } catch (e) {
-    return { ok: false, reason: 'Could not reach GitHub. Check your connection.' };
+    return unsure('Could not reach GitHub. Check your connection.');
   }
 }
 
@@ -123,46 +156,106 @@ function applyOps(items, ops) {
   return list;
 }
 
-function queue(op) {
-  state.pending.push(op);
-  state.items = applyOps(state.items, [op]);
-  cacheLocal();
+// ---------- Saving ----------
+// Both lists save the same way: edits wait in `pending` and are replayed on the latest version on GitHub.
+const wishSync = {
+  s: state, path: REPO.path, name: 'Wishlist',
+  apply: (items, ops) => applyOps(items, ops), describe: o => describeOp(o), cache: () => cacheLocal()
+};
+const ownedSync = {
+  s: owned, path: OWNED_PATH, name: 'Collection',
+  apply: (items, ops) => applyOwnedOps(items, ops), describe: o => describeOwnedOp(o), cache: () => cacheOwned()
+};
+
+function enqueue(list, op) {
+  const { s } = list;
+  s.pending.push(op);
+  s.items = list.apply(s.items, [op]);
+  list.cache();
   render();
-  clearTimeout(state.saveTimer);
-  state.saveTimer = setTimeout(save, 900);
+  saveSoon(list, 900);
+}
+const queue = op => enqueue(wishSync, op);
+
+function saveSoon(list, delay) {
+  clearTimeout(list.s.timer);
+  list.s.timer = setTimeout(() => save(list), delay);
 }
 
-async function save(attempt = 0) {
-  state.saveTimer = null;
-  if (state.saving || !state.pending.length) return;
-  state.saving = true;
-  const ops = state.pending.slice();
+// One commit at a time: two at once on the same branch make GitHub refuse one of them.
+let commits = Promise.resolve();
+function save(list) {
+  const { s } = list;
+  clearTimeout(s.timer);
+  s.timer = null;
+  if (s.saving || !s.pending.length || !state.canEdit) return;
+  s.saving = true;
+  commits = commits.then(() => saveNow(list));
+}
+
+async function saveNow(list) {
+  const { s } = list;
+  const ops = s.pending.slice();
+  let delay = 900;
   try {
-    // Always build on the latest version, so edits from another device are kept.
-    const remote = await fetchRemoteCollection();
-    const items = applyOps(remote.data.items || [], ops);
-    const summary = ops.length === 1 ? describeOp(ops[0]) : `${ops.length} changes`;
-    const res = await putFile(REPO.path, { ...remote.data, items }, remote.sha, `Wishlist: ${summary}`);
-    if (res.status === 409 || res.status === 422) {
-      state.saving = false;
-      if (attempt < 3) return save(attempt + 1);
-      throw new Error('conflict');
-    }
-    if (!res.ok) throw new Error(`GitHub ${res.status}`);
-    const out = await res.json();
-    state.sha = out.content.sha;
-    state.pending = state.pending.slice(ops.length);
-    state.items = applyOps(items, state.pending);
-    cacheLocal();
-    render();
+    const items = await commitOps(list, ops);
+    s.pending = s.pending.slice(ops.length);
+    s.items = list.apply(items, s.pending);
+    s.rev++;
+    s.fails = 0;
+    list.cache();
   } catch (e) {
-    toast('Not saved yet. Will retry.');
-    clearTimeout(state.saveTimer);
-    state.saveTimer = setTimeout(save, 8000);
+    s.fails++;
+    delay = Math.min(8000 * 2 ** (s.fails - 1), 300000);
+    if (e.status === 401) {
+      state.canEdit = false;
+      toast('Your GitHub token has expired. Sign in again to save your changes.');
+    } else if (s.fails === 1) toast('Not saved yet. Will retry.');
   } finally {
-    state.saving = false;
-    if (state.pending.length && !state.saveTimer) state.saveTimer = setTimeout(save, 900);
+    s.saving = false;
+    if (s.pending.length && !s.timer && state.canEdit) saveSoon(list, delay);
+    render();
   }
+}
+
+// Always build on the latest version, so edits from another device are kept.
+async function commitOps(list, ops) {
+  for (let attempt = 0; ; attempt++) {
+    const remote = await fetchRemoteFile(list.path);
+    const items = list.apply(remote.data.items, ops);
+    // Added and undone again: nothing to commit.
+    if (JSON.stringify(items) === JSON.stringify(list.apply(remote.data.items, []))) return items;
+    const summary = ops.length === 1 ? list.describe(ops[0]) : `${ops.length} changes`;
+    const res = await putFile(list.path, { ...remote.data, items }, remote.sha, `${list.name}: ${summary}`);
+    if (res.ok) return items;
+    if (![409, 422].includes(res.status) || attempt >= 3) throw httpError(res);
+    await new Promise(r => setTimeout(r, 400 * (attempt + 1)));
+  }
+}
+
+async function refresh(list) {
+  const { s } = list;
+  const rev = s.rev;
+  try {
+    const remote = await fetchRemoteFile(list.path);
+    // Skip an answer from before our own save, and don't empty the list when the file can't be found.
+    if (s.saving || s.rev !== rev || !remote.sha) return;
+    s.items = list.apply(remote.data.items, s.pending);
+    list.cache();
+  } catch (e) { /* offline or rate-limited: keep what we have */ }
+}
+
+// Get the latest lists and send what is still waiting: at the start, back online, or back in the app.
+let syncing = null;
+function syncAll() {
+  syncing ??= (async () => {
+    const [access] = await Promise.all([checkAccess(), refresh(wishSync), refresh(ownedSync)]);
+    render();
+    if (access.expired) toast('Your GitHub token has expired. Sign in again to edit.');
+    save(wishSync);
+    save(ownedSync);
+  })().finally(() => { syncing = null; });
+  return syncing;
 }
 
 function describeOp(o) {
@@ -173,7 +266,7 @@ function describeOp(o) {
 }
 
 function cacheLocal() {
-  localStorage.setItem(LS.cache, JSON.stringify({ items: state.items, pending: state.pending }));
+  store.set(LS.cache, JSON.stringify({ items: state.items, pending: state.pending }));
 }
 
 // ---------- Rendering ----------
@@ -230,8 +323,10 @@ function render() {
   renderColl();
 
   const notice = $('#notice');
-  if ((state.pending.length || owned.pending.length) && state.canEdit) { notice.hidden = false; notice.textContent = 'Saving…'; }
-  else notice.hidden = true;
+  const waiting = state.pending.length + owned.pending.length;
+  notice.hidden = !waiting;
+  notice.textContent = !waiting ? '' : !state.canEdit ? 'Some changes are not saved yet. Sign in to save them.'
+    : !navigator.onLine || state.fails || owned.fails ? 'Changes are kept on this device until GitHub can be reached.' : 'Saving…';
 }
 
 // ---------- Sheets ----------
@@ -242,8 +337,10 @@ function closeDialog(d) {
   if (reduceMotion.matches) { d.close(); return; }
   d.classList.add('closing');
   let done = false;
-  const finish = () => { if (done) return; done = true; d.classList.remove('closing'); d.style.transform = ''; d.close(); };
-  d.addEventListener('animationend', e => { if (e.target === d) finish(); }, { once: true });
+  const settle = () => { done = true; d.classList.remove('closing'); d.style.transform = ''; };
+  const finish = () => { if (done) return; settle(); d.close(); };
+  d.keepOpen = settle; // reopened while sliding away
+  d.addEventListener('animationend', finish, { once: true });
   setTimeout(finish, 320); // in case the animation never runs (background tab)
 }
 function setupDialog(d) {
@@ -274,6 +371,7 @@ setupDialog(sheet);
 function openSheet(title, html) {
   $('#sheetTitle').textContent = title;
   $('#sheetBody').innerHTML = html;
+  if (sheet.classList.contains('closing')) sheet.keepOpen();
   if (!sheet.open) sheet.showModal();
 }
 $('#sheetClose').addEventListener('click', () => closeDialog(sheet));
@@ -389,7 +487,7 @@ async function openSettings() {
          </ol>`}
     <div class="field">
       <label for="tokenInput">GitHub token</label>
-      <input id="tokenInput" class="text-input" type="password" autocomplete="off" spellcheck="false" placeholder="github_pat_…" value="${esc(state.token)}">
+      <input id="tokenInput" class="text-input" type="password" autocomplete="off" spellcheck="false" placeholder="${state.token ? 'Saved. Paste a new one to replace it' : 'github_pat_…'}">
       <p class="hint">Saved only in this browser. Never shared.</p>
     </div>
     <div id="tokenStatus"></div>
@@ -400,24 +498,30 @@ async function openSettings() {
     <p class="hint">Catalog updated ${esc(state.catalogDate || '')}. To refresh it, run the “Update catalog” action on GitHub.</p>
   `);
   $('#tokenSave').addEventListener('click', async () => {
-    state.token = $('#tokenInput').value.trim();
+    const before = state.token;
+    const typed = $('#tokenInput').value.trim();
     const status = $('#tokenStatus');
-    status.innerHTML = `<div class="status-line">Checking…</div>`;
+    if (typed && !/^[\w-]+$/.test(typed)) {
+      status.innerHTML = '<div class="status-line err">That does not look like a GitHub token.</div>';
+      return;
+    }
+    if (typed) state.token = typed;
+    status.innerHTML = '<div class="status-line">Checking…</div>';
     const r = await checkAccess();
     if (r.ok) {
-      localStorage.setItem(LS.token, state.token);
-      status.innerHTML = `<div class="status-line ok">Signed in. You can edit now.</div>`;
-      await refreshRemote();
-      render();
-      setTimeout(() => closeDialog(sheet), 700);
+      const kept = store.set(LS.token, state.token);
+      status.innerHTML = `<div class="status-line ok">Signed in. You can edit now.${kept ? '' : ' This browser blocks storage, so only until you close the app.'}</div>`;
+      await syncAll();
+      setTimeout(() => { if (status.isConnected) closeDialog(sheet); }, 700);
     } else {
-      state.canEdit = false;
       status.innerHTML = `<div class="status-line err">${esc(r.reason)}</div>`;
+      // A wrong new token doesn't sign out the one that works.
+      if (state.token !== before) { state.token = before; await checkAccess(); }
       render();
     }
   });
   $('#tokenClear')?.addEventListener('click', () => {
-    localStorage.removeItem(LS.token);
+    store.remove(LS.token);
     state.token = '';
     state.canEdit = false;
     render();
@@ -511,7 +615,7 @@ window.addEventListener('offline', renderShopStatus);
 $('#shopClose').addEventListener('click', e => { e.preventDefault(); goBack(); });
 $('#shopDensity').addEventListener('click', () => {
   state.shop.compact = !state.shop.compact;
-  localStorage.setItem(LS.shopCompact, state.shop.compact ? '1' : '0');
+  store.set(LS.shopCompact, state.shop.compact ? '1' : '0');
   renderShop();
 });
 
@@ -576,7 +680,7 @@ function route() {
   const h = location.hash;
   const m = h.match(/^#collection(?:\/(\w+))?$/);
   setShopOpen(h === '#shop');
-  setCollOpen(!!m, m?.[1] || null);
+  setCollOpen(!!m, [...CATALOG_YEARS.map(String), 'older'].includes(m?.[1]) ? m[1] : null);
   const active = h === '#shop' ? '#shop' : m ? '#collection' : '';
   document.querySelectorAll('[data-nav]').forEach(a => {
     if (a.dataset.nav === active) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current');
@@ -587,19 +691,25 @@ window.addEventListener('hashchange', route);
 
 // ---------- Collection: data ----------
 const carKey = (year, id) => `${year}/${id}`;
-const today = () => new Date().toISOString().slice(0, 10);
+const today = () => new Date().toLocaleDateString('sv-SE'); // local date as 2026-12-31
 
 function addCatalog(year, cars) {
   state.years[year] = cars.map(c => ({ ...c, year }));
   for (const c of state.years[year]) state.cars.set(carKey(year, c.id), c);
 }
+async function fetchJSON(path, opts) {
+  const res = await fetch(path, opts);
+  if (!res.ok) throw new Error(`${res.status} for ${path}`);
+  return res.json();
+}
 const catalogLoads = {};
+const catalogFailed = new Set(); // not loaded (offline); tried again when back online
 function loadCatalog(year) {
   if (state.years[year]) return Promise.resolve(state.years[year]);
   if (!CATALOG_YEARS.includes(Number(year))) return Promise.resolve([]);
-  catalogLoads[year] ??= fetch(`data/catalog-${year}.json`).then(r => r.json())
-    .then(d => { addCatalog(Number(year), d.cars); return state.years[year]; })
-    .catch(() => { delete catalogLoads[year]; return []; });
+  catalogLoads[year] ??= fetchJSON(`data/catalog-${year}.json`)
+    .then(d => { addCatalog(Number(year), d.cars); catalogFailed.delete(Number(year)); return state.years[year]; })
+    .catch(() => { delete catalogLoads[year]; catalogFailed.add(Number(year)); return []; });
   return catalogLoads[year];
 }
 
@@ -607,7 +717,8 @@ function loadCatalog(year) {
 const collectionEntries = () => owned.items;
 function carFor(entry) {
   if (entry.manual) return { name: entry.name, series: entry.series || '', sn: '', num: '', type: '', tags: [], image: null, year: entry.year };
-  return state.cars.get(entry.key);
+  // Not in the catalog (not loaded, or gone from the wiki): still mine, so still show it.
+  return state.cars.get(entry.key) || { name: `Toy ${entry.id}`, series: '', sn: '', num: '', type: '', tags: [], image: null, year: entry.year };
 }
 const collYearGroup = e => (CATALOG_YEARS.includes(e.year) ? String(e.year) : 'older');
 
@@ -620,61 +731,15 @@ function applyOwnedOps(items, ops) {
   return list;
 }
 function cacheOwned() {
-  localStorage.setItem(LS.owned, JSON.stringify({ items: owned.items, pending: owned.pending }));
+  store.set(LS.owned, JSON.stringify({ items: owned.items, pending: owned.pending }));
 }
-function queueOwned(op) {
-  owned.pending.push(op);
-  owned.items = applyOwnedOps(owned.items, [op]);
-  cacheOwned();
-  render();
-  clearTimeout(owned.timer);
-  owned.timer = setTimeout(saveOwned, 900);
-}
+const queueOwned = op => enqueue(ownedSync, op);
 function describeOwnedOp(o) {
   const e = o.item || owned.items.find(i => i.key === o.key) || { key: o.key };
   const car = e.manual ? e : state.cars.get(e.key);
   const label = car ? `${car.num ? '#' + car.num + ' ' : ''}${car.name} (${e.year ?? car.year})` : o.key;
   return `${o.op === 'own' ? 'add' : 'remove'} ${label}`;
 }
-async function saveOwned(attempt = 0) {
-  owned.timer = null;
-  if (owned.saving || !owned.pending.length) return;
-  owned.saving = true;
-  const ops = owned.pending.slice();
-  try {
-    const remote = await fetchRemoteFile(OWNED_PATH);
-    const items = applyOwnedOps(remote.data.items || [], ops);
-    const summary = ops.length === 1 ? describeOwnedOp(ops[0]) : `${ops.length} changes`;
-    const res = await putFile(OWNED_PATH, { ...remote.data, items }, remote.sha, `Collection: ${summary}`);
-    if (res.status === 409 || res.status === 422) {
-      owned.saving = false;
-      if (attempt < 3) return saveOwned(attempt + 1);
-      throw new Error('conflict');
-    }
-    if (!res.ok) throw new Error(`GitHub ${res.status}`);
-    owned.sha = (await res.json()).content.sha;
-    owned.pending = owned.pending.slice(ops.length);
-    owned.items = applyOwnedOps(items, owned.pending);
-    cacheOwned();
-    render();
-  } catch (e) {
-    toast('Not saved yet. Will retry.');
-    clearTimeout(owned.timer);
-    owned.timer = setTimeout(saveOwned, 8000);
-  } finally {
-    owned.saving = false;
-    if (owned.pending.length && !owned.timer) owned.timer = setTimeout(saveOwned, 900);
-  }
-}
-async function refreshOwned() {
-  try {
-    const remote = await fetchRemoteFile(OWNED_PATH);
-    owned.sha = remote.sha;
-    owned.items = applyOwnedOps(remote.data.items || [], owned.pending);
-    cacheOwned();
-  } catch (e) { /* offline: keep what we have */ }
-}
-
 // Found it: into the collection, and off the wishlist if it was on there.
 // Returns a function that puts everything back, for Undo.
 function addToCollection(year, id) {
@@ -708,7 +773,7 @@ function setCollOpen(open, year) {
 function collRow(entry) {
   const car = carFor(entry);
   if (!car) return '';
-  const meta = entry.manual ? [entry.series, entry.year].filter(Boolean).join(' · ') : `${car.series} · ${car.sn}`;
+  const meta = entry.manual ? [entry.series, entry.year].filter(Boolean).join(' · ') : [car.series, car.sn].filter(Boolean).join(' · ');
   return `<li class="row">
     <button type="button" class="row-main" data-coll="${esc(entry.key)}" aria-label="Details for ${esc(car.name)}">
       ${car.num ? `<span class="num">${esc(car.num)}</span>` : `<span class="num muted-num">${esc(String(entry.year).slice(-2))}</span>`}
@@ -732,7 +797,7 @@ function renderColl() {
   const entries = collectionEntries();
   // Make sure every year I own cars from is loaded before drawing.
   const missing = [...new Set(entries.filter(e => !e.manual && !state.cars.has(e.key)).map(e => e.year))]
-    .filter(y => !state.years[y] && CATALOG_YEARS.includes(y));
+    .filter(y => !state.years[y] && !catalogFailed.has(y) && CATALOG_YEARS.includes(y));
   if (missing.length) {
     $('#collBody').innerHTML = '<p class="empty">Loading your collection…</p>';
     Promise.all(missing.map(loadCatalog)).then(renderColl);
@@ -868,7 +933,7 @@ function renderCollAddForm() {
     $('#manualForm').addEventListener('submit', e => {
       e.preventDefault();
       const name = $('#mName').value.trim(), year = Number($('#mYear').value), series = $('#mSeries').value.trim();
-      if (!name || !(year >= 1968 && year <= YEAR)) return;
+      if (!name || !(year >= 1968 && year <= CATALOG_YEARS[0])) { toast(!name ? 'Fill in a name.' : `The year must be between 1968 and ${CATALOG_YEARS[0]}.`); return; }
       queueOwned({ op: 'own', item: { key: `m-${Date.now().toString(36)}`, year, name, series, manual: true, added: today() } });
       toast(`${name} (${year}) added`);
       e.target.reset();
@@ -903,10 +968,10 @@ function renderCollAddResults(value) {
   if (!box) return;
   const year = Number(state.coll.addYear);
   const cars = state.years[year];
-  if (!cars) return;
+  if (!cars) { if (catalogFailed.has(year)) box.innerHTML = `<div class="status-line err">Could not load ${year}. Check your connection and pick the year again.</div>`; return; }
   const q = value.trim().toLowerCase().replace(/^#/, '');
   if (!q) { box.innerHTML = `<p class="hint">${state.coll.addByName ? 'Type part of the name or series.' : 'Type the number from the front of the card.'}</p>`; return; }
-  const hits = /^\d+$/.test(q)
+  const hits = !state.coll.addByName && /^\d+$/.test(q)
     ? cars.filter(c => c.num === q.padStart(3, '0'))
     : q.length < 2 ? [] : cars.filter(c => `${c.name} ${c.series}`.toLowerCase().includes(q)).slice(0, 30);
   if (!hits.length) { box.innerHTML = `<div class="status-line">No ${year} car matches “${esc(value.trim())}”.</div>`; return; }
@@ -949,7 +1014,7 @@ document.addEventListener('click', async e => {
     navigate(`#collection/${d.collYear}`);
   } else if (d.collSort) {
     state.coll.sort = d.collSort;
-    localStorage.setItem(LS.collSort, d.collSort);
+    store.set(LS.collSort, d.collSort);
     renderColl();
   } else if (d.collAddYear) {
     state.coll.addYear = d.collAddYear === 'older' ? 'older' : Number(d.collAddYear);
@@ -960,7 +1025,7 @@ document.addEventListener('click', async e => {
     const car = state.cars.get(d.collAdd);
     toast(`#${car.num} ${car.name} added`);
     renderCollAddResults($('#collAddInput')?.value || '');
-  } else if (d.collRemove) {
+  } else if (d.collRemove && state.canEdit) {
     const entry = collectionEntries().find(x => x.key === d.collRemove);
     const car = entry && carFor(entry);
     if (!car) return;
@@ -978,16 +1043,17 @@ document.addEventListener('click', async e => {
     openDetail(d.sheetAdd);
   } else if (d.wish && state.canEdit) {
     const item = state.items.find(i => i.id === d.wish);
+    if (!item) return;
     queue({ op: 'wish', id: d.wish, wish: !item.wish });
     openDetail(d.wish);
   } else if (d.open) {
     openDetail(d.open);
-  } else if (d.add) {
+  } else if (d.add && state.canEdit) {
     queue({ op: 'add', id: d.add });
     const car = state.byId.get(d.add);
     toast(`#${car.num} ${car.name} added${car.type ? " as bonus" : ""}`);
     renderAddResults($('#addNum').value);
-  } else if (d.remove) {
+  } else if (d.remove && state.canEdit) {
     const car = state.byId.get(d.remove);
     const yes = await ask({ title: `Remove #${car.num}?`, text: `${car.name} will be taken off your list.`, ok: 'Remove', danger: true });
     if (yes) {
@@ -1008,53 +1074,39 @@ $('#search').addEventListener('input', e => { state.query = e.target.value; rend
 $('#addBtn').addEventListener('click', openAdd);
 $('#settingsBtn').addEventListener('click', openSettings);
 document.addEventListener('visibilitychange', () => { if (!document.hidden) keepAwake(); });
-document.addEventListener('visibilitychange', () => {
-  if (document.hidden) return;
-  Promise.all([state.pending.length ? null : refreshRemote(), owned.pending.length ? null : refreshOwned()]).then(render);
-});
+let lastSync = 0;
+function backAgain() {
+  if (document.hidden || !started || Date.now() - lastSync < 15000) return; // GitHub allows visitors 60 requests an hour
+  lastSync = Date.now();
+  syncAll();
+}
+document.addEventListener('visibilitychange', backAgain);
+window.addEventListener('online', () => { catalogFailed.clear(); state.fails = owned.fails = 0; lastSync = 0; backAgain(); });
+window.addEventListener('offline', render);
 
 // ---------- Start ----------
-async function refreshRemote() {
-  try {
-    const remote = await fetchRemoteCollection();
-    state.sha = remote.sha;
-    state.items = applyOps(remote.data.items || [], state.pending);
-    cacheLocal();
-  } catch (e) {
-    // Offline or rate-limited: keep what we have.
-  }
-}
-
+let started = false;
 async function start() {
-  const catalog = await fetch(`data/catalog-${YEAR}.json`).then(r => r.json());
+  const catalog = await fetchJSON(`data/catalog-${YEAR}.json`);
   addCatalog(YEAR, catalog.cars);
   state.catalog = catalog.cars;
   state.byId = new Map(catalog.cars.map(c => [c.id, c]));
   state.catalogDate = new Date(catalog.fetchedAt).toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric' });
   $('#catalogDate').textContent = `Updated ${state.catalogDate}.`;
 
-  const cached = JSON.parse(localStorage.getItem(LS.cache) || 'null');
-  if (cached) {
-    state.items = cached.items.map(withWish);
-    state.pending = (cached.pending || []).filter(o => o.op !== 'set'); // 'set' was the old got/need tick
-  } else {
-    const local = await fetch('data/collection.json', { cache: 'no-store' }).then(r => r.json()).catch(() => ({ items: [] }));
-    state.items = local.items.map(withWish);
-  }
-  const cachedOwned = JSON.parse(localStorage.getItem(LS.owned) || 'null');
-  if (cachedOwned) {
-    owned.items = cachedOwned.items;
-    owned.pending = cachedOwned.pending || [];
-  } else {
-    owned.items = (await fetch(OWNED_PATH, { cache: 'no-store' }).then(r => r.json()).catch(() => ({ items: [] }))).items || [];
-  }
+  const load = async (key, path) => store.list(key)
+    || { items: (await fetchJSON(path, { cache: 'no-store' }).catch(() => null))?.items || [], pending: [] };
+  const [wish, own] = await Promise.all([load(LS.cache, REPO.path), load(LS.owned, OWNED_PATH)]);
+  state.items = wish.items.map(withWish);
+  state.pending = wish.pending.filter(o => o.op !== 'set'); // 'set' was the old got/need tick
+  owned.items = own.items;
+  owned.pending = own.pending;
   route();
   render();
 
-  await Promise.all([refreshRemote(), refreshOwned(), checkAccess()]);
-  render();
-  if (state.pending.length && state.canEdit) save();
-  if (owned.pending.length && state.canEdit) saveOwned();
+  started = true;
+  lastSync = Date.now();
+  await syncAll();
   // Load the years I own cars from, so the shop check can spot a casting I already have.
   [...new Set(owned.items.filter(o => !o.manual).map(o => o.year))].forEach(y => loadCatalog(y));
 }
@@ -1064,4 +1116,8 @@ if ('serviceWorker' in navigator) {
   navigator.serviceWorker.addEventListener('controllerchange', () => { renderShopStatus(); if (state.shop.open) cacheShopPhotos(); });
 }
 
-start();
+start().catch(() => {
+  const notice = $('#notice');
+  notice.hidden = false;
+  notice.textContent = 'Could not load the car list. Check your connection and open the app again.';
+});

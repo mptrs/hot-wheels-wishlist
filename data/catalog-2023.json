@@ -1,7 +1,7 @@
 {
  "year": 2023,
  "source": "https://hotwheels.fandom.com/wiki/List_of_2023_Hot_Wheels",
- "fetchedAt": "2026-12-05T16:53:38.696Z",
+ "fetchedAt": "2026-12-24T13:34:01.145Z",
  "cars": [
   {
    "id": "HKG27",
@@ -1849,7 +1849,7 @@
    "type": "",
    "tags": [],
    "wiki": "Lolux",
-   "image": null
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/f/f8/HKK01-LOOSE.jpg/revision/latest/scale-to-width-down/320?cb=20230604161102"
   },
   {
    "id": "HKH29",
@@ -2311,7 +2311,7 @@
    "type": "",
    "tags": [],
    "wiki": "DMC DeLorean",
-   "image": null
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/d/d4/RedEdDeLorean.jpg/revision/latest/scale-to-width-down/320?cb=20231111113942"
   },
   {
    "id": "HKG93",

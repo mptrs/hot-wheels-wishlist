@@ -1,7 +1,7 @@
 {
  "year": 2020,
  "source": "https://hotwheels.fandom.com/wiki/List_of_2020_Hot_Wheels",
- "fetchedAt": "2026-12-05T16:53:47.416Z",
+ "fetchedAt": "2026-12-24T13:34:01.786Z",
  "cars": [
   {
    "id": "GHB45",
@@ -56,7 +56,7 @@
    "type": "",
    "tags": [],
    "wiki": "Land Rover Series III Pickup",
-   "image": null
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/8/80/Series_3_Pickup_Green_20.jpg/revision/latest/scale-to-width-down/320?cb=20191101083422"
   },
   {
    "id": "GHG43",
@@ -78,7 +78,7 @@
    "type": "",
    "tags": [],
    "wiki": "Land Rover Series III Pickup",
-   "image": null
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/9/9e/2020_Hot_Wheels_Land_Rover_Pickup_3rd_colour.jpg/revision/latest/scale-to-width-down/320?cb=20200301093834"
   },
   {
    "id": "GHB95",
@@ -111,7 +111,7 @@
    "type": "",
    "tags": [],
    "wiki": "Tooligan",
-   "image": null
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/9/91/2020_Red_Edition_Tooligan.png/revision/latest/scale-to-width-down/320?cb=20201003110944"
   },
   {
    "id": "GHB97",
@@ -133,7 +133,7 @@
    "type": "",
    "tags": [],
    "wiki": "Gotta Go",
-   "image": null
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/a/a6/2020_Hot_Wheels_Red_Edition_GOTTA_GO.png/revision/latest/scale-to-width-down/320?cb=20200315202740"
   },
   {
    "id": "GHD70",
@@ -144,7 +144,7 @@
    "type": "TH",
    "tags": [],
    "wiki": "Bubble Matic",
-   "image": null
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/e/ed/2020_Hot_Wheels_Bubble_Matic_left.jpg/revision/latest/scale-to-width-down/320?cb=20191027213842"
   },
   {
    "id": "GHB83",
@@ -155,7 +155,7 @@
    "type": "",
    "tags": [],
    "wiki": "Road Bandit",
-   "image": null
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/5/5d/2020NM01_%28Large%29.JPG/revision/latest/scale-to-width-down/320?cb=20190921091317"
   },
   {
    "id": "GHD91",
@@ -210,7 +210,7 @@
    "type": "",
    "tags": [],
    "wiki": "Batmobile (2019)",
-   "image": null
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/1/17/2020_Gold_Batmobile_mc.jpg/revision/latest/scale-to-width-down/320?cb=20200702005009"
   },
   {
    "id": "GHF68",
@@ -232,7 +232,7 @@
    "type": "",
    "tags": [],
    "wiki": "Honda Monkey Z50",
-   "image": null
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/8/80/Honda_Monkey_Red_20.jpg/revision/latest/scale-to-width-down/320?cb=20191101083624"
   },
   {
    "id": "GHF51",
@@ -254,7 +254,7 @@
    "type": "",
    "tags": [],
    "wiki": "'85 Honda City Turbo II",
-   "image": null
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/c/cb/Honda_City_Turbo-2.jpg/revision/latest/scale-to-width-down/320?cb=20190923054939"
   },
   {
    "id": "GHG37",
@@ -265,7 +265,7 @@
    "type": "",
    "tags": [],
    "wiki": "'85 Honda City Turbo II",
-   "image": null
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/3/30/2020ZamacHondaCity.jpg/revision/latest/scale-to-width-down/320?cb=20200210080639"
   },
   {
    "id": "GHF22",
@@ -276,7 +276,7 @@
    "type": "",
    "tags": [],
    "wiki": "'85 Honda City Turbo II",
-   "image": null
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/9/90/GHF22-01.jpg/revision/latest/scale-to-width-down/320?cb=20200328110936"
   },
   {
    "id": "GHC67",
@@ -386,7 +386,7 @@
    "type": "",
    "tags": [],
    "wiki": "Carbonator",
-   "image": null
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/6/61/65C4F3AD-FC15-42B5-A2EF-F6187F7F65BC.jpeg/revision/latest/scale-to-width-down/320?cb=20200305235119"
   },
   {
    "id": "GHC07",
@@ -408,7 +408,7 @@
    "type": "",
    "tags": [],
    "wiki": "Chill Mill",
-   "image": null
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/9/95/2DCBFBA7-BED1-49D1-B8FA-7C46C107D4D0.jpeg/revision/latest/scale-to-width-down/320?cb=20200305232937"
   },
   {
    "id": "GHC22",
@@ -551,7 +551,7 @@
    "type": "",
    "tags": [],
    "wiki": "Pixel Shaker",
-   "image": null
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/d/db/2020NM03_%28Large%29.JPG/revision/latest/scale-to-width-down/320?cb=20191013064307"
   },
   {
    "id": "GHF10",
@@ -584,7 +584,7 @@
    "type": "",
    "tags": [],
    "wiki": "Indy 500 Oval",
-   "image": null
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/1/12/2020_Hot_Wheels_Red_Edition_Indy_500.png/revision/latest/scale-to-width-down/320?cb=20200304115540"
   },
   {
    "id": "GHF83",
@@ -606,7 +606,7 @@
    "type": "",
    "tags": [],
    "wiki": "HW Warp Speeder",
-   "image": null
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/7/74/2020NM04.JPG/revision/latest/scale-to-width-down/320?cb=20190928233312"
   },
   {
    "id": "GHF11",
@@ -650,7 +650,7 @@
    "type": "",
    "tags": [],
    "wiki": "HW450F",
-   "image": null
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/3/3b/2020_Hot_Wheels_HW_450F_left.jpg/revision/latest/scale-to-width-down/320?cb=20191102192044"
   },
   {
    "id": "GHF88",
@@ -672,7 +672,7 @@
    "type": "",
    "tags": [],
    "wiki": "Hyper Rocker",
-   "image": null
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/d/d2/HyperRocker-2020-red.jpg/revision/latest/scale-to-width-down/320?cb=20191214002302"
   },
   {
    "id": "GHF64",
@@ -738,7 +738,7 @@
    "type": "",
    "tags": [],
    "wiki": "The Haulinator",
-   "image": null
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/0/05/2020_Hot_Wheels_The_Haulinator_left.jpg/revision/latest/scale-to-width-down/320?cb=20191102194018"
   },
   {
    "id": "GHD74",
@@ -760,7 +760,7 @@
    "type": "",
    "tags": [],
    "wiki": "'76 Greenwood Corvette",
-   "image": null
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/b/bb/GHC50-1.JPG/revision/latest/scale-to-width-down/320?cb=20191014131140"
   },
   {
    "id": "GHG11",
@@ -771,7 +771,7 @@
    "type": "",
    "tags": [],
    "wiki": "'76 Greenwood Corvette",
-   "image": null
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/1/12/GHG11-01.jpg/revision/latest/scale-to-width-down/320?cb=20200301201830"
   },
   {
    "id": "GHG61",
@@ -782,7 +782,7 @@
    "type": "",
    "tags": [],
    "wiki": "'76 Greenwood Corvette",
-   "image": null
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/9/90/76_Greenwood_Corvette_White_Kroger_Exclusive.jpg/revision/latest/scale-to-width-down/320?cb=20200717234918"
   },
   {
    "id": "GHC55",
@@ -793,7 +793,7 @@
    "type": "",
    "tags": [],
    "wiki": "Ford GT-40",
-   "image": null
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/5/5a/2020-GT40.jpg/revision/latest/scale-to-width-down/320?cb=20191014140031"
   },
   {
    "id": "GHG20",
@@ -804,7 +804,7 @@
    "type": "STH",
    "tags": [],
    "wiki": "Ford GT-40",
-   "image": null
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/4/4d/FordGT40STH.jpg/revision/latest/scale-to-width-down/320?cb=20220703141342"
   },
   {
    "id": "GHC79",
@@ -815,7 +815,7 @@
    "type": "",
    "tags": [],
    "wiki": "UNSC Warthog",
-   "image": null
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/5/54/SwordWarthog-2020-red.jpg/revision/latest/scale-to-width-down/320?cb=20191215083934"
   },
   {
    "id": "GHB80",
@@ -826,7 +826,7 @@
    "type": "",
    "tags": [],
    "wiki": "RV There Yet",
-   "image": null
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/4/43/RV_There_Yet._2020._Top_Persp.2.jpg/revision/latest/scale-to-width-down/320?cb=20191103175559"
   },
   {
    "id": "GHF85",
@@ -837,7 +837,7 @@
    "type": "",
    "tags": [],
    "wiki": "RV There Yet",
-   "image": null
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/f/f4/Ty03.jpg/revision/latest/scale-to-width-down/320?cb=20210413060511"
   },
   {
    "id": "GHD44",
@@ -870,7 +870,7 @@
    "type": "",
    "tags": [],
    "wiki": "Roller Toaster",
-   "image": null
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/4/4d/RollerToaster-2020-blue.jpg/revision/latest/scale-to-width-down/320?cb=20191214123659"
   },
   {
    "id": "GHF59",
@@ -881,7 +881,7 @@
    "type": "",
    "tags": [],
    "wiki": "Roller Toaster",
-   "image": null
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/2/2a/2020HWRollerToaster-39Purple.jpg/revision/latest/scale-to-width-down/320?cb=20200927035317"
   },
   {
    "id": "GHC28",
@@ -914,7 +914,7 @@
    "type": "",
    "tags": [],
    "wiki": "Custom '71 El Camino",
-   "image": null
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/e/e8/2020HWElCamino-40Zamac.jpg/revision/latest/scale-to-width-down/320?cb=20200927173620"
   },
   {
    "id": "GHD54",
@@ -947,7 +947,7 @@
    "type": "",
    "tags": [],
    "wiki": "Pedal de Metal",
-   "image": null
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/3/36/2020PedalDeMetalPurple_%281%29.jpg/revision/latest/scale-to-width-down/320?cb=20210306071606"
   },
   {
    "id": "GHF46",
@@ -991,7 +991,7 @@
    "type": "",
    "tags": [],
    "wiki": "Porsche Panamera Turbo S E-Hybrid Sport Turismo",
-   "image": null
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/d/d1/2020-Panamera.JPG/revision/latest/scale-to-width-down/320?cb=20191014133617"
   },
   {
    "id": "GHF19",
@@ -1013,7 +1013,7 @@
    "type": "",
    "tags": [],
    "wiki": "Porsche 917 LH",
-   "image": null
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/a/ae/2020-917LH.JPG/revision/latest/scale-to-width-down/320?cb=20191014132935"
   },
   {
    "id": "GHG39",
@@ -1057,7 +1057,7 @@
    "type": "",
    "tags": [],
    "wiki": "'89 Porsche 944 Turbo",
-   "image": null
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/b/bd/2020NM07_%28Large%29.JPG/revision/latest/scale-to-width-down/320?cb=20191124081327"
   },
   {
    "id": "GHF07",
@@ -1079,7 +1079,7 @@
    "type": "",
    "tags": [],
    "wiki": "Power Rocket",
-   "image": null
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/8/82/2020_Hot_Wheels_Power_Rocket_left.jpg/revision/latest/scale-to-width-down/320?cb=20191102193307"
   },
   {
    "id": "GHF31",
@@ -1101,7 +1101,7 @@
    "type": "",
    "tags": [],
    "wiki": "Gruppo x24",
-   "image": null
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/d/df/Gruppox24-2020-white.jpg/revision/latest/scale-to-width-down/320?cb=20191215092348"
   },
   {
    "id": "GHF80",
@@ -1123,7 +1123,7 @@
    "type": "",
    "tags": [],
    "wiki": "Dodge Viper SRT10 ACR",
-   "image": null
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/7/7a/2020-SRT10ACR.JPG/revision/latest/scale-to-width-down/320?cb=20191014142055"
   },
   {
    "id": "GHG75",
@@ -1134,7 +1134,7 @@
    "type": "",
    "tags": [],
    "wiki": "Dodge Viper SRT10 ACR",
-   "image": null
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/a/a6/2020_Hot_Wheels_Red_Edition_DODGE_VIPER_SRT10_ACR.png/revision/latest/scale-to-width-down/320?cb=20200314214640"
   },
   {
    "id": "GHB85",
@@ -1200,7 +1200,7 @@
    "type": "",
    "tags": [],
    "wiki": "The Embosser",
-   "image": null
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/a/aa/1DCF98E1-4DF9-4A9B-BA49-2AC65142C0C7.jpeg/revision/latest/scale-to-width-down/320?cb=20191214014311"
   },
   {
    "id": "GHB66",
@@ -1211,7 +1211,7 @@
    "type": "",
    "tags": [],
    "wiki": "Total Disposal",
-   "image": null
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/c/c1/2020NM09_%28Large%29.JPG/revision/latest/scale-to-width-down/320?cb=20191201041331"
   },
   {
    "id": "GHD90",
@@ -1255,7 +1255,7 @@
    "type": "",
    "tags": [],
    "wiki": "Volvo 850 Estate",
-   "image": null
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/1/1a/2020_Hot_Wheels_Volvo_850_Estate.jpg/revision/latest/scale-to-width-down/320?cb=20191005203948"
   },
   {
    "id": "GHD96",
@@ -1288,7 +1288,7 @@
    "type": "",
    "tags": [],
    "wiki": "1964 Chevy Impala ('Tooned)",
-   "image": null
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/7/78/2020ZamacToonedImpala.jpg/revision/latest/scale-to-width-down/320?cb=20200210080639"
   },
   {
    "id": "GHF89",
@@ -1310,7 +1310,7 @@
    "type": "",
    "tags": [],
    "wiki": "'65 Mustang Convertible",
-   "image": null
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/e/e6/2020ML65mustconv.JPG/revision/latest/scale-to-width-down/320?cb=20191201051845"
   },
   {
    "id": "GHD45",
@@ -1343,7 +1343,7 @@
    "type": "",
    "tags": [],
    "wiki": "Skull Shaker",
-   "image": null
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/4/4f/HW_SKULL_SHAKER_Tooned_BLUE.jpg/revision/latest/scale-to-width-down/320?cb=20201010150946"
   },
   {
    "id": "GHC25",
@@ -1420,7 +1420,7 @@
    "type": "",
    "tags": [],
    "wiki": "BMW K 1300 R",
-   "image": null
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/f/f3/19989A1C-0775-4C7A-BC39-9D3BE6029324.jpeg/revision/latest/scale-to-width-down/320?cb=20200924233546"
   },
   {
    "id": "GHC14",
@@ -1442,7 +1442,7 @@
    "type": "",
    "tags": [],
    "wiki": "Cruise Bruiser",
-   "image": null
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/2/2f/2020HWCruiseBruiserBlack-66.jpg/revision/latest/scale-to-width-down/320?cb=20201021182800"
   },
   {
    "id": "GHC20",
@@ -1464,7 +1464,7 @@
    "type": "",
    "tags": [],
    "wiki": "Rodger Dodger",
-   "image": null
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/c/c2/SteamPunkRodgerDodgerGold.jpg/revision/latest/scale-to-width-down/320?cb=20240330021844"
   },
   {
    "id": "GHD92",
@@ -1519,7 +1519,7 @@
    "type": "",
    "tags": [],
    "wiki": "'68 Dodge Dart",
-   "image": null
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/c/cd/GHF34-01.jpg/revision/latest/scale-to-width-down/320?cb=20200328114528"
   },
   {
    "id": "GHB84",
@@ -1541,7 +1541,7 @@
    "type": "STH",
    "tags": [],
    "wiki": "'67 Jeepster Commando",
-   "image": null
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/c/ca/JeepsterSTHThumbNail.jpg/revision/latest/scale-to-width-down/320?cb=20210425193955"
   },
   {
    "id": "GHD19",
@@ -1552,7 +1552,7 @@
    "type": "",
    "tags": [],
    "wiki": "'96 Porsche Carrera",
-   "image": null
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/4/42/Hot_wheels_black_96_porsche_carrera_front.jpg/revision/latest/scale-to-width-down/320?cb=20191010005532"
   },
   {
    "id": "GHF18",
@@ -1574,7 +1574,7 @@
    "type": "",
    "tags": [],
    "wiki": "'96 Porsche Carrera",
-   "image": null
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/a/a4/GHG59_-96_Porsche_Carrera-1.jpg/revision/latest/scale-to-width-down/320?cb=20201002160006"
   },
   {
    "id": "GHD28",
@@ -1607,7 +1607,7 @@
    "type": "",
    "tags": [],
    "wiki": "'68 Chevy Nova",
-   "image": null
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/1/1a/GHF41-01.jpg/revision/latest/scale-to-width-down/320?cb=20200328113004"
   },
   {
    "id": "GHD29",
@@ -1662,7 +1662,7 @@
    "type": "",
    "tags": [],
    "wiki": "'19 Ford Ranger Raptor",
-   "image": null
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/d/dc/Red_Raptor_2020_2.jpg/revision/latest/scale-to-width-down/320?cb=20200825135301"
   },
   {
    "id": "GHB62",
@@ -1849,7 +1849,7 @@
    "type": "",
    "tags": [],
    "wiki": "Rip Rod",
-   "image": null
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/7/7e/Rip_Rod_%282020_HW_Dream_Garage_series%29.jpg/revision/latest/scale-to-width-down/320?cb=20210118003825"
   },
   {
    "id": "GHD52",
@@ -1959,7 +1959,7 @@
    "type": "",
    "tags": [],
    "wiki": "'92 Ford Mustang",
-   "image": null
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/6/65/%2792_Mustang._2020_Art_Cars._Zamac1.jpg/revision/latest/scale-to-width-down/320?cb=20200827005827"
   },
   {
    "id": "GHF95",
@@ -1970,7 +1970,7 @@
    "type": "",
    "tags": [],
    "wiki": "'92 Ford Mustang",
-   "image": null
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/4/43/GHF95-01.JPG/revision/latest/scale-to-width-down/320?cb=20200622012913"
   },
   {
    "id": "GHD40",
@@ -2003,7 +2003,7 @@
    "type": "",
    "tags": [],
    "wiki": "2018 Ford Mustang GT",
-   "image": null
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/0/03/18_Mustang_Red_20.jpg/revision/latest/scale-to-width-down/320?cb=20191217125712"
   },
   {
    "id": "GHF98",
@@ -2014,7 +2014,7 @@
    "type": "",
    "tags": [],
    "wiki": "2018 Ford Mustang GT",
-   "image": null
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/7/76/GHF98-01.jpg/revision/latest/scale-to-width-down/320?cb=20200407140136"
   },
   {
    "id": "GHC91",
@@ -2036,7 +2036,7 @@
    "type": "",
    "tags": [],
    "wiki": "Porsche 918 Spyder",
-   "image": null
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/b/b4/2020_Hot_Wheels_Porsche_918_regular_loose.jpg/revision/latest/scale-to-width-down/320?cb=20191011214025"
   },
   {
    "id": "GHG26",
@@ -2047,7 +2047,7 @@
    "type": "STH",
    "tags": [],
    "wiki": "Porsche 918 Spyder",
-   "image": null
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/0/02/2020_Hot_Wheels_Porsche_918_Spyder_STH_loose.jpg/revision/latest/scale-to-width-down/320?cb=20191102222121"
   },
   {
    "id": "GHD23",
@@ -2190,7 +2190,7 @@
    "type": "",
    "tags": [],
    "wiki": "Circle Tracker",
-   "image": null
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/0/01/2020_Circle_Tracker_Card_2nd_color.jpg/revision/latest/scale-to-width-down/320?cb=20200620112738"
   },
   {
    "id": "GHB58",
@@ -2234,7 +2234,7 @@
    "type": "",
    "tags": [],
    "wiki": "El Viento",
-   "image": null
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/0/0e/HW_EL_VIENTO_Experimotors_RED.jpg/revision/latest/scale-to-width-down/320?cb=20201013122409"
   },
   {
    "id": "GHC46",
@@ -2256,7 +2256,7 @@
    "type": "",
    "tags": [],
    "wiki": "Runway Res-Q",
-   "image": null
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/6/68/%282%29_Runway_Res-Q_2020_%282nd_color%29_HW_Metro_7-10_104-250_.jpg/revision/latest/scale-to-width-down/320?cb=20201124153109"
   },
   {
    "id": "GHC48",
@@ -2278,7 +2278,7 @@
    "type": "TH",
    "tags": [],
    "wiki": "Batman: Arkham Asylum Batmobile",
-   "image": null
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/e/e5/HW_DCC_ARKHAM_ASYLUM_BATMOBILE_Treasure_Hunt_DARKBLUE.jpg/revision/latest/scale-to-width-down/320?cb=20200217134222"
   },
   {
    "id": "GHB49",
@@ -2300,7 +2300,7 @@
    "type": "",
    "tags": [],
    "wiki": "Formula E Gen 2 Car",
-   "image": null
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/1/1e/Purple_2020_Formula_E_Gen_2_Car.JPG/revision/latest/scale-to-width-down/320?cb=20200629044645"
   },
   {
    "id": "GHB63",
@@ -2311,7 +2311,7 @@
    "type": "",
    "tags": [],
    "wiki": "Donut Drifter",
-   "image": null
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/6/63/DonutDrifter.jpg/revision/latest/scale-to-width-down/320?cb=20210927022603"
   },
   {
    "id": "GHD98",
@@ -2465,7 +2465,7 @@
    "type": "",
    "tags": [],
    "wiki": "Good Humor Truck",
-   "image": null
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/2/2f/HW_QUICK_BITE_Art_cars_WHITE.jpg/revision/latest/scale-to-width-down/320?cb=20201010145223"
   },
   {
    "id": "GHC86",
@@ -2487,7 +2487,7 @@
    "type": "",
    "tags": [],
    "wiki": "'65 Mustang 2+2 Fastback",
-   "image": null
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/5/5d/2020HW65FordMustangWhite-116.jpg/revision/latest/scale-to-width-down/320?cb=20201022143606"
   },
   {
    "id": "GHD37",
@@ -2531,7 +2531,7 @@
    "type": "",
    "tags": [],
    "wiki": "Audi RS 5 Coupé",
-   "image": null
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/c/cd/1588522785388-498337642.jpg/revision/latest/scale-to-width-down/320?cb=20200503162022"
   },
   {
    "id": "GHD01",
@@ -2553,7 +2553,7 @@
    "type": "",
    "tags": [],
    "wiki": "Range Rover Velar",
-   "image": null
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/d/df/GHF40-01.jpg/revision/latest/scale-to-width-down/320?cb=20200627111605"
   },
   {
    "id": "GHD27",
@@ -2575,7 +2575,7 @@
    "type": "",
    "tags": [],
    "wiki": "'49 Ford F1",
-   "image": null
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/e/ec/49_Ford_F1-2.jpg/revision/latest/scale-to-width-down/320?cb=20200508183920"
   },
   {
    "id": "GHD30",
@@ -2597,7 +2597,7 @@
    "type": "",
    "tags": [],
    "wiki": "Custom Cadillac Fleetwood",
-   "image": null
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/0/0c/2020_Fleetwood_Card_2nd_color.jpg/revision/latest/scale-to-width-down/320?cb=20200620114626"
   },
   {
    "id": "GHC68",
@@ -2773,7 +2773,7 @@
    "type": "STH",
    "tags": [],
    "wiki": "Mazda RX-7",
-   "image": null
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/1/15/2020_Hot_Wheels_Mazda_RX_STH.jpg/revision/latest/scale-to-width-down/320?cb=20191005204635"
   },
   {
    "id": "GHD82",
@@ -2784,7 +2784,7 @@
    "type": "TH",
    "tags": [],
    "wiki": "Circle Trucker",
-   "image": null
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/2/23/Hot_Wheels_2020_Circle_Trucker_GHD82.jpg/revision/latest/scale-to-width-down/320?cb=20200318171646"
   },
   {
    "id": "GHB60",
@@ -2795,7 +2795,7 @@
    "type": "",
    "tags": [],
    "wiki": "Duck N' Roll",
-   "image": null
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/3/3e/Duckn%27Roll.jpg/revision/latest/scale-to-width-down/320?cb=20210927023651"
   },
   {
    "id": "GHF05",
@@ -2817,7 +2817,7 @@
    "type": "",
    "tags": [],
    "wiki": "Ion Motors Thresher",
-   "image": null
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/e/e8/Tony%27s_Car3.jpg/revision/latest/scale-to-width-down/320?cb=20200413043222"
   },
   {
    "id": "GHD81",
@@ -2850,7 +2850,7 @@
    "type": "",
    "tags": [],
    "wiki": "Bone Shaker",
-   "image": null
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/8/80/2020_Red_Edition_Bone_Shaker.png/revision/latest/scale-to-width-down/320?cb=20201003105717"
   },
   {
    "id": "GHB78",
@@ -2927,7 +2927,7 @@
    "type": "",
    "tags": [],
    "wiki": "Custom '42 Jeep CJ-2A",
-   "image": null
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/e/e7/%2742_Willys_MB._2020_Baja_Blazerz.jpg/revision/latest/scale-to-width-down/320?cb=20200704022556"
   },
   {
    "id": "GHD25",
@@ -2960,7 +2960,7 @@
    "type": "",
    "tags": [],
    "wiki": "'52 Hudson Hornet",
-   "image": null
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/d/d8/GHG34_%2752_Hudson_Hornet_Loose.jpg/revision/latest/scale-to-width-down/320?cb=20210703235628"
   },
   {
    "id": "GHD61",
@@ -2982,7 +2982,7 @@
    "type": "",
    "tags": [],
    "wiki": "'64 Chevy Nova Wagon",
-   "image": null
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/2/25/GHG29_%2764_Chevy_Nova_Wagon_Loose.jpg/revision/latest/scale-to-width-down/320?cb=20210704000113"
   },
   {
    "id": "GHD66",
@@ -3015,7 +3015,7 @@
    "type": "",
    "tags": [],
    "wiki": "Custom Ford Maverick",
-   "image": null
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/6/69/GHF52-01.jpg/revision/latest/scale-to-width-down/320?cb=20200724051012"
   },
   {
    "id": "GHD73",
@@ -3048,7 +3048,7 @@
    "type": "",
    "tags": [],
    "wiki": "'19 Corvette ZR1 Convertible",
-   "image": null
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/5/58/19_Corvette_ZR1_Blue_2020.jpg/revision/latest/scale-to-width-down/320?cb=20200926134809"
   },
   {
    "id": "GHC03",
@@ -3059,7 +3059,7 @@
    "type": "",
    "tags": [],
    "wiki": "'84 Audi Sport quattro",
-   "image": null
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/0/06/GHC03-01.jpg/revision/latest/scale-to-width-down/320?cb=20200405121028"
   },
   {
    "id": "GHG15",
@@ -3092,7 +3092,7 @@
    "type": "",
    "tags": [],
    "wiki": "'71 Datsun Bluebird 510 Wagon",
-   "image": null
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/2/26/2020ML12_%28Large%29.JPG/revision/latest/scale-to-width-down/320?cb=20200829052248"
   },
   {
    "id": "GHG57",
@@ -3103,7 +3103,7 @@
    "type": "",
    "tags": [],
    "wiki": "'71 Datsun Bluebird 510 Wagon",
-   "image": null
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/1/19/GHG57_-_Datsun_Bluebird_Wagon_510_%281%29.jpg/revision/latest/scale-to-width-down/320?cb=20201028162859"
   },
   {
    "id": "GHB47",
@@ -3147,7 +3147,7 @@
    "type": "",
    "tags": [],
    "wiki": "McLaren P1",
-   "image": null
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/a/a1/McLaren_P1_Red_Edition_2020.png/revision/latest/scale-to-width-down/320?cb=20210111160900"
   },
   {
    "id": "GHF48",
@@ -3158,7 +3158,7 @@
    "type": "",
    "tags": [],
    "wiki": "McLaren P1",
-   "image": null
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/0/0c/McLaren_P1_Grey_2020.jpg/revision/latest/scale-to-width-down/320?cb=20200926134355"
   },
   {
    "id": "GHB35",
@@ -3180,7 +3180,7 @@
    "type": "",
    "tags": [],
    "wiki": "'91 GMC Syclone",
-   "image": null
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/d/d4/2020_HW_Hot_Trucks_-_03.10_-_%2791_GMC_Syclone_09.jpg/revision/latest/scale-to-width-down/320?cb=20200907135104"
   },
   {
    "id": "GHC37",
@@ -3213,7 +3213,7 @@
    "type": "",
    "tags": [],
    "wiki": "'70 Dodge Power Wagon",
-   "image": null
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/0/0d/Dpw01.jpg/revision/latest/scale-to-width-down/320?cb=20210212034522"
   },
   {
    "id": "GHG30",
@@ -3257,7 +3257,7 @@
    "type": "",
    "tags": [],
    "wiki": "Skate Grom",
-   "image": null
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/5/56/27528269-8AA1-4542-BB63-F44E478D6557.jpeg/revision/latest/scale-to-width-down/320?cb=20200622031944"
   },
   {
    "id": "GHC95",
@@ -3312,15 +3312,15 @@
    "type": "",
    "tags": [],
    "wiki": "'20 Jeep Gladiator",
-   "image": null
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/d/d2/20_Jeep_Gladiator_Tan_2020.jpg/revision/latest/scale-to-width-down/320?cb=20200926135435"
   },
   {
    "id": "GHD83",
    "num": "158",
    "name": "Power Pistons",
-   "series": "",
+   "series": "X-Raycers",
    "sn": "10/10",
-   "type": "",
+   "type": "TH",
    "tags": [],
    "wiki": "Power Pistons",
    "image": "https://static.wikia.nocookie.net/hotwheels/images/b/bf/GHD83_-_158_-_Power_Pistons.JPG/revision/latest/scale-to-width-down/320?cb=20200606201811"
@@ -3345,7 +3345,7 @@
    "type": "",
    "tags": [],
    "wiki": "Croc Rod",
-   "image": null
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/f/f6/36B38FF0-6E41-47E9-97F6-89187B1F2A39.jpeg/revision/latest/scale-to-width-down/320?cb=20200613162630"
   },
   {
    "id": "GHF99",
@@ -3400,7 +3400,7 @@
    "type": "",
    "tags": [],
    "wiki": "'90 Acura NSX",
-   "image": null
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/2/26/GHG58_-_90_Acura_NSX-2.jpg/revision/latest/scale-to-width-down/320?cb=20201207180756"
   },
   {
    "id": "GHC35",
@@ -3422,7 +3422,7 @@
    "type": "STH",
    "tags": [],
    "wiki": "Lamborghini Sesto Elemento",
-   "image": null
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/8/85/Lamborgini2020st.jpg/revision/latest/scale-to-width-down/320?cb=20200730234248"
   },
   {
    "id": "GHB73",
@@ -3433,7 +3433,7 @@
    "type": "",
    "tags": [],
    "wiki": "Erikenstein Rod",
-   "image": null
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/2/27/DSC09699.jpg/revision/latest/scale-to-width-down/320?cb=20200713202109"
   },
   {
    "id": "GHF14",
@@ -3444,7 +3444,7 @@
    "type": "",
    "tags": [],
    "wiki": "Erikenstein Rod",
-   "image": null
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/a/a1/HW_ERIKENSTEIN_ROD_Hot_trucks_MATRED.jpg/revision/latest/scale-to-width-down/320?cb=20201013120129"
   },
   {
    "id": "GHB55",
@@ -3455,7 +3455,7 @@
    "type": "",
    "tags": [],
    "wiki": "'98 Honda Prelude",
-   "image": null
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/a/a1/GHB55-01.jpg/revision/latest/scale-to-width-down/320?cb=20200409120228"
   },
   {
    "id": "GHF15",
@@ -3510,7 +3510,7 @@
    "type": "",
    "tags": [],
    "wiki": "'57 Plymouth Fury",
-   "image": null
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/a/a7/57_Fury_Blue_2020.jpg/revision/latest/scale-to-width-down/320?cb=20200926134235"
   },
   {
    "id": "GHD60",
@@ -3521,7 +3521,7 @@
    "type": "",
    "tags": [],
    "wiki": "'68 Shelby GT500",
-   "image": null
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/7/7e/GHD60-01.JPG/revision/latest/scale-to-width-down/320?cb=20200412145542"
   },
   {
    "id": "GHG64",
@@ -3532,7 +3532,7 @@
    "type": "",
    "tags": [],
    "wiki": "'68 Shelby GT500",
-   "image": null
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/9/93/68_Shelby_GT500_Red_Edition_2020.png/revision/latest/scale-to-width-down/320?cb=20210111160932"
   },
   {
    "id": "GHF58",
@@ -3543,7 +3543,7 @@
    "type": "",
    "tags": [],
    "wiki": "'68 Shelby GT500",
-   "image": null
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/b/b8/68-Shelby-GT500-2020-magenta.jpg/revision/latest/scale-to-width-down/320?cb=20201017064255"
   },
   {
    "id": "GHC73",
@@ -3565,7 +3565,7 @@
    "type": "",
    "tags": [],
    "wiki": "'16 Lamborghini Centenario Roadster",
-   "image": null
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/1/10/Centenario_R_Red_2020.jpg/revision/latest/scale-to-width-down/320?cb=20200926135750"
   },
   {
    "id": "GHD14",
@@ -3609,7 +3609,7 @@
    "type": "",
    "tags": [],
    "wiki": "Custom Otto",
-   "image": null
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/0/02/2020ML07_%28Large%29.JPG/revision/latest/scale-to-width-down/320?cb=20200829052346"
   },
   {
    "id": "GHG65",
@@ -3620,7 +3620,7 @@
    "type": "",
    "tags": [],
    "wiki": "Custom Otto",
-   "image": null
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/a/a9/Midnight_Otto_Red_Edition_2020.png/revision/latest/scale-to-width-down/320?cb=20210111161003"
   },
   {
    "id": "GHF62",
@@ -3653,7 +3653,7 @@
    "type": "",
    "tags": [],
    "wiki": "'64 Nova Wagon Gasser",
-   "image": null
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/c/c1/2020HW64NovaWagonGasserBlue-174.jpg/revision/latest/scale-to-width-down/320?cb=20201021205234"
   },
   {
    "id": "GHF17",
@@ -3675,7 +3675,7 @@
    "type": "",
    "tags": [],
    "wiki": "2019 Audi R8 Spyder",
-   "image": null
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/4/44/2020NM35_%28Large%29.JPG/revision/latest/scale-to-width-down/320?cb=20200531023526"
   },
   {
    "id": "GHF93",
@@ -3697,7 +3697,7 @@
    "type": "TH",
    "tags": [],
    "wiki": "Custom '56 Ford Truck",
-   "image": null
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/6/66/6515E681-BCD2-4F7F-9BDD-C201A9DDDAF3.jpeg/revision/latest/scale-to-width-down/320?cb=20200718211242"
   },
   {
    "id": "GHB59",
@@ -3774,7 +3774,7 @@
    "type": "",
    "tags": [],
    "wiki": "Big-Air Bel-Air",
-   "image": null
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/c/cc/GTD39_Big-Air_Bel-Air_Loose.jpg/revision/latest/scale-to-width-down/320?cb=20210704000841"
   },
   {
    "id": "GHD26",
@@ -3796,7 +3796,7 @@
    "type": "STH",
    "tags": [],
    "wiki": "'57 Chevy",
-   "image": null
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/7/7c/Chevybelair2020st.jpg/revision/latest/scale-to-width-down/320?cb=20200730234222"
   },
   {
    "id": "GHC31",
@@ -3807,7 +3807,7 @@
    "type": "",
    "tags": [],
    "wiki": "Electro Silhouette",
-   "image": null
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/5/55/2F66E9B6-F8C4-4642-B354-3F43BEAE1131.jpeg/revision/latest/scale-to-width-down/320?cb=20200613163959"
   },
   {
    "id": "GHF45",
@@ -3829,7 +3829,7 @@
    "type": "",
    "tags": [],
    "wiki": "Datsun 620",
-   "image": null
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/8/89/530FDAFF-E455-404C-B36D-564FB04FDC17.jpeg/revision/latest/scale-to-width-down/320?cb=20200613151000"
   },
   {
    "id": "GHC92",
@@ -3840,7 +3840,7 @@
    "type": "",
    "tags": [],
    "wiki": "'10 Toyota Tundra",
-   "image": null
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/3/36/IMG_20201127_194640.jpg/revision/latest/scale-to-width-down/320?cb=20201129191240"
   },
   {
    "id": "GHG03",
@@ -3862,7 +3862,7 @@
    "type": "",
    "tags": [],
    "wiki": "Toyota 2000GT",
-   "image": null
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/9/93/Toyota2000GTTokyo2020_1.jpg/revision/latest/scale-to-width-down/320?cb=20200630080203"
   },
   {
    "id": "GHF55",
@@ -3884,7 +3884,7 @@
    "type": "",
    "tags": [],
    "wiki": "2-Tuff",
-   "image": null
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/5/5c/2020_2-Tuff_Card.jpg/revision/latest/scale-to-width-down/320?cb=20200620105621"
   },
   {
    "id": "GHC63",
@@ -3917,7 +3917,7 @@
    "type": "",
    "tags": [],
    "wiki": "Nissan 300ZX Twin Turbo",
-   "image": null
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/c/c8/GHC64-01.jpg/revision/latest/scale-to-width-down/320?cb=20200629124027"
   },
   {
    "id": "GHD64",
@@ -3928,7 +3928,7 @@
    "type": "",
    "tags": [],
    "wiki": "'71 Dodge Charger",
-   "image": null
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/d/d1/GHD64-01.JPG/revision/latest/scale-to-width-down/320?cb=20200621084705"
   },
   {
    "id": "GHD62",
@@ -3939,7 +3939,7 @@
    "type": "",
    "tags": [],
    "wiki": "'69 Dodge Charger 500",
-   "image": null
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/2/24/GHD62-01.JPG/revision/latest/scale-to-width-down/320?cb=20200527141326"
   },
   {
    "id": "GHG09",
@@ -3950,7 +3950,7 @@
    "type": "",
    "tags": [],
    "wiki": "'69 Dodge Charger 500",
-   "image": null
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/6/6f/GHG09-01.JPG/revision/latest/scale-to-width-down/320?cb=20201206134156"
   },
   {
    "id": "GHC74",
@@ -3961,7 +3961,7 @@
    "type": "",
    "tags": [],
    "wiki": "'69 Camaro Convertible",
-   "image": null
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/d/df/GHC74-01.jpg/revision/latest/scale-to-width-down/320?cb=20200530113354"
   },
   {
    "id": "GHG06",
@@ -3972,7 +3972,7 @@
    "type": "",
    "tags": [],
    "wiki": "'69 Camaro Convertible",
-   "image": null
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/a/aa/GHG06-01.jpg/revision/latest/scale-to-width-down/320?cb=20201030044326"
   },
   {
    "id": "GHC75",
@@ -4027,7 +4027,7 @@
    "type": "",
    "tags": [],
    "wiki": "Rodger Dodger 2.0",
-   "image": null
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/2/27/4FFC95AA-817B-4E87-AE3F-E64A732E7844.jpeg/revision/latest/scale-to-width-down/320?cb=20200613151922"
   },
   {
    "id": "GHG08",
@@ -4071,7 +4071,7 @@
    "type": "",
    "tags": [],
    "wiki": "Batcopter",
-   "image": null
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/3/3d/AB306F2E-D2B5-483D-83AA-92BFBAAA2A46.jpeg/revision/latest/scale-to-width-down/320?cb=20200613161852"
   },
   {
    "id": "GHF75",
@@ -4093,7 +4093,7 @@
    "type": "",
    "tags": [],
    "wiki": "'86 Monte Carlo SS",
-   "image": null
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/3/37/GHD09-01.JPG/revision/latest/scale-to-width-down/320?cb=20200531065000"
   },
   {
    "id": "GHG07",
@@ -4104,7 +4104,7 @@
    "type": "",
    "tags": [],
    "wiki": "'86 Monte Carlo SS",
-   "image": null
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/d/d7/86_Monte_Carlo_White_20.jpg/revision/latest/scale-to-width-down/320?cb=20201030085352"
   },
   {
    "id": "GHB94",
@@ -4126,7 +4126,7 @@
    "type": "",
    "tags": [],
    "wiki": "TV Series Batmobile",
-   "image": null
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/6/6c/2020HWTVSeriesBatmobileRed-197.jpg/revision/latest/scale-to-width-down/320?cb=20201021205417"
   },
   {
    "id": "GHB37",
@@ -4137,7 +4137,7 @@
    "type": "",
    "tags": [],
    "wiki": "2019 Kia Stinger GT",
-   "image": null
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/f/fa/2019_Kia_Stinger_GT_2020_Factory_Fresh.JPG/revision/latest/scale-to-width-down/320?cb=20200530214126"
   },
   {
    "id": "GHF02",
@@ -4159,7 +4159,7 @@
    "type": "",
    "tags": [],
    "wiki": "Land Rover Defender 90",
-   "image": null
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/d/d1/Land_Rover_Defender_90_2020_Factory_Fresh.JPG/revision/latest/scale-to-width-down/320?cb=20200530215033"
   },
   {
    "id": "GHC89",
@@ -4170,7 +4170,7 @@
    "type": "",
    "tags": [],
    "wiki": "Corvette C7 Z06",
-   "image": null
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/f/f7/GHC89-01.JPG/revision/latest/scale-to-width-down/320?cb=20200622014533"
   },
   {
    "id": "GLN66",
@@ -4181,7 +4181,7 @@
    "type": "",
    "tags": [],
    "wiki": "Corvette C7 Z06",
-   "image": null
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/1/13/C7_Z06_Orange_20.jpg/revision/latest/scale-to-width-down/320?cb=20201030090354"
   },
   {
    "id": "GHD24",
@@ -4225,7 +4225,7 @@
    "type": "STH",
    "tags": [],
    "wiki": "'69 Chevy Pickup (2020 retool)",
-   "image": null
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/7/74/69_Chevy_PickUp_Super_Treasure_Hunt.jpg/revision/latest/scale-to-width-down/320?cb=20200829212146"
   },
   {
    "id": "GHC93",
@@ -4236,7 +4236,7 @@
    "type": "",
    "tags": [],
    "wiki": "Fast FeLion",
-   "image": null
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/2/20/2020HWFastFelion-203Green.jpg/revision/latest/scale-to-width-down/320?cb=20200927211819"
   },
   {
    "id": "GHC94",
@@ -4247,7 +4247,7 @@
    "type": "",
    "tags": [],
    "wiki": "Mountain Mauler",
-   "image": null
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/0/05/2020HWMountainMauler-204Green.jpg/revision/latest/scale-to-width-down/320?cb=20200927211821"
   },
   {
    "id": "GHD79",
@@ -4269,7 +4269,7 @@
    "type": "",
    "tags": [],
    "wiki": "Alpha Pursuit",
-   "image": null
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/4/4a/Alpha_Pursuit._Side.jpg/revision/latest/scale-to-width-down/320?cb=20200907232904"
   },
   {
    "id": "GHC61",
@@ -4291,7 +4291,7 @@
    "type": "",
    "tags": [],
    "wiki": "'92 BMW M3",
-   "image": null
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/5/53/GHG45_%2792_BMW_M3_Loose.jpg/revision/latest/scale-to-width-down/320?cb=20210704002135"
   },
   {
    "id": "GHC71",
@@ -4302,7 +4302,7 @@
    "type": "",
    "tags": [],
    "wiki": "'91 Mazda MX-5 Miata",
-   "image": null
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/9/94/GHC71-01.JPG/revision/latest/scale-to-width-down/320?cb=20200630125318"
   },
   {
    "id": "GHG68",
@@ -4313,7 +4313,7 @@
    "type": "",
    "tags": [],
    "wiki": "'91 Mazda MX-5 Miata",
-   "image": null
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/7/77/91_Miata_MX5._Red_Edition_%28Front%29.jpg/revision/latest/scale-to-width-down/320?cb=20201010235435"
   },
   {
    "id": "GHC57",
@@ -4324,7 +4324,7 @@
    "type": "",
    "tags": [],
    "wiki": "'10 Chevy Impala",
-   "image": null
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/1/1b/2010_Chevy_Impala._HW_Race_Team_2020.jpg/revision/latest/scale-to-width-down/320?cb=20200704031343"
   },
   {
    "id": "GHF86",
@@ -4346,7 +4346,7 @@
    "type": "",
    "tags": [],
    "wiki": "'69 Ford Mustang Boss 302",
-   "image": null
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/b/b0/GHD06-01.JPG/revision/latest/scale-to-width-down/320?cb=20200622015716"
   },
   {
    "id": "GHG41",
@@ -4368,7 +4368,7 @@
    "type": "",
    "tags": [],
    "wiki": "Turbo Rooster",
-   "image": null
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/d/d9/HW_TURBO_ROOSTER_Street_beasts_BLACK.jpg/revision/latest/scale-to-width-down/320?cb=20200824134758"
   },
   {
    "id": "GHD80",
@@ -4379,7 +4379,7 @@
    "type": "TH",
    "tags": [],
    "wiki": "Tricera-Truck",
-   "image": null
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/5/51/2020HWTriceraTruck-212Blue.jpg/revision/latest/scale-to-width-down/320?cb=20200927214243"
   },
   {
    "id": "GHB36",
@@ -4390,7 +4390,7 @@
    "type": "",
    "tags": [],
    "wiki": "'17 Lamborghini Urus",
-   "image": null
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/e/ec/GHB36-01.JPG/revision/latest/scale-to-width-down/320?cb=20200724024929"
   },
   {
    "id": "GHB44",
@@ -4401,7 +4401,7 @@
    "type": "",
    "tags": [],
    "wiki": "Astana Hotto",
-   "image": null
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/6/63/FB_IMG_1599049324717.jpg/revision/latest/scale-to-width-down/320?cb=20200902140129"
   },
   {
    "id": "GHC42",
@@ -4434,7 +4434,7 @@
    "type": "",
    "tags": [],
    "wiki": "Surf's Up",
-   "image": null
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/4/40/2020NM42-B_%28Large%29.JPG/revision/latest/scale-to-width-down/320?cb=20200816025704"
   },
   {
    "id": "GHC62",
@@ -4445,7 +4445,7 @@
    "type": "",
    "tags": [],
    "wiki": "Dodge Charger Drift Car",
-   "image": null
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/2/26/GHC62-01.JPG/revision/latest/scale-to-width-down/320?cb=20201118120155"
   },
   {
    "id": "GHC65",
@@ -4467,7 +4467,7 @@
    "type": "",
    "tags": [],
    "wiki": "'49 Merc",
-   "image": null
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/b/b2/Hot-Wheels-49-Merc-HW-Flames-2020-1-10-A.jpg/revision/latest/scale-to-width-down/320?cb=20200830134839"
   },
   {
    "id": "GHD65",
@@ -4478,7 +4478,7 @@
    "type": "",
    "tags": [],
    "wiki": "'73 Ford Falcon XB",
-   "image": null
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/e/ee/Ford_Falcon_HW_Flames_2020.jpg/revision/latest/scale-to-width-down/320?cb=20200923233032"
   },
   {
    "id": "GHD63",
@@ -4489,7 +4489,7 @@
    "type": "",
    "tags": [],
    "wiki": "'65 Ford Galaxie",
-   "image": null
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/4/41/Hot-Wheels-65-Ford-Galaxie-HW-Flames-2020-10-10-A.jpg/revision/latest/scale-to-width-down/320?cb=20200830135645"
   },
   {
    "id": "GHG18",
@@ -4500,7 +4500,7 @@
    "type": "STH",
    "tags": [],
    "wiki": "'65 Ford Galaxie",
-   "image": null
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/4/46/GHG18_-_65_Ford_Galaxie-1.jpg/revision/latest/scale-to-width-down/320?cb=20201226191806"
   },
   {
    "id": "GHC59",
@@ -4511,7 +4511,7 @@
    "type": "",
    "tags": [],
    "wiki": "Custom '18 Ford Mustang GT",
-   "image": null
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/e/e9/2020_Custom_%2718_Mustang_GT.JPG/revision/latest/scale-to-width-down/320?cb=20200708055451"
   },
   {
    "id": "GHG66",
@@ -4522,7 +4522,7 @@
    "type": "",
    "tags": [],
    "wiki": "Custom '18 Ford Mustang GT",
-   "image": null
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/d/dd/Custom_18_Mustang._Red_Edition%282%29.jpg/revision/latest/scale-to-width-down/320?cb=20201010235330"
   },
   {
    "id": "GHB56",
@@ -4533,7 +4533,7 @@
    "type": "",
    "tags": [],
    "wiki": "'89 Mazda Savanna RX-7 FC3S",
-   "image": null
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/b/b4/GHB56-01.jpg/revision/latest/scale-to-width-down/320?cb=20200723015933"
   },
   {
    "id": "GHD08",
@@ -4544,7 +4544,7 @@
    "type": "",
    "tags": [],
    "wiki": "'84 Pontiac Firebird",
-   "image": null
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/9/99/GHD08-01.JPG/revision/latest/scale-to-width-down/320?cb=20200724044343"
   },
   {
    "id": "GHB31",
@@ -4577,7 +4577,7 @@
    "type": "",
    "tags": [],
    "wiki": "McLaren Speedtail",
-   "image": null
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/b/b2/2020NM46_%28Large%29.JPG/revision/latest/scale-to-width-down/320?cb=20200829052151"
   },
   {
    "id": "GHB39",
@@ -4588,7 +4588,7 @@
    "type": "",
    "tags": [],
    "wiki": "2020 Koenigsegg Jesko",
-   "image": null
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/a/aa/2020NM44_%28Large%29.JPG/revision/latest/scale-to-width-down/320?cb=20200829052132"
   },
   {
    "id": "GHC33",
@@ -4610,7 +4610,7 @@
    "type": "",
    "tags": [],
    "wiki": "Sky Boat",
-   "image": null
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/b/b0/HW_SKY_BOAT_Rescue_ORANGE.jpg/revision/latest/scale-to-width-down/320?cb=20201012211244"
   },
   {
    "id": "GHD59",
@@ -4621,7 +4621,7 @@
    "type": "",
    "tags": [],
    "wiki": "'67 Camaro",
-   "image": null
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/8/82/67_Camaro_2020_HW_Flames.jpg/revision/latest/scale-to-width-down/320?cb=20200923233032"
   },
   {
    "id": "GHG56",
@@ -4632,7 +4632,7 @@
    "type": "",
    "tags": [],
    "wiki": "'67 Camaro",
-   "image": null
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/6/6d/2020HW67ChevyCamaroBlack-231.jpg/revision/latest/scale-to-width-down/320?cb=20201021205257"
   },
   {
    "id": "GHB74",
@@ -4643,7 +4643,7 @@
    "type": "",
    "tags": [],
    "wiki": "'96 Chevrolet Impala SS",
-   "image": null
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/c/c2/2020NM43_%28Large%29.JPG/revision/latest/scale-to-width-down/320?cb=20220814021448"
   },
   {
    "id": "GHD18",
@@ -4665,7 +4665,7 @@
    "type": "",
    "tags": [],
    "wiki": "McLaren Senna",
-   "image": null
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/a/a0/Mclaren_Senna_zamac.JPG/revision/latest/scale-to-width-down/320?cb=20210407033119"
   },
   {
    "id": "GHD04",
@@ -4676,7 +4676,7 @@
    "type": "",
    "tags": [],
    "wiki": "'18 Dodge Challenger SRT Demon",
-   "image": null
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/d/dc/18_Dodge_Demon_Yellow_2020.jpg/revision/latest/scale-to-width-down/320?cb=20200926135015"
   },
   {
    "id": "GHG24",
@@ -4687,7 +4687,7 @@
    "type": "STH",
    "tags": [],
    "wiki": "'18 Dodge Challenger SRT Demon",
-   "image": null
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/8/8d/Dodgechallenger2020st.jpg/revision/latest/scale-to-width-down/320?cb=20200730234141"
   },
   {
    "id": "GHC76",
@@ -4709,7 +4709,7 @@
    "type": "",
    "tags": [],
    "wiki": "'70 Chevelle SS",
-   "image": null
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/c/ce/%2770_Chevelle_SS_red.jpg/revision/latest/scale-to-width-down/320?cb=20201008225944"
   },
   {
    "id": "GHB33",
@@ -4731,7 +4731,7 @@
    "type": "",
    "tags": [],
    "wiki": "Haul-O-Gram",
-   "image": null
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/1/1f/IMG_20201010_163010.jpg/revision/latest/scale-to-width-down/320?cb=20201010144533"
   },
   {
    "id": "GHC53",
@@ -4764,7 +4764,7 @@
    "type": "",
    "tags": [],
    "wiki": "'17 Pagani Huayra Roadster",
-   "image": null
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/8/8e/Huayra_Roadster_Green_2020.jpg/revision/latest/scale-to-width-down/320?cb=20200926133636"
   },
   {
    "id": "GHG21",
@@ -4786,7 +4786,7 @@
    "type": "",
    "tags": [],
    "wiki": "Porsche 914 Safari",
-   "image": null
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/b/bd/P_914_Safari_Yellow_2020.jpg/revision/latest/scale-to-width-down/320?cb=20200926135015"
   },
   {
    "id": "GTD36",
@@ -4797,7 +4797,7 @@
    "type": "",
    "tags": [],
    "wiki": "Porsche 914 Safari",
-   "image": null
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/1/17/914LuftBlue.jpg/revision/latest/scale-to-width-down/320?cb=20201115082510"
   },
   {
    "id": "GHD17",
@@ -4808,7 +4808,7 @@
    "type": "",
    "tags": [],
    "wiki": "Mazda RX-3",
-   "image": null
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/a/ab/2020_Mazda_RX-3.jpg/revision/latest/scale-to-width-down/320?cb=20201008225516"
   },
   {
    "id": "GHD12",
@@ -4819,7 +4819,7 @@
    "type": "",
    "tags": [],
    "wiki": "Muscle Bound",
-   "image": null
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/6/61/HW_MUSCLE_BOUND_Speed_blur_BLACK.jpg/revision/latest/scale-to-width-down/320?cb=20201013095613"
   },
   {
    "id": "GHD75",
@@ -4830,7 +4830,7 @@
    "type": "TH",
    "tags": [],
    "wiki": "Dodge Viper RT/10",
-   "image": null
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/4/44/2020_Hot_Wheels_Dodge_Viper.png/revision/latest/scale-to-width-down/320?cb=20201018184823"
   },
   {
    "id": "GHB29",
@@ -4852,7 +4852,7 @@
    "type": "",
    "tags": [],
    "wiki": "2018 Bentley Continental GT3",
-   "image": null
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/9/90/%2718BentleyGT3Blue.jpg/revision/latest/scale-to-width-down/320?cb=20201115082405"
   },
   {
    "id": "GHD15",
@@ -4907,7 +4907,7 @@
    "type": "",
    "tags": [],
    "wiki": "'70 Dodge Charger R/T",
-   "image": null
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/5/50/GHD07-01.JPG/revision/latest/scale-to-width-down/320?cb=20201129091834"
   },
   {
    "id": "GHD10",
@@ -4918,7 +4918,7 @@
    "type": "",
    "tags": [],
    "wiki": "'10 Pro Stock Camaro",
-   "image": null
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/3/34/GHD10_Short_Card.jpg/revision/latest/scale-to-width-down/320?cb=20201026104958"
   }
  ]
 }
