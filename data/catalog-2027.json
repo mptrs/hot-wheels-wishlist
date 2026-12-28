@@ -1,7 +1,7 @@
 {
  "year": 2027,
  "source": "https://hotwheels.fandom.com/wiki/List_of_2027_Hot_Wheels",
- "fetchedAt": "2026-12-24T13:57:11.182Z",
+ "fetchedAt": "2026-12-28T15:20:30.713Z",
  "cars": [
   {
    "id": "JNX81",
@@ -352,6 +352,17 @@
    "tags": [],
    "wiki": "Ford GT-40",
    "image": "https://static.wikia.nocookie.net/hotwheels/images/9/9c/GT-40.jpeg/revision/latest/scale-to-width-down/320?cb=20261206164932"
+  },
+  {
+   "id": "JPB74",
+   "num": "021",
+   "name": "Ford GT40 (2nd Color)",
+   "series": "Mid-Engines",
+   "sn": "2/5",
+   "type": "",
+   "tags": [],
+   "wiki": "Ford GT-40",
+   "image": null
   },
   {
    "id": "JNX97",
@@ -1557,7 +1568,7 @@
     "New model"
    ],
    "wiki": "Ferrari 296 GTS",
-   "image": null
+   "image": "https://static.wikia.nocookie.net/hotwheels/images/0/0a/Ferrari296GTS.jpg/revision/latest/scale-to-width-down/320?cb=20261228121444"
   },
   {
    "id": "JNY72",
